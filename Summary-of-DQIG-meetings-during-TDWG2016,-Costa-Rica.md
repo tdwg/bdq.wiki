@@ -1,15 +1,15 @@
 The Data Quality Interest Group had a very productive week before and during the TDWG2016 Symposium and Workshops in early December, firstly at the Hotel Arenal Manoa near La Fortuna de San Carlos, Costa Rica, and then at CTEC in Santa Clara de San Carlos, Costa Rica.
-#Sunday Meeting
+# Sunday Meeting
 A key group of DQ Team leaders and specialists met on the Sunday at the Hotel Manoa to identify issues and to discuss possible future directions. 
 #Symposium
 Two symposia were run with 12 X 15-minute talks. One in the Plenary session on Monday and one on the Tuesday afternoon. Both were extremely well attended, and feedback was enthusiastic and positive. Papers can be seen on the TDWG website. We thank all the presenters for their efforts and for keeping to the time allotted them. These talks were very valuable and it was great to see so many presentations linking back to the Framework.
 #Working Group Meeting
 On the Wednesday morning, we held a working group meeting that was attended by over thirty people. There was some robust discussion, valuable ideas put forward and quite a number attendees volunteered to help with aspects of our 2016-2017 workplan.
-#Issues
-##Task Group 1: Framework for Data Quality (**Action Items:** Allan Koch Veiga)
+# Issues
+## Task Group 1: Framework for Data Quality (**Action Items:** Allan Koch Veiga)
 *     Introduction to the Conceptual Framework [http://bdq-framework.cf ](http://bdq-framework.cf )  
 
-###Controlled Vocabulary 
+### Controlled Vocabulary 
 * Need to Improve the definitions
 * Establish good Biodiversity examples that, where possible, conform with other documents being prepared by the Interest Group.
 * Examine the literature to ensure consistency in definitions  
@@ -22,32 +22,32 @@ On the Wednesday morning, we held a working group meeting that was attended by o
 *         ---- Amendment rather than Improvement
 *         ---- Filtering versus Validation in Profiles (i.e. in the subset – still under discussion)
 
-###Extension of the Framework
+### Extension of the Framework
 * Need to define the problems
 * Need to further discuss terminology in terms of the Framework
 * Map the duality of concepts from the point of view of Data Quality and from point of view of Data Problems/Errors.
 * Vocabulary for reporting error cases
 
-###Backbone
+### Backbone
 * Need to develop a common metadata schema
 * Create a computational platform
 
-###Training and Outreach
+### Training and Outreach
 * Need to develop outputs and training at different levels to convey the information about the Framework – especially to users.(Dmitry mentioned that the Profile may be scary to many Academic users and that we should market the profiles, not the details)
 * Need a one page document on the Framework
 
-###Additional Items
+### Additional Items
 * Refine the Tool for creating Data Quality Profiles from Use Cases. 
 * Refine and foster use of Conceptual Framework in context of TDWG/GBIF community and the broader research community (User needs survey/Use Cases)
 * Need a name for Framework (e.g. F4U Framework, FIT4U Framework)
 
-##Task Group 2: Tools, Services and Workflows (**Action Items:** Lee Belbin)
+## Task Group 2: Tools, Services and Workflows (**Action Items:** Lee Belbin)
 The Spreadsheet with Current List of Tests is [here](https://docs.google.com/spreadsheets/d/1td7zJ9GH3WWhu0Pa1X-1fkaWk71U8qqr54-kkbfwbfE/edit#gid=1444049182)
 
-###Name of TG2
+### Name of TG2
 Recommended to rename the Group to “Tests and Assertions”. Following the meetings, Arthur emailed the TAG and received a response on the process: "A Task Group charter can be revised at any time and submitted to the Secretary as a draft. A draft revision may reflect minor corrections or clarification, or may reflect a change in operation or purpose. The Secretary may approve minor changes, but must distribute any substantive revision to the Executive Committee for review and approval before it replaces a prior charter."  ([http://www.tdwg.org/about-tdwg/process/](http://www.tdwg.org/about-tdwg/process/) )”. We need to amend the current charter to reflect agreed activity focus on tests-assertions. Paul Morris suggested that the ‘Services’ component of the original charter is better placed with the TDWG Biodiversity Services and Clients IG. **Lee Belbin/Arthur Chapman**.
 
-###Follow up from the TDWG meetings
+### Follow up from the TDWG meetings
 * Follow up on feedback from meeting and subsequent emails
 * Develop Use Case to define “core” terms
 * Assign tasks to actors as identified in DQ spreadsheet at TDWG workshop (see [https://docs.google.com/spreadsheets/d/1td7zJ9GH3WWhu0Pa1X-1fkaWk71U8qqr54-kkbfwbfE/edit#gid=1168468409](https://docs.google.com/spreadsheets/d/1td7zJ9GH3WWhu0Pa1X-1fkaWk71U8qqr54-kkbfwbfE/edit#gid=1168468409)). 
@@ -74,13 +74,13 @@ Recommended to rename the Group to “Tests and Assertions”. Following the mee
 * Possibly use a tool such as Mendeley and/or Zotero: list of authors and datasets based on GBIF data, that might be approached to look at the tests (**Dmitry Schigel to extract**)
 * Base on GitHub and generate html readable documents. (**Alex Thomspon to lead** the putting up of the spreadsheets for public access and invite feedback) 
 
-###There needs to be a Machine Readable way to link to the tools.
+### There needs to be a Machine Readable way to link to the tools.
 * Anton Güntsch mentioned a Web services location where Tools could be placed?  **Action Item: Follow up with Anton**. Paul noted that this is the BSCI Service Registry: [http://www.biodiversitycatalogue.org](http://www.biodiversitycatalogue.org)
 * Alex was showing a slide which mentioned this the following day **Action Item: Alex Thompson** to expand on this?
 
 
-##Task Group 3: Use Case Library (**Action Items: Miles Nicholls**)
-###User Stories -> Use Cases -> Profiles
+## Task Group 3: Use Case Library (**Action Items: Miles Nicholls**)
+### User Stories -> Use Cases -> Profiles
 * Currently two entry points
 * ---- User stories (Google Form)
 * ---- Spreadsheets (More complicated)
@@ -94,7 +94,7 @@ Recommended to rename the Group to “Tests and Assertions”. Following the mee
 * Papers could point to a standard methodology and profile, and that would also indicate quality
 User cases – user stories
 
-##Vocabularies (**Action Items: Paula Zermoglio**)
+## Vocabularies (**Action Items: Paula Zermoglio**)
 There was discussion on how best to handle vocabularies, look-up tables, etc. – especially those linked from the Tests and Assertions. Paula Zermoglio offered to lead this process.  It was decided that it may be suggested to the Specimens and Observations Interest Group that a Task Group be formed under that Interest Group and that a Task Group was not appropriate under the DQIG at this stage, but that we would need to continue to monitor that.
 * Discuss Community Vocabularies, and explore possibility of a standard repository (e.g. It would be great to maintain a community vocabulary for unambiguous lookups (e.g., [https://github.com/tucotuco/DwCVocabs/blob/master/vocabs/basisOfRecord.txt](https://github.com/tucotuco/DwCVocabs/blob/master/vocabs/basisOfRecord.txt))
 * Develop GUIDs for vocabularies
@@ -105,7 +105,7 @@ There was discussion on how best to handle vocabularies, look-up tables, etc. �
 * **Action Item: John Wieczorek** in his spare time to examine required lookup tables
 * There needs to be Community support to maintain and develop vocabulary: TDWG to support. NB link to Vocabularies Management Interest Group.
 
-##Other Items
+## Other Items
 * Liaison with Annotations Interest Group (Paul is Convenor). Several of us attended the Annotations Interest Group meeting, and it was suggested we attempt a joint meeting sometime – possibly in conjunction with the SPNHC meeting in Denver in June. 
 * Establish BDQ GitHub – Allan has agreed to help Arthur to set this up. **Action Item: Arthur Chapman and Allan Koch to establish structure**
 * Expansion and implementation
@@ -131,7 +131,7 @@ Liaise with groups working on curriculum (Hanna, Town Peterson, etc.)
 * Paul Morris reported that “we did look briefly at the proof of concept representation of a subset of TG2 tests in terms of F4U Framework from the Kurator project ([https://github.com/kurator-org/kurator-ffdq](https://github.com/kurator-org/kurator-ffdq) done in large part by David Lowery working with code by Allan and Paul.”
 
 
-##Standards
+## Standards
 It was agreed that may need to consider two standards by TDWG2018
 * Definitions
 * Tests and Assertions
@@ -143,7 +143,7 @@ TDWG has several types of standards
 * Data standards
 * Valid values and controlled vocabularies
 
-##Meeting between TDWGs
+## Meeting between TDWGs
 * Need to pursue funding
 * TDWG will send out a Call for Proposals for its Community Support Fund early in the New Year.
 * Partners
@@ -157,7 +157,7 @@ TDWG has several types of standards
 We also hope to have a joint meeting with the Annotations Interest Group (SPNHC, Denver in June 2017)
 and plan a pre TDWG Meeting in Ottawa (Sunday 1st October 2017).
 
-##Future Special Issue Publication
+## Future Special Issue Publication
 Rob Stevenson suggested that we need a paper with an example to showcase the Framework.
 Following the meeting, Antonio and Arthur discussed the possible of a Special Issue publication highlighting the work of the Interest Group and the Framework and its use in various projects. On discussing this with a few members of the Group we received positive response.
  Possible topics include:
