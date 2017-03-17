@@ -1,6 +1,6 @@
 Dear TDWG-Content(ed)
 
-####Task Group 2 (Tests and Assertions) of the 'Data Quality' Interest Group seek your comments.
+### Task Group 2 (Tests and Assertions) of the 'Data Quality' Interest Group seek your comments.
 
 A select group of TDWGians (highlighted on the Members worksheet on the link below) have invested time to produce what I am calling **a core suite of standard tests and associated assertions that can be applied to occurrence records**. These tests are to help identify potential occurrence record issues.
 
