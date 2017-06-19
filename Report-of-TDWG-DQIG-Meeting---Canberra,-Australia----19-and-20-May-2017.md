@@ -43,14 +43,14 @@ Alan then went through the process of Using the conceptual framework and demonst
 * Data holder
 
 #### Discussion:
-Discussion centered around how the Tests and Assertions developed in TG2 would fit into this aspect of the Conceptual Framework. There was also discussion on the **positive versus negative** approaches - i.e. uses of the profiles are wanting data that fit certain criteria, whereas the tests and assertions is identifying problems with the data. It was noted that as most of the tests were of a binary nature, this should not be a problem and it was pointed out that the Tests and Assertions Spreadsheet already included a column giving the positive equivalence (although these need to be checked to ensure that they are indeed direct opposites).
+Discussion centered around how the Tests and Assertions developed in TG2 would fit into this aspect of the Conceptual Framework. There was also discussion on the **positive versus negative** approaches - i.e. users of the profiles are wanting data that fit certain criteria, whereas the tests and assertions is identifying problems with the data. It was noted that as most of the tests were of a binary nature, this should not be a problem and it was pointed out that the Tests and Assertions Spreadsheet already included a column giving the positive equivalence (although these need to be checked to ensure that they are indeed direct opposites).
 
 There was discussion on **Provenance** i.e. how we capture how data that has changed during the workflow is described and the status of quality over time. Allan reported that the DQ report is only a snapshot in time – this is not something the framework will cover. It was agreed, however that this was an important issue and recommended that it be discussed further in the Annotations context.
 
 ## Framework Lite
 Allan went through the [Framework Lite](https://tdwg.github.io/bdq/tg1/site/) in detail and expanded on the five components.
 * **Quick start** – where we will introduce Framework-lite, we plan to have all information available to use the conceptual framework at a high level – there is a bit of content but there is a lot of work to do yet – there will be sections for each type of stakeholder and summaries of each stakeholder role and how they interact with the framework, plus an interactive tool to help define a DQ profile – not controlled fields.
-* **Resources** – presentations, publications and research go here to help use and understand framework and DQ
+* **Resources** – presentations, publications and research go here to help use and understand the framework and DQ
 * **Glossary and controlled vocabularies** – the glossary is the same as supplementary information for paper, controlled vocabulary for data dimensions, data enhancement types and data resource types – we would like to include references for vocabulary terms
 * **FAQs** – we need to start to populate this page -maybe start with some more general questions
 * **Tools** – we intend to put tools here to help people define DQ profiles and reporting based on the framework – these will be integrated with the FFuB
@@ -67,10 +67,10 @@ Lee reported that the Tests and Assertions spreadsheet had been circulated for c
 
 Lee then went through the [spreadsheet](http://bit.ly/2rkgVmN) and explained each of the columns and worksheets. 
 * I would like to put it out more formally and broader via TDWG list soon
-* He is preparing a paper covering all decisions etc made in creating the spreadsheet
+* He is preparing a paper covering all decisions etc. made in creating the spreadsheet
 * This is only meant to be the core tests (not a comprehensive list) – it is very generic– different domains may want to add specific tests relevant to their data e.g. depth data for marine domain
 * One of things not mentioned is the need for some mechanisms to capture domain specific tests
-* The **Resolution** is for single or multi-record and there are single / multi-term tests. Everything test links to one or more DwC Terms
+* The **Resolution** is for single or multi-record and there are single / multi-term tests. Every test links to one or more DwC Terms
 * **Data dependency** – is either internal / external – i.e. available within the aggregator or outside – one of the problems regarding DQ in the case of DwC is the uncontrolled nature of it.  We have to do something about this i.e. we have to make an attempt at improving it as it needs more internal controls
 * **Output type** – this is a linkage to the framework summary e.g. number of DwC fields filled in in the raw data. For the tests which have an output type of validation and amendment we need to go through these and try to split out as either validation or amendment.
 * Outstanding issues included
