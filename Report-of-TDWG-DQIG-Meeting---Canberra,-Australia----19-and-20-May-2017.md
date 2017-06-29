@@ -30,7 +30,7 @@ We would like to acknowledge the **Atlas of Living Australia (ALA)** for hosting
 ## Fitness for Use Framework (TG1 – Allan)
 
 * Allan reported on progress to date which can be seen in the following Powerpoint presentation: https://drive.google.com/drive/folders/0B5o4z55hvAxxa1p1NkRwMTZhX1U
-* Allan reported that Publication of the Framework had been accepted for publication in Plos1 
+* Allan reported that Publication of the Framework had been accepted for publication in [Plos1](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178731) 
 * A workable Conceptual Framework (**Framework Lite**) is being developed and progress can be seen on the [TDWG DQIG GitHub](https://tdwg.github.io/bdq/tg1/site/). This is still a work in progress and many of the parts are still being worked on.
     * **Metadata schema** – not started on this yet but have some thoughts on how to start it
     * **Fitness for Use Backbone (FFuB)** – partnership has been established between USP-BIOCOMP and SIBBR-MCTI - providing funding to develop Biodiversity Quality Toolkit
