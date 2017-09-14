@@ -8,13 +8,13 @@ Why are we doing this? Largely to try to better align Data Publishers/Data Aggre
 
 As a start and to keep it simple, these tests are based on one or more Darwin Core terms. We realize that tests could be applied to all Darwin Core terms, but we wanted a core set that would cover the significant terms that could be implemented relatively easily by all.
 
-The spreadsheet can be found at **[https://tinyurl.com/h49zwof](https://tinyurl.com/h49zwof)**. Note that this spreadsheet contains a series of worksheets. Please start by reviewing the Principles as they provide a context for what has been learnt during the process.
+The spreadsheet can be found at **https://tinyurl.com/y9rfwf58](https://tinyurl.com/y9rfwf58)**. Note that this spreadsheet contains a series of worksheets. Please start by reviewing the Principles as they provide a context for what has been learnt during the process.
 
 The main worksheet is "Tests-current". We have to start somewhere, and this is the start.
 
 **PLEASE: Only add comments on the tests/principles to the Comments worksheet, but any additions to KEY references and tools worksheets would also be appreciated.**
 
-Comments would also be appreciated by 31/3/2017.
+Comments would also be appreciated by 31/9/2017.
 
 Lee
 
