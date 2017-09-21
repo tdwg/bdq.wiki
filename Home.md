@@ -10,8 +10,8 @@ Three Task Groups were established after the Jönköping meeting – viz.
 *       Task Group 2: Tools, Services and Workflows (leader: Lee Belbin)
 *       Task Group 3: Use Case Library (leader: Miles Nicholls)
 
-We are currently preparing reports for TDWG2016 in La Fortuna, Costa Rica.  I will post our report here and on the [GBIF Community Site](http://community.gbif.org/pg/groups/21292/gbiftdwg-biodiversity-data-quality-interest-group/) once we have submitted it to the TDWG Executive.
+Annual Reports and reports from inter-TDWG meetings are published here on the Wiki.
 
-The three Task Groups have been working hard over the past twelve months and will make some significant presentations to the Data Quality Symposium in Costa Rica.  More information will follow.
+The three Task Groups have been working hard over the past twelve months and will make some significant presentations to the Data Quality Symposium in Ottawa.  More information will follow.
 
 Arthur Chapman (co-convenor)
