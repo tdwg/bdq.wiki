@@ -108,12 +108,12 @@ Alex, John and Antonio to coordinate
 
 ### Annotations	
 **Report on Denver meeting**
-o	Awaiting report of meeting from Paul Morris.
-o	Settled on W3C oa:Annotation; allows annotations on annotations; annotation on a data record can be treated as an issue; may not be robust enough, according to iDIGBio; they have a complex method that includes a json element.
-o	This may be useful for the VocabTG.
+-	Awaiting report of meeting from Paul Morris.
+-	Settled on W3C oa:Annotation; allows annotations on annotations; annotation on a data record can be treated as an issue; may not be robust enough, according to iDIGBio; they have a complex method that includes a json element.
+-	This may be useful for the VocabTG.
 
 **Where to from here**
-o	Determine if the services we are offering are for the data owners, or should the data aggregators simply ‘take care of it’ and the owners not be involved? NO! the data owners should be responsible and demonstrate a pride in the quality of their data.
+-	Determine if the services we are offering are for the data owners, or should the data aggregators simply ‘take care of it’ and the owners not be involved? NO! the data owners should be responsible and demonstrate a pride in the quality of their data.
 
 ### Data Quality Listserve
 
