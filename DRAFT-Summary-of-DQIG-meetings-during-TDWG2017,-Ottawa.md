@@ -108,7 +108,7 @@ Alex, John and Antonio to coordinate
 
 ### Annotations	
 **Report on Denver meeting**
--	Awaiting report of meeting from Paul Morris.
+-	Awaiting report of meeting from Paul Morris (to be available shortly after end of TDWG2017).
 -	Settled on W3C oa:Annotation; allows annotations on annotations; annotation on a data record can be treated as an issue; may not be robust enough, according to iDIGBio; they have a complex method that includes a json element.
 -	This may be useful for the VocabTG.
 
