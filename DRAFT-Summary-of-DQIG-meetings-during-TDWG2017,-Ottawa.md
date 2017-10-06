@@ -118,3 +118,7 @@ Alex, John and Antonio to coordinate
 ### Data Quality Listserve
 
 Established at [BDQ Listserve](http://lists.tdwg.org/mailman/listinfo/tdwg-bdq)
+
+## Thursday Workshop
+
+A draft summary can be found at [http://bit.ly/TDWG17-W06](http://bit.ly/TDWG17-W06). This will be edited and uploaded in the near future (thanks to Abby Benson for these notes).
