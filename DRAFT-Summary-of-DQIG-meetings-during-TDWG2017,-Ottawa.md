@@ -92,6 +92,8 @@ John and Antonio to follow up and develop a proposal.
 Progressing paper is a bit behind schedule. “_Improving Biodiversity Data Quality through a Fitness for Use Framework_”.
 Allan and Paula to write up their sections (November 15 deadline)
 
+Discussion during week suggested that this paper may be better placed in the new TDWG Journal (**Biodiversity Information Science and Standards (BISS)**).  This will be done following discussion with TDWG Executive members and the BISS Editor.
+
 **Case study**
 GBIF has a public API that receives lat/lon as input and returns all countries within 5KM of the point, plus whether on land or on water.
 
