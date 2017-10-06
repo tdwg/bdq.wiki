@@ -47,7 +47,7 @@ Dmitry suggested – as an outcome of the between-TDWG workshop to complete the 
 **Identification of Issues / Q&A**
 
 GBIF has a new program officer, Andrew Rodrigues, who is charged with communicating how to better analyze your data.
-TDWG has a curriculum IG that is currently inactive. Town Peterson has a FB group on curricula with 1Ks of followers; should we associate with them? Also, the data carpentry WS is a potential use case for applying our data quality products. There is a journal set up to publish curricula.
+TDWG has a curriculum IG that is currently inactive. Town Peterson has a FB group on Biodiversity Informatics Training with thousands of followers; should we associate with them? Also, the data carpentry WS is a potential use case for applying our data quality products. There is a journal set up to publish curricula.
 
 **Task:** find out what Town and data carpentry are currently teaching on data quality. Are we ready to push our products?
 
