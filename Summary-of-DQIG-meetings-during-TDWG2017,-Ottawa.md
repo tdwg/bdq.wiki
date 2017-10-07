@@ -123,4 +123,4 @@ Established at [BDQ Listserve](http://lists.tdwg.org/mailman/listinfo/tdwg-bdq)
 
 ## Thursday Workshop
 
-A draft summary can be found at [http://bit.ly/TDWG17-W06](http://bit.ly/TDWG17-W06). This will be edited and uploaded in the near future (thanks to Abby Benson and Paul Morris for these notes).
+A draft summary (dot points) can be found at [http://bit.ly/TDWG17-W06](http://bit.ly/TDWG17-W06). This will be edited and uploaded in the near future (thanks to Abby Benson, Paul Morris and others who have worked on these notes).
