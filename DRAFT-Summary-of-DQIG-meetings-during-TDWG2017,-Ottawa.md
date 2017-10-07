@@ -4,13 +4,13 @@ The Data Quality Interest Group had a very busy and successful series of meeting
 ### TG1 – Framework for Data Quality 
 
 **Report:** 
--    Framework published: Veiga AK, Saraiva AM, Chapman AD, Morris PJ, Gendreau C, Schigel D, Robertson TJ (2017) A conceptual framework for quality assessment and management of biodiversity data. _PLOS ONE_ 12(6): e0178731. [ Veiga AK, Saraiva AM, Chapman AD, Morris PJ, Gendreau C, Schigel D, Robertson TJ (2017) A conceptual framework for quality assessment and management of biodiversity data. PLOS ONE 12 (6): e0178731. https://doi.org/10.1371/journal.pone.0178731]( Veiga AK, Saraiva AM, Chapman AD, Morris PJ, Gendreau C, Schigel D, Robertson TJ (2017) A conceptual framework for quality assessment and management of biodiversity data. PLOS ONE 12 (6): e0178731. https://doi.org/10.1371/journal.pone.0178731)
+-    Framework published: Veiga AK, Saraiva AM, Chapman AD, Morris PJ, Gendreau C, Schigel D, Robertson TJ (2017) A conceptual framework for quality assessment and management of biodiversity data. _PLOS ONE_ 12(6): e0178731. [ Veiga AK, Saraiva AM, Chapman AD, Morris PJ, Gendreau C, Schigel D, Robertson TJ (2017) A conceptual framework for quality assessment and management of biodiversity data. PLOS ONE 12 (6): e0178731. https://doi.org/10.1371/journal.pone.0178731]
 -    Framework light describes what is quality and what is not quality. Fundamental concept generates several derived concepts. End product: common metadata schema in rdf.
 
-FFUB = [Fitness for Use Backbone](https://tdwg.github.io/bdq/tg1/site) 
+-    FFUB = [Fitness for Use Backbone](https://tdwg.github.io/bdq/tg1/site) 
 Next steps include engagement and collaboration.
 
-Framework light helps people use the conceptual framework to determine data quality and if data is fit for use. It’s a link between the model and the process.
+-    Framework light helps people use the conceptual framework to determine data quality and if data is fit for use. It’s a link between the model and the process.
 
 Allan also showed a modification of the Framework to cater for the “negative” tests.
 
