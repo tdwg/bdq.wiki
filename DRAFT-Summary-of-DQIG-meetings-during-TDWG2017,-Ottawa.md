@@ -4,7 +4,7 @@ The Data Quality Interest Group had a very busy and successful series of meeting
 ### TG1 – Framework for Data Quality 
 
 **Report:** 
--    Framework published: Veiga AK, Saraiva AM, Chapman AD, Morris PJ, Gendreau C, Schigel D, Robertson TJ (2017) A conceptual framework for quality assessment and management of biodiversity data. _PLOS ONE_ 12(6): e0178731. [ Veiga AK, Saraiva AM, Chapman AD, Morris PJ, Gendreau C, Schigel D, Robertson TJ (2017) A conceptual framework for quality assessment and management of biodiversity data. PLOS ONE 12 (6): e0178731. https://doi.org/10.1371/journal.pone.0178731]
+-    Framework published: Veiga AK, Saraiva AM, Chapman AD, Morris PJ, Gendreau C, Schigel D, Robertson TJ (2017) A conceptual framework for quality assessment and management of biodiversity data. _PLOS ONE_ 12(6): e0178731.[https://doi.org/10.1371/journal.pone.0178731](https://doi.org/10.1371/journal.pone.0178731)
 -    Framework light describes what is quality and what is not quality. Fundamental concept generates several derived concepts. End product: common metadata schema in rdf.
 
 -    FFUB = [Fitness for Use Backbone](https://tdwg.github.io/bdq/tg1/site) 
