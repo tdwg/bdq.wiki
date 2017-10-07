@@ -18,7 +18,7 @@ Allan also showed a modification of the Framework to cater for the “negative�
 -	Get people on Task Group more involved
 -	Revisit Charter
 -	Engage people in a group.
--	Suggested to close this Task Group and start a new task group (largely based around implementation)
+-	Suggested close this Task Group and start a new task group (largely based around implementation)
     -	Teaching curriculum
     -	Publishing (instructions for authors AND reviewers and editors)
         -	Start with Pensoft
@@ -30,7 +30,7 @@ Allan also showed a modification of the Framework to cater for the “negative�
 
 Discussion on using negative tests (i.e. looking for errors in data) versus positive tests (looking for compliance).  It was suggested that if looking for errors at the aggregator level, there is great benefit in using a “negative” test.  One negative test may identify a problem whereas it may take a number of positive tests to say that the data is “good or compliant”. It was also pointed out that it is much easier to automate the negative tests – this statement was supported by all the aggregator implementers present. Negatives should be naturally used as filters.
 
-A lot of work has been going on with the spreadsheet of Tests and assertions recently. Lee was waiting on people to complete scoring the tests (with 1’s for keep as core, 0’s to move to supplemental). As soon as this is done, he will finalise a list of core tests and restructure.  They will ten be added to the GitHub with the comments added as issues.
+A lot of work has been going on with the spreadsheet of Tests and assertions recently. Lee was waiting on people to complete scoring the tests (with 1’s for keep as core, 0’s to move to supplemental). As soon as this is done, he will finalise a list of core tests and restructure.  They will then be added to the GitHub with the comments added as issues.
 
 Reports from Alex Thompson and Paul Morris on the Test Dataset and Generic Code. Alex stated that he has completed a few modules and that once the tests have settled down, he will get back to it. The new compliance tests will only take one line of code each and are thus easy to do.
 
@@ -44,7 +44,7 @@ Dmitry suggested – as an outcome of the between-TDWG workshop to complete the 
 
 ### TG3 – Use Case libraries
 
-**Report:** 28 use cases assembled. Key DQ fields identified. Emily’s publication pending as part of the Biodiversity Data Journal article. TG near to completion.
+**Report:** 28 use cases assembled. Key DQ fields identified. Emily’s publication pending as part of the Biodiversity Information Science and Standards (BISS) article. TG near to completion.
 
 **Identification of Issues / Q&A**
 
@@ -53,13 +53,14 @@ TDWG has a curriculum IG that is currently inactive. Town Peterson has a FB grou
 
 **Task:** find out what Town and data carpentry are currently teaching on data quality. Are we ready to push our products?
 
-Suggested that once BDJ paper is out, consider closing TG3 and maybe restart collection of use cases once framework / FW Light comes into active use.
+Suggested that once BISS paper is out, consider closing TG3 and maybe restart collection of use cases once framework / FW Light comes into active use.
 
 ### GBIF/ALA/iDigBio collaboration
 
-**Report:** Alignment of the different languages between the three systems needs work. Noted that it is more than just Data Quality but has definite links to Data Quality and the work of TG2.
-Potential for shared harvesting infrastructure; run the harvest once, then distribute to the partners based on the different schemas. This idea is already being worked on by Tim Robertson.
-OBIS have indicated that they will also implement the core tests, via generic code and SQL. SiBBr (Brazil) is going through a difficult time, and may not be able to join in. There are several ALA clones, as well, such as Canadensys. 
+**Report:** 
+-    Alignment of the different languages between the three systems needs work. Noted that it is more than just Data Quality but has definite links to Data Quality and the work of TG2.
+-    Potential for shared harvesting infrastructure; run the harvest once, then distribute to the partners based on the different schemas. This idea is already being worked on by Tim Robertson.
+-    OBIS have indicated that they will also implement the core tests, via generic code and SQL. SiBBr (Brazil) is going through a difficult time, and may not be able to join in. There are several ALA clones, as well, such as Canadensys. 
 
 ### Proposed TG4 – Vocabularies
 
@@ -74,8 +75,8 @@ Examine ControlledVocabs Resources on google doc. (see Resources section of char
 ### Proposed TG5 Invasives
 
 Discussion on where to host it:
-Agreed that it is a better fit with the **Species Interactions IG**. Should also have extensive conversation with the Vocabulary TG and potentially be the first instance of the framework that the VTG generates.
-Suggested that once BDJ paper is out, consider closing TG3 and maybe restart collection of use cases once framework / FW Light comes into active use.
+
+-    Agreed that it is a better fit with the **Species Interactions IG**. Should also have extensive conversation with the Vocabulary TG and potentially be the first instance of the framework that the VTG generates.
 
 ### DQIG meeting between TDWGs
 
@@ -83,18 +84,17 @@ Suggested that once BDJ paper is out, consider closing TG3 and maybe restart col
 
 **Between meeting of Interest Group:**
 Suggested Location: Colombia (Bogotá Inst. Humboldt) or possibly Sao Paolo.
-May be possible to link to the GBIF Capacity Building (calls late 2017/early 2018). Would need to include a training module. Proposals has to come from a GBIF member country. It was thought that Colombia would be a strong candidate, with training linked to the GBIF Data Validator, possibly Data Quality oriented training for students.
+
+May be possible to link to the GBIF Capacity Building (calls late 2017/early 2018). Would need to include a training module. Proposals has to come from a GBIF member country. It was thought that Colombia would be a strong candidate, with training linked to the GBIF Data Validator, possibly Data Quality oriented training for students. **John Wieczorek and Antonio Saraiva to follow up and develop a proposal.**
 
 **Agenda:** at the latest, March. Combine with TG2 work? Would need an extra day. Defining the agenda will help determine why to apply for funding to assist. Include testing the data cleaning tools.
 
-John and Antonio to follow up and develop a proposal.
-
-### Article in Biodiversity Data Journal- Pensoft
+### Article in Biodiversity Data Journal / Biodiversity Information Science and Standards- Pensoft
 
 Progressing paper is a bit behind schedule. “_Improving Biodiversity Data Quality through a Fitness for Use Framework_”.
 Allan and Paula to write up their sections (November 15 deadline)
 
-Discussion during week suggested that this paper may be better placed in the new TDWG Journal (**Biodiversity Information Science and Standards (BISS)**).  This will be done following discussion with TDWG Executive members and the BISS Editor.
+Discussion during week suggested that this paper may be better placed in the new TDWG Journal (**Biodiversity Information Science and Standards (BISS)**).  This will now be done following discussion with TDWG Executive members and the BISS Editor.
 
 **Case study**
 GBIF has a public API that receives lat/lon as input and returns all countries within 5KM of the point, plus whether on land or on water.
@@ -104,7 +104,7 @@ GBIF has a public API that receives lat/lon as input and returns all countries w
 -	Stay away from taxonomy
 -	Suggested something along the lines of what simple changes can I make to my dataset to improve the number of records I can use
 -	Use georeferences and possibly some date fields.
--	A quick analysis showed 5.8 million records with VerbatimCoordinates, 1 million of those did not have lat/long – this could be an easy example.
+-	A quick analysis showed 5.8 million records with verbatimCoordinates, 1 million of those did not have lat/long – this could be an easy example.
 
 Alex, John and Antonio to coordinate
 
@@ -112,7 +112,7 @@ Alex, John and Antonio to coordinate
 **Report on Denver meeting**
 -	Awaiting report of meeting from Paul Morris (to be available shortly after end of TDWG2017).
 -	Settled on W3C oa:Annotation; allows annotations on annotations; annotation on a data record can be treated as an issue; may not be robust enough, according to iDIGBio; they have a complex method that includes a json element.
--	This may be useful for the VocabTG.
+-	A similar application may be useful for the VocabTG.
 
 **Where to from here**
 -	Determine if the services we are offering are for the data owners, or should the data aggregators simply ‘take care of it’ and the owners not be involved? NO! the data owners should be responsible and demonstrate a pride in the quality of their data.
@@ -123,4 +123,4 @@ Established at [BDQ Listserve](http://lists.tdwg.org/mailman/listinfo/tdwg-bdq)
 
 ## Thursday Workshop
 
-A draft summary can be found at [http://bit.ly/TDWG17-W06](http://bit.ly/TDWG17-W06). This will be edited and uploaded in the near future (thanks to Abby Benson for these notes).
+A draft summary can be found at [http://bit.ly/TDWG17-W06](http://bit.ly/TDWG17-W06). This will be edited and uploaded in the near future (thanks to Abby Benson and Paul Morris for these notes).
