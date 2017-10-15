@@ -2,6 +2,11 @@
 
 #### Index to Documents
 
+##### Charters
+-    [Data Quality Interest Group Charter](http://www.tdwg.org/activities/biodiversity-data-quality/interest-group-charter/)
+-    [Task Group 1 - Biodiversity Task Group Framework](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-framework/task-group-charter/)
+-    [Biodiversity Data Quality Tests and Assertions](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-tools-services-workflows/tg-charter/)
+-    [Biodiversity Data Quality Use Cases](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-use-cases/task-group-charter/)
 ##### Annual Reports of Interest Group
 -    [Annual Report for 2016](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-GBIF-Data-Quality-Interest-Group-for-2016)
 -    [Annual Report for 2017](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2017)
