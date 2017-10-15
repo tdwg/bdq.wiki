@@ -1,4 +1,20 @@
 ### Welcome to the TDWG-GBIF Data Quality Interest Group Wiki
+
+#### Index to Documents
+
+##### Annual Reports of Interest Group
+
+-    [Annual Report for 2016](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-GBIF-Data-Quality-Interest-Group-for-2016)
+-    [Annual Report for 2017](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2017)
+
+##### Between TDWG Meeting Reports
+-    [Summary of DQIG meetings during TDWG2016, Costa Rica](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2016,-Costa-Rica)
+-    [Report of TDWG DQIG Meeting Canberra, Australia 19 and 20 May 2017](https://github.com/tdwg/bdq/wiki/Report-of-TDWG-DQIG-Meeting---Canberra,-Australia----19-and-20-May-2017)
+-    [Summary of DQIG meetings during TDWG2017, Ottawa](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2017,-Ottawa)
+
+##### Other Reports and Documents
+-    [Task Group 2 (Tests and Assertions) of the 'Data Quality' Interest Group seek your comments (Aug 2017)](https://github.com/tdwg/bdq/wiki/Task-Group-2-(Tests-and-Assertions)-of-the-'Data-Quality'-Interest-Group-seek-your-comments)
+
 Welcome to the new TDWG-GBIF Data Quality Interest Group Wiki. Previous discussion has been carried out on the [GBIF Community Site](http://community.gbif.org/pg/groups/21292/gbiftdwg-biodiversity-data-quality-interest-group/) however, this did not allow us to easily share documents and spreadsheets we were working on. We will continue to carry out general discussion on the GBIF site, and use the Wiki for more technical exchanges.
 The Data Quality Interest Group was proposed in 2013 and formally adopted by the TDWG Executive in 2014. A Symposium and Workshop was held at TDWG2014 in Jönköping, Sweden. The Interest Group was combined with the GBIF discussion group on Data Quality to form the TDWG-GBIF Data Quality Interest Group. Approximately 100 members expressed an interest in working with the Interest Group since its early stages.
 
