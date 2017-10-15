@@ -105,7 +105,7 @@ Task Group 3 is led by **Miles Nicholls** from The Atlas of Living Australia, Ca
 
 #### Achievements 2016-2017
 Project was carried out by **Emily Rees** to collect, database and analyse data quality use cases
-*	**[Use case library](https://docs.google.com/spreadsheets/d/1td7zJ9GH3WWhu0Pa1X-1fkaWk71U8qqr54-kkbfwbfE/edit#gid=1444049182)** of 28 use cases assembled 
+*	**[Use case library](https://docs.google.com/spreadsheets/d/1dr6jSuxlkg2eLFas-VaPL8dAGouAP-ZJxRwVfrVKUGc/edit?ts=561ec9cb#gid=0)** of 28 use cases assembled 
 *	Key data quality fields were identified
 *	Difficulties in collecting data quality use case data highlighted (e.g. manual process, significant effort for every use case)
 *	Results written up as part of the Biodiversity Data Journal being written for the IG
