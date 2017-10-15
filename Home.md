@@ -4,7 +4,7 @@
 
 ##### Charters
 -    [Biodiversity Data Quality Interest Group](http://www.tdwg.org/activities/biodiversity-data-quality/interest-group-charter/)
--    [Task Group 1 - Biodiversity Task Group Framework](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-framework/task-group-charter/)
+-    [Task Group 1 - Biodiversity Data Quality Framework](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-framework/task-group-charter/)
 -    [Task Group 2 - Biodiversity Data Quality Tests and Assertions](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-tools-services-workflows/tg-charter/)
 -    [Task Group 3 - Biodiversity Data Quality Use Cases](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-use-cases/task-group-charter/)
 ##### Annual Reports of Interest Group
@@ -13,11 +13,11 @@
 
 ##### Between TDWG Meeting Reports
 
--    [Report of TDWG DQIG Meeting, São Paulo 9 to 11 March, 2016](https://github.com/tdwg/bdq/wiki/Report-of-TDWG-DQIG-Meeting,-S%C3%A3o-Paulo-9-to-11-March,-2016)
--    [Meeting of TDWG GBIF Data Quality Interest Group in conjunction with the GBIF Working Group on Fitness for Use for Invasive Alien Species, Monash, Victoria, Australia. 12 to 13 October 2016](https://github.com/tdwg/bdq/wiki/Meeting-of--TDWG-GBIF-Data-Quality-Interest-Group-in-conjunction-with-the-GBIF-Working-Group-on--Fitness-for-Use-for-Invasive-Alien-Species,-Monash,-Victoria,-Australia.-12-to-13-October-2016)
--    [Summary of DQIG meetings during TDWG2016, Costa Rica](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2016,-Costa-Rica)
--    [Report of TDWG DQIG Meeting Canberra, Australia 19 and 20 May 2017](https://github.com/tdwg/bdq/wiki/Report-of-TDWG-DQIG-Meeting---Canberra,-Australia----19-and-20-May-2017)
--    [Summary of DQIG meetings during TDWG2017, Ottawa](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2017,-Ottawa)
+-    [Report of TDWG DQIG Meeting, São Paulo, Brazil (Mar 2016)](https://github.com/tdwg/bdq/wiki/Report-of-TDWG-DQIG-Meeting,-S%C3%A3o-Paulo,-Brazil-(Mar-2016))
+-    [Meeting of TDWG GBIF Data Quality Interest Group in conjunction with the GBIF Working Group on Fitness for Use for Invasive Alien Species, Monash, Victoria, Australia (Oct 2016)](https://github.com/tdwg/bdq/wiki/Meeting-of--TDWG-GBIF-Data-Quality-Interest-Group-in-conjunction-with-the-GBIF-Working-Group-on--Fitness-for-Use-for-Invasive-Alien-Species,-Monash,-Victoria,-Australia-(Oct-2016))
+-    [Summary of DQIG meetings during TDWG2016, Costa Rica (Dec 2016)](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2016,-Costa-Rica-(Dec-2016))
+-    [Report of TDWG DQIG Meeting Canberra, Australia (May 2017)](https://github.com/tdwg/bdq/wiki/Report-of-TDWG-DQIG-Meeting---Canberra,-Australia-(May-2017))
+-    [Summary of DQIG meetings during TDWG2017, Ottawa (Oct 2017)](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2017,-Ottawa-(Oct-2017))
 
 ##### Other Reports and Documents
 -    [Task Group 2 (Tests and Assertions) of the 'Data Quality' Interest Group seek your comments (Aug 2017)](https://github.com/tdwg/bdq/wiki/Task-Group-2-(Tests-and-Assertions)-of-the-'Data-Quality'-Interest-Group-seek-your-comments)
@@ -29,9 +29,9 @@ The Interest Group is co-chaired by **Arthur Chapman** and **Antonio Mauro Sarai
 
 Three Task Groups were established after the Jönköping meeting – viz.
    
-*       Task Group 1: A Framework on Data Quality (leader: Allan Koch Veiga)
-*       Task Group 2: Tools, Services and Workflows (leader: Lee Belbin)
-*       Task Group 3: Use Case Library (leader: Miles Nicholls)
+-    Task Group 1: A Framework on Data Quality (leader: Allan Koch Veiga)
+-    Task Group 2: Tools, Services and Workflows (leader: Lee Belbin)
+-    Task Group 3: Use Case Library (leader: Miles Nicholls)
 
 Annual Reports and reports from inter-TDWG meetings are published here on the Wiki.
 
