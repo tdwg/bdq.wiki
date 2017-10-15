@@ -3,11 +3,13 @@
 #### Index to Documents
 
 ##### Annual Reports of Interest Group
-
+-    
 -    [Annual Report for 2016](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-GBIF-Data-Quality-Interest-Group-for-2016)
 -    [Annual Report for 2017](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2017)
 
 ##### Between TDWG Meeting Reports
+
+-    [Report of TDWG DQIG Meeting, São Paulo 9 to 11 March, 2016](https://github.com/tdwg/bdq/wiki/Report-of-TDWG-DQIG-Meeting,-S%C3%A3o-Paulo-9-to-11-March,-2016)
 -    [Summary of DQIG meetings during TDWG2016, Costa Rica](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2016,-Costa-Rica)
 -    [Report of TDWG DQIG Meeting Canberra, Australia 19 and 20 May 2017](https://github.com/tdwg/bdq/wiki/Report-of-TDWG-DQIG-Meeting---Canberra,-Australia----19-and-20-May-2017)
 -    [Summary of DQIG meetings during TDWG2017, Ottawa](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2017,-Ottawa)
