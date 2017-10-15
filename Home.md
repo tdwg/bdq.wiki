@@ -29,9 +29,9 @@ The Interest Group is co-chaired by **Arthur Chapman** and **Antonio Mauro Sarai
 
 Three Task Groups were established after the Jönköping meeting – viz.
    
--    Task Group 1: A Framework on Data Quality (leader: Allan Koch Veiga)
--    Task Group 2: Tools, Services and Workflows (leader: Lee Belbin)
--    Task Group 3: Use Case Library (leader: Miles Nicholls)
+-    **Task Group 1: Biodiversity Data Quality Framework** (leader: Allan Koch Veiga)
+-    **Task Group 2: Data Quality Tests and Assertions** (leader: Lee Belbin)
+-    **Task Group 3: Use Case Library** (leader: Miles Nicholls)
 
 Annual Reports and reports from inter-TDWG meetings are published here on the Wiki.
 
