@@ -5,9 +5,6 @@
 #### Charters
 -    [Biodiversity Data Quality Interest Group](http://www.tdwg.org/activities/biodiversity-data-quality/interest-group-charter/)
 -    [Task Group 1 - Biodiversity Data Quality Framework](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-framework/task-group-charter/)
-
-***
-
 -    [Task Group 2 - Biodiversity Data Quality Tests and Assertions](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-tools-services-workflows/tg-charter/)
 -    [Task Group 3 - Biodiversity Data Quality Use Cases](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-use-cases/task-group-charter/)
 #### Annual Reports of Interest Group
