@@ -43,6 +43,9 @@
 -    [TG4 (Proposed) - Vocabulary Task Group Workplan](https://github.com/tdwg/bdq/blob/master/Vocabularies/Workplan.md)
 -    [TG4 (Proposed) - Preliminary list of Biodiversity-related Vocabularies](https://docs.google.com/spreadsheets/d/1SDbtZxEzg0t10OSNDPJN0XSye6mMOTTCIBH3xh-HUYA/edit#gid=0)
 
+***
+
+
 Welcome to the new TDWG-GBIF Data Quality Interest Group Wiki. Previous discussion has been carried out on the [GBIF Community Site](http://community.gbif.org/pg/groups/21292/gbiftdwg-biodiversity-data-quality-interest-group/) however, this did not allow us to easily share documents and spreadsheets we were working on. We will continue to carry out general discussion on the GBIF site, and use the Wiki for more technical exchanges.
 The Data Quality Interest Group was proposed in 2013 and formally adopted by the TDWG Executive in 2014. A Symposium and Workshop was held at TDWG2014 in Jönköping, Sweden. The Interest Group was combined with the GBIF discussion group on Data Quality to form the TDWG-GBIF Data Quality Interest Group. Approximately 100 members expressed an interest in working with the Interest Group since its early stages.
 
