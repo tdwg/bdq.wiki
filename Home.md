@@ -5,6 +5,9 @@
 #### Charters
 -    [Biodiversity Data Quality Interest Group](http://www.tdwg.org/activities/biodiversity-data-quality/interest-group-charter/)
 -    [Task Group 1 - Biodiversity Data Quality Framework](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-framework/task-group-charter/)
+
+***
+
 -    [Task Group 2 - Biodiversity Data Quality Tests and Assertions](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-tools-services-workflows/tg-charter/)
 -    [Task Group 3 - Biodiversity Data Quality Use Cases](http://www.tdwg.org/activities/biodiversity-data-quality/bdq-use-cases/task-group-charter/)
 #### Annual Reports of Interest Group
@@ -24,10 +27,19 @@
 #### Other Reports and Documents
 -    [TG1 - Veiga, A.K. et al., _A conceptual framework for quality assessment and management of biodiversity data_. PLOS ONE 12 (6):](https://doi.org/10.1371/journal.pone.0178731)
 -    [TG1 - Biodiversity Data Quality Framework](https://tdwg.github.io/bdq/tg1/site/)
+
+***
+
 -    [TG2 - Tests and Assertions of the 'Data Quality' Interest Group seek your comments (Aug 2017)](https://github.com/tdwg/bdq/wiki/Task-Group-2-(Tests-and-Assertions)-of-the-'Data-Quality'-Interest-Group-seek-your-comments)
 -    [TG2 - Tests and Assertions Spreadsheet](https://docs.google.com/spreadsheets/d/1td7zJ9GH3WWhu0Pa1X-1fkaWk71U8qqr54-kkbfwbfE/edit#gid=1444049182)
+
+***
+
 -    [TG3 - Biodiversity Data Quality User Stories Form](https://docs.google.com/forms/d/e/1FAIpQLSedRprxR1-qZ9TSOe3tB_81aOfaINE2uBc3kQATKJlgrfwDRg/viewform)
 -    [TG3 - Data Quality Use Case Description Store](https://docs.google.com/spreadsheets/d/1dr6jSuxlkg2eLFas-VaPL8dAGouAP-ZJxRwVfrVKUGc/edit?ts=561ec9cb#gid=948363745)
+
+***
+
 -    [TG4 (Proposed) - Vocabulary Task Group Workplan](https://github.com/tdwg/bdq/blob/master/Vocabularies/Workplan.md)
 -    [TG4 (Proposed) - Preliminary list of Biodiversity-related Vocabularies](https://docs.google.com/spreadsheets/d/1SDbtZxEzg0t10OSNDPJN0XSye6mMOTTCIBH3xh-HUYA/edit#gid=0)
 
