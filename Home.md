@@ -18,7 +18,7 @@
 -    [Meeting of TDWG GBIF Data Quality Interest Group in conjunction with the GBIF Working Group on Fitness for Use for Invasive Alien Species, Monash, Victoria, Australia (Oct 2016)](https://github.com/tdwg/bdq/wiki/Meeting-of--TDWG-GBIF-Data-Quality-Interest-Group-in-conjunction-with-the-GBIF-Working-Group-on--Fitness-for-Use-for-Invasive-Alien-Species,-Monash,-Victoria,-Australia-(Oct-2016))
 -    [Summary of DQIG meetings during TDWG2016, Costa Rica (Dec 2016)](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2016,-Costa-Rica-(Dec-2016))
 -    [Report of TDWG DQIG Meeting Canberra, Australia (May 2017)](https://github.com/tdwg/bdq/wiki/Report-of-TDWG-DQIG-Meeting---Canberra,-Australia-(May-2017))
--    [Notes from the Joint Data Quality/Annotations interest group meeting at SPNHC (Jun 2017)](https://github.com/tdwg/annotations/blob/master/Meetings/DQIG_AIG_SPNHC2017/Notes.md)
+-    [Notes from the Joint Data Quality/Annotations Interest Groups meeting at SPNHC (Jun 2017)](https://github.com/tdwg/annotations/blob/master/Meetings/DQIG_AIG_SPNHC2017/Notes.md)
 -    [Summary of DQIG meetings during TDWG2017, Ottawa, Canada (Oct 2017)](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2017,-Ottawa-(Oct-2017))
 
 #### Other Reports and Documents
