@@ -17,7 +17,7 @@
 -    [Meeting of TDWG GBIF Data Quality Interest Group in conjunction with the GBIF Working Group on Fitness for Use for Invasive Alien Species, Monash, Victoria, Australia (Oct 2016)](https://github.com/tdwg/bdq/wiki/Meeting-of--TDWG-GBIF-Data-Quality-Interest-Group-in-conjunction-with-the-GBIF-Working-Group-on--Fitness-for-Use-for-Invasive-Alien-Species,-Monash,-Victoria,-Australia-(Oct-2016))
 -    [Summary of DQIG meetings during TDWG2016, Costa Rica (Dec 2016)](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2016,-Costa-Rica-(Dec-2016))
 -    [Report of TDWG DQIG Meeting Canberra, Australia (May 2017)](https://github.com/tdwg/bdq/wiki/Report-of-TDWG-DQIG-Meeting---Canberra,-Australia-(May-2017))
--    [Summary of DQIG meetings during TDWG2017, Ottawa (Oct 2017)](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2017,-Ottawa-(Oct-2017))
+-    [Summary of DQIG meetings during TDWG2017, Ottawa, Canada (Oct 2017)](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2017,-Ottawa-(Oct-2017))
 
 ##### Other Reports and Documents
 -    [TG1 - Veiga, A.K. et al., _A conceptual framework for quality assessment and management of biodiversity data_. PLOS ONE 12 (6):](https://doi.org/10.1371/journal.pone.0178731)
