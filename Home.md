@@ -25,6 +25,7 @@
 -    [TG2 - Tests and Assertions Spreadsheet](https://docs.google.com/spreadsheets/d/1td7zJ9GH3WWhu0Pa1X-1fkaWk71U8qqr54-kkbfwbfE/edit#gid=1444049182)
 -    [TG3 - Biodiversity Data Quality User Stories Form](https://docs.google.com/forms/d/e/1FAIpQLSedRprxR1-qZ9TSOe3tB_81aOfaINE2uBc3kQATKJlgrfwDRg/viewform)
 -    [TG3 - Data Quality Use Case Description Store](https://docs.google.com/spreadsheets/d/1dr6jSuxlkg2eLFas-VaPL8dAGouAP-ZJxRwVfrVKUGc/edit?ts=561ec9cb#gid=948363745)
+-    [TG4 (Proposed) - Vocabulary Task Group Workplan](https://github.com/tdwg/bdq/blob/master/Vocabularies/Workplan.md)
 
 Welcome to the new TDWG-GBIF Data Quality Interest Group Wiki. Previous discussion has been carried out on the [GBIF Community Site](http://community.gbif.org/pg/groups/21292/gbiftdwg-biodiversity-data-quality-interest-group/) however, this did not allow us to easily share documents and spreadsheets we were working on. We will continue to carry out general discussion on the GBIF site, and use the Wiki for more technical exchanges.
 The Data Quality Interest Group was proposed in 2013 and formally adopted by the TDWG Executive in 2014. A Symposium and Workshop was held at TDWG2014 in Jönköping, Sweden. The Interest Group was combined with the GBIF discussion group on Data Quality to form the TDWG-GBIF Data Quality Interest Group. Approximately 100 members expressed an interest in working with the Interest Group since its early stages.
