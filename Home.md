@@ -45,6 +45,7 @@
 #### Publications
 
 -    Belbin, L. and Chapman, A. (2017). _A Bite from the Core - testing for data quality_. Darwin Core Hour Webinar - https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing (Vimeo to come)
+-    Veiga AK. (2016) _A conceptual framework on biodiversity data quality_ [online]. São Paulo : Escola Politécnica, University of São Paulo. Doctoral Thesis in Sistemas Digitais. [cited 2017-05-15]. http://www.teses.usp.br/teses/disponiveis/3/3141/tde-17032017-085248/.
 -    Veiga, A.K. et al. (2017). _A conceptual framework for quality assessment and management of biodiversity data_. PLOS ONE 12 (6): https://doi.org/10.1371/journal.pone.0178731
 
 Welcome to the new TDWG-GBIF Data Quality Interest Group Wiki. Previous discussion has been carried out on the [GBIF Community Site](http://community.gbif.org/pg/groups/21292/gbiftdwg-biodiversity-data-quality-interest-group/) however, this did not allow us to easily share documents and spreadsheets we were working on. We will continue to carry out general discussion on the GBIF site, and use the Wiki for more technical exchanges.
