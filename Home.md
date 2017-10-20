@@ -43,7 +43,7 @@
 
 ***
 
--    [Annotations IG - Data Quality Assertions in the W3C annotation data model](https://github.com/tdwg/annotations/blob/master/Meetings/TDWG2017/Annotation_example_draft.md)
+-    [Annotations IG - (Draft) Data Quality Assertions in the W3C annotation data model](https://github.com/tdwg/annotations/blob/master/Meetings/TDWG2017/Annotation_example_draft.md)
 
 ***
 
