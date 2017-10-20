@@ -43,6 +43,11 @@
 
 ***
 
+-    [Annotations IG - Data Quality Assertions in the W3C annotation data model](https://github.com/tdwg/annotations/blob/master/Meetings/TDWG2017/Annotation_example_draft.md)
+
+***
+
+
 #### Publications
 
 -    Belbin, L. and A.D.Chapman (2017). _A Bite from the Core - testing for data quality_. Darwin Core Hour Webinar - https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing (Vimeo to come)
