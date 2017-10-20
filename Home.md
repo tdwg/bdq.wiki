@@ -24,6 +24,7 @@
 #### Other Reports and Documents
 -    [TG1 - Veiga, A.K. et al., _A conceptual framework for quality assessment and management of biodiversity data_. PLOS ONE 12 (6):](https://doi.org/10.1371/journal.pone.0178731)
 -    [TG1 - Biodiversity Data Quality Framework](https://tdwg.github.io/bdq/tg1/site/)
+-    [Kurator-FFDQ and FFDQ-API](http://wiki.datakurator.org/wiki/Kurator-FFDQ_and_FFDQ-API)
 
 ***
 
