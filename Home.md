@@ -45,7 +45,7 @@
 ***
 
 -    [Annotations IG - (Draft) Data Quality Assertions in the W3C annotation data model](https://github.com/tdwg/annotations/blob/master/Meetings/TDWG2017/Annotation_example_draft.md)
--    [Annotations IG - Paul's slide presentation from SPNHC (June 2017)](https://github.com/tdwg/annotations/blob/master/Meetings/DQIG_AIG_SPNHC2017/DQ_slides_PJM.pdf)
+-    [Annotations IG - Paul Morris's slide presentation from SPNHC (June 2017)](https://github.com/tdwg/annotations/blob/master/Meetings/DQIG_AIG_SPNHC2017/DQ_slides_PJM.pdf)
 
 ***
 
