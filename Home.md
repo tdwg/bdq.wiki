@@ -56,20 +56,20 @@
 -    Veiga A.K. (2016). _A conceptual framework on biodiversity data quality_ [online]. São Paulo : Escola Politécnica, University of São Paulo. Doctoral Thesis in Sistemas Digitais. [cited 2017-05-15]. http://www.teses.usp.br/teses/disponiveis/3/3141/tde-17032017-085248/.
 -    Veiga, A.K., A.M.Saraiva, A.D.Chapman, P.J.Morris, C.Gendreau, D.Schigel and T.J.Robertson (2017). _A conceptual framework for quality assessment and management of biodiversity data_. PLOS ONE 12 (6): https://doi.org/10.1371/journal.pone.0178731
 
-Welcome to the new TDWG-GBIF Data Quality Interest Group Wiki. Previous discussion has been carried out on the [GBIF Community Site](http://community.gbif.org/pg/groups/21292/gbiftdwg-biodiversity-data-quality-interest-group/) however, this did not allow us to easily share documents and spreadsheets we were working on. We will continue to carry out general discussion on the GBIF site, and use the Wiki for more technical exchanges.
+Welcome to the TDWG-GBIF Data Quality Interest Group Wiki. Previous discussion has been carried out on the [GBIF Community Site](http://community.gbif.org/pg/groups/21292/gbiftdwg-biodiversity-data-quality-interest-group/) however, this did not allow us to easily share documents and spreadsheets we were working on. 
+
 The Data Quality Interest Group was proposed in 2013 and formally adopted by the TDWG Executive in 2014. A Symposium and Workshop was held at TDWG2014 in Jönköping, Sweden. The Interest Group was combined with the GBIF discussion group on Data Quality to form the TDWG-GBIF Data Quality Interest Group. Approximately 100 members expressed an interest in working with the Interest Group since its early stages.
 
 The Interest Group is co-chaired by **Arthur Chapman** and **Antonio Mauro Saraiva** with **Dmitry Schigel** as GBIF liaison.
 
-Three Task Groups were established after the Jönköping meeting – viz.
+Three Task Groups were established after the TDWG2014. A fourth Task Group was proposed at TDWG2017 and a charter submitted to the TDWG Executive for approval.– viz.
    
 -    **Task Group 1: Biodiversity Data Quality Framework** (leader: Allan Koch Veiga)
 -    **Task Group 2: Biodiversity Data Quality Tests and Assertions** (leader: Lee Belbin)
 -    **Task Group 3: Biodiversity Data Quality Use Case Library** (leader: Miles Nicholls)
 -    **Task Group 4 (Proposed): Vocabularies** (leader: Paula Zermoglio)
 
-Annual Reports and reports from inter-TDWG meetings are published here on the Wiki.
+All annual Reports, reports from inter-TDWG meetings, and all key documents are published here on the Wiki.
 
-The three Task Groups have been working hard over the past twelve months and will make some significant presentations to the Data Quality Symposium in Ottawa.  More information will follow.
 
 Arthur Chapman (co-convenor)
