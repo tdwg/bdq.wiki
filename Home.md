@@ -56,6 +56,8 @@
 -    Veiga A.K. (2016). _A conceptual framework on biodiversity data quality_ [online]. São Paulo : Escola Politécnica, University of São Paulo. Doctoral Thesis in Sistemas Digitais. [cited 2017-05-15]. http://www.teses.usp.br/teses/disponiveis/3/3141/tde-17032017-085248/.
 -    Veiga, A.K., A.M.Saraiva, A.D.Chapman, P.J.Morris, C.Gendreau, D.Schigel and T.J.Robertson (2017). _A conceptual framework for quality assessment and management of biodiversity data_. PLOS ONE 12 (6): https://doi.org/10.1371/journal.pone.0178731
 
+***
+
 Welcome to the TDWG-GBIF Data Quality Interest Group Wiki. Previous discussion has been carried out on the [GBIF Community Site](http://community.gbif.org/pg/groups/21292/gbiftdwg-biodiversity-data-quality-interest-group/) however, this did not allow us to easily share documents and spreadsheets we were working on. 
 
 The Data Quality Interest Group was proposed in 2013 and formally adopted by the TDWG Executive in 2014. A Symposium and Workshop was held at TDWG2014 in Jönköping, Sweden. The Interest Group was combined with the GBIF discussion group on Data Quality to form the TDWG-GBIF Data Quality Interest Group. Approximately 100 members expressed an interest in working with the Interest Group since its early stages.
