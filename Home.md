@@ -68,7 +68,7 @@ The Data Quality Interest Group was proposed in 2013 and formally adopted by the
 
 The Interest Group is co-chaired by **Arthur Chapman** and **Antonio Mauro Saraiva** with **Dmitry Schigel** as GBIF liaison.
 
-Three Task Groups were established after the TDWG2014. A fourth Task Group was proposed at TDWG2017 and a charter submitted to the TDWG Executive for approval.– viz.
+Three Task Groups were established after the TDWG2014. A fourth Task Group was established in 2018– viz.
    
 -    **Task Group 1: Biodiversity Data Quality Framework** (leader: Allan Koch Veiga)
 -    **Task Group 2: Biodiversity Data Quality Tests and Assertions** (leader: Lee Belbin)
