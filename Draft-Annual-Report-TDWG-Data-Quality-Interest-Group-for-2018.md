@@ -21,7 +21,7 @@ The Interest Group is currently writing a paper for the TDWG Journal **Biodivers
 
 Significant highlights for the year were
 
-*	The proposed implementation of the core suite of tests-assertions by the ALA (and its international deployments), GBIF and iDigBio (mentioned last year) are ongoing, and all remain fully committed. In addition, this project has instigated an alignment of basic functionality (e.g. standard queries and exports) between these agencies as it is recognized that differences between agencies supporting Darwin Core standard are frustrating for users. For example, Darwin Core exports from GBIF and the ALA are radically different, hampering amalgamation, and even the need for merging such that GBIF contain all ALA records and vice-versa for the ALA region of interest. There has been some discussion of a ‘cloud’ solution, where all GBIF and associated GBIF-node data is stored ‘in the cloud’ and where any agency can engineer a ‘view’ suitable to their requirements. 
+*	The proposed implementation of the core suite of tests-assertions by the ALA (and its international deployments), GBIF and iDigBio (mentioned last year) are ongoing, and all remain fully committed. 
 
 *	Task Group 2 has finalized the list of core Tests and Assertions and these are now being coded and prepared for publication and eventual development of a standard.
 *
