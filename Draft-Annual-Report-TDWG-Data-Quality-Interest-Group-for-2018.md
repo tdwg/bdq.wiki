@@ -52,11 +52,11 @@ Develop a conceptual framework that serves as a common ground for a collaborativ
 
 #### Achievements 2016-2017:
 *	The main goal of the task group has been achieved and has been consolidated by the engagement of the other task groups on using the Framework as a common backbone, and by putting the framework in practice in initiatives such as the Kurator Project and the Online Pollen Catalogs Network (RCPol). 
-*	To spread and consolidate the principles and concepts in a more practical way, contibution is being made to a new paper, entitled "Improving Biodiversity Data Quality through a Fitness for use Framework". 
+*	A contribution is being made to a new paper, entitled "Improving Biodiversity Data Quality through a Fitness for use Framework". This will spread and consolidate the principles and concepts in a more practical way 
 *	For the same purpose, in August 2018, the conceptual framework was presented in a webinar of the Biodiversity Informatics Training Curriculum (https://www.youtube.com/watch?v=FJ7HLjl5_fg)
 *	The framework was tested 
     *	in a use case in the Museum of Comparative Zoology of Harvard University,
-    *	by imnplementation in at least two projects (Kurator and RCPol), 
+    *	by implementation in at least two projects (Kurator and RCPol), 
     *	and documented in a PhD thesis and in a full paper in PLOS ONE, and has the subject of a lot of discussions around DQ in the context of Biodiversity Informatics. 
 
 
