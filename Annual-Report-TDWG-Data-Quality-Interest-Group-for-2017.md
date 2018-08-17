@@ -38,7 +38,7 @@ Two physical meetings were held during the year.
 *	In June 2016, a joint DQIG and Annotation Interest Group meeting was held in conjunction with the SPNHC2017 meeting in Denver, Colorado. Funding for key participants was provided by the Kurator project and by iDigBio. A copy of the report can be found on the [Annotations GitHub](https://github.com/tdwg/annotations/blob/master/Meetings/DQIG_AIG_SPNHC2017/Notes.md).
 *	Since the last report, a full day meeting was held on the Sunday preceding TDWG2016 in La Fortuna de San Carlos, Costa Rica. A report on that and other meetings held at TDWG2016 can be found on the GitHub at [https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2016,-Costa-Rica-(Dec-2016)](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2016,-Costa-Rica-(Dec-2016)). 
 *	Throughout the year there has been extensive interchange and liaison with key data aggregators and others, including GBIF, ALA, iDigBio, VertNet, OBIS and Kurator.
-*A fourth meeting is planned for the Sunday before TDWG2017 in Ottawa, Canada.
+*     A fourth meeting is planned for the Sunday before TDWG2017 in Ottawa, Canada.
 ## Seminars
 *	In conjunction with the meeting in Canberra, contributions were made to the 3-day symposium held at the Australian National Library (_Greater impact through environmental infrastructure_). As part of the Symposium, a session was held on Data Quality (_Developing a Common Framework to Improve Fitness for Use of Biodiversity Data_). Lee Belbin, Arthur Chapman and John Wieczorek participated in a panel discussion after John Wieczorek gave a provocative talk to get the ball rolling.
 *	A Data Quality Symposium was held at TDWG2016 at which twelve talks were given.
