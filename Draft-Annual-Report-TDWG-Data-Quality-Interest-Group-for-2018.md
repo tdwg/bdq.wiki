@@ -59,8 +59,6 @@ Develop a conceptual framework that serves as a common ground for a collaborativ
     *	by implementation in at least two projects (Kurator and RCPol), 
     *	and documented in a PhD thesis and in a full paper in PLOS ONE, and has the subject of a lot of discussions around DQ in the context of Biodiversity Informatics. 
 
-#### Recommendations/plans on possible wind up of the Task Group
-*	It is planned to Wind up TG1 in the next twelve months
 
 #### Plans for 2018-2019:
 
@@ -68,7 +66,10 @@ It is proposed that the next steps be:
 *	consolidate and document all the outcomes around Task Group 1 in a comprehensive public final report
 *	wind up the Task Group, and plan new efforts on the application of the framework to different contexts and projects. 
 
- 
+
+#### Recommendations/plans on possible wind up of the Task Group
+*	It is planned to Wind up TG1 in the next twelve months 
+
 ## Task Group 2 – Data Quality Tests and Assertions 
 Task Group 2 is led by **Lee Belbin** who is the Science Advisor to The Atlas of Living Australia and who works from Tasmania, Australia.
 
