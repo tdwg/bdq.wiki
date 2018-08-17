@@ -74,7 +74,7 @@ It is proposed that the next steps be:
 Task Group 2 is led by **Lee Belbin** who is the Science Advisor to The Atlas of Living Australia and who works from Tasmania, Australia.
 
 #### Goal
-To develop a Core set of tests and assertions for documenting the quality and improving of Biodiversity Data.
+To provide a report of the practical tests, rules, assertions, software and workflows associated with data quality of biodiversity-related records. To achieve this by developing a Core set of tests and assertions for documenting and improving the quality of Biodiversity Data.
 
 #### Achievements 2016-2017: 
 *	January 16-19, 2018 workshop was held at iDigBio in Gainesville, Florida to finalize the core tests and assertions. Attending were Lee Belbin and Arthur Chapman (sponsored by the ALA), John Wieczorek and Paul Morris (sponsored by Kurator), Paula Zermoglio and Alex Thompson (sponsored by iDigBio)
@@ -92,7 +92,7 @@ To develop a Core set of tests and assertions for documenting the quality and im
 Task Group 3 is led by **Miles Nicholls** from The Atlas of Living Australia, Canberra, Australia.
 
 #### Goal
-To develop a method for capturing Use Cases and document Use Cases collected from users.
+To document use cases in a structured format based on Toward A Conceptual Framework for the Assessment and Management of the Fitness for Use of Biodiversity Data (Veiga et al. 2017).  The use case template will be placed in a collaborative editing environment for completion and discussion.
 
 #### Achievements 2016-2017
 There has been minimal activity in TG3
