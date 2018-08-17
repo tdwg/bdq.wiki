@@ -92,7 +92,7 @@ There has been minimal activity in TG3
 *	No additional use cases have been submitted in the available form or spreadsheet since October 2017. Collecting Data Quality use cases requires active follow up   
 
 #### Plans for 2017-2018
-*	Using the methods developed by the task group collect, document and implement key use cases in the Atlas of Living Australia as filters or views   
+*	Using the methods developed by the task group: collect, document and implement key use cases in the Atlas of Living Australia as filters or views   
 *	Close TG3
 
 ## Task Group 4 – Vocabularies
