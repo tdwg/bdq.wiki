@@ -3,13 +3,13 @@ The TDWG-GBIF Data Quality Interest Group (DQIG) was formally approved by the TD
 
 Seminars and Interest Group meetings were held at TDWG2017 and are planned for TDWG2018, with two between-TDWG meetings held during the year. A major contribution to the SPNCH Data Quality Symposium is also planned at the joint SPNHC/TDWG meeting in Dunedin, New Zealand in August 2018.
 
-Three Task Groups have been established, viz
+The Interest Group manages four Task Groups. Three Task Groups were established in 2014, viz
 *	TG1 – A Framework for Data Quality – leader: Allan Koch Veiga
 *	TG2 – Data Quality Tests and Assertions – leader: Lee Belbin
 *	TG3 – Use Case Library – leader: Miles Nicholls
 
-Two more Task Groups are being considered, viz.
-*	Proposed TG4 – Vocabularies – Leader Paula Zermoglio
+One new Task Group was established and approved by the Executive since TDWG 2017.
+*	TG4 – Vocabularies – Leader Paula Zermoglio
 
 It was decided that the proposed Task Group on Invasive Organism Information was better placed elsewhere in TDWG and was not a good fit with the Data Quality Interest Group, although it was agreed that continued liaison with that Group was essential.
 
