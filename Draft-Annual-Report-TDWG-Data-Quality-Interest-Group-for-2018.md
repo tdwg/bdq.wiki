@@ -32,7 +32,7 @@ Significant highlights for the year were
 In the past twelve months, the DQIG has held many on-line meetings using Zoom, although time zones don’t always allow these to be as efficient as they may otherwise be.
 
 Two physical meetings were held during the year. 
-*	In January 2018, a highly productive meeting was held in Gainesville, USA to finalize the Tests and Assertions. Funding was provided by the Atlas of Living Australia (ALA), iDigBio and the Kurator project. In attendance were Lee Belbin (Chair), Arthur Chapman, John Wieczorek, Paul Morris, Paula Zermoglio and Alex Thompson. 
+*	In January 2018, a highly productive meeting was held in Gainesville, Florida to finalize the Tests and Assertions. Funding was provided by the Atlas of Living Australia (ALA), iDigBio and the Kurator project. In attendance were Lee Belbin (Chair), Arthur Chapman, John Wieczorek, Paul Morris, Paula Zermoglio and Alex Thompson. 
 
 *	Since the last report, a full day meeting was held on the Sunday preceding TDWG2017 in Ottawa, Canada. A report on that and other meetings held at TDWG2017 can be found on the GitHub at https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2017,-Ottawa-(Oct-2017).
 
