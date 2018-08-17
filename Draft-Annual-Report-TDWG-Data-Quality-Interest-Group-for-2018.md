@@ -92,7 +92,7 @@ To develop a set or Core tests and assertions for documenting the quality of Bio
 Task Group 3 is led by **Miles Nicholls** from The Atlas of Living Australia, Canberra, Australia.
 
 #### Goals
-A set of use cases that are in use by agencies and user communities to select records and/or data sets for particular purposes (March 2016). Extent of the report will be based on agencies and user communities that have responded.
+To develop a method for capturing Use Cases and document Use Cases collected from users.
 
 #### Achievements 2016-2017
 There has been minimal activity in TG3
