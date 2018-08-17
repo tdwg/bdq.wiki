@@ -59,6 +59,8 @@ Develop a conceptual framework that serves as a common ground for a collaborativ
     *	by implementation in at least two projects (Kurator and RCPol), 
     *	and documented in a PhD thesis and in a full paper in PLOS ONE, and has the subject of a lot of discussions around DQ in the context of Biodiversity Informatics. 
 
+#### Recommendations/plans on possible wind up of the Task Group
+*	It is planned to Wind up TG1 in the next twelve months
 
 #### Plans for 2018-2019:
 
@@ -93,7 +95,9 @@ There has been minimal activity in TG3
 
 #### Plans for 2017-2018
 *	Using the methods developed by the task group: collect, document and implement key use cases in the Atlas of Living Australia as filters or views   
-*	Close TG3
+
+#### Recommendations/plans on possible wind up of the Task Group
+*	It is planned to Wind up TG3 in the next twelve months
 
 ## Task Group 4 – Vocabularies
 Task Group 4 is led by **Paula Zermoglio** from the University of Buenos Aires, Buenos Aires, Argentina.
@@ -102,15 +106,28 @@ Task Group 4 is led by **Paula Zermoglio** from the University of Buenos Aires, 
 To create a framework within which to build biodiversity data vocabularies, particularly by developing a standard format for building TDWG vocabularies concerning the values used under the Darwin Core terms.
 
 #### Achievements 2016-2017: 
-The Task Group was established and the Charter approved by the TDWG Executive in February 2018.
+*	The Task Group was established and the Charter approved by the TDWG Executive in February 2018.
+*	At the time of this report it was expected that a Scoping Document and a current best practice for building vocabularies would be ready. However there were delays, and these documents are not yet ready.
+With respect to the goals proposed in the Charter, the group has:
+    1. Developed a preliminary version of the scoping document which is now open for input from all members of the Task Group and from the community at large through a link in the BDQ GitHub Repository. https://github.com/tdwg/bdq/blob/master/Vocabularies/README.md
+    2. Collected and are assessing already existing vocabularies across the community. These are being gathered in a Google Spreadsheet, linked in the BDQ GitHub Repository.
+    3. Evaluated the current state of data shared through aggregators in relation to the use of controlled values. Data is being gathered and some preliminary analyses are being performed. This is not yet open to the community.
+
 
 #### Plans for 2017-2018: 
-We plan to submit the charter before the end of the year (2017) and hope to begin with the task group activities Jan 2018. During 2018 our main goal will be to
-*	prepare a scoping document, 
-*	develop a standard format for building the vocabularies, 
-*	build an exemplary vocabulary using such format, and 
-*	develop a common repository for vocabularies.
+The workplan for the next twelve months includes the activities proposed in the charter:
 
+*	Finalizing Scoping Document.
+*	Development of a common repository for TDWG vocabularies-of-values. (Currently using GitHub)
+*	Development of a current best practice for building of TDWG vocabularies.
+*	Building of at least one exemplary vocabulary.
+*	Collection and assessment of already existing vocabularies across the community. (in progress)
+*	Identification of domain-specific groups that may be involved in the preparation of vocabularies.
+*	Finalizing in-depth evaluation of the current state of data shared through aggregators in relation to the use of controlled values.
+*	Preparation of a list of vocabularies needed for terms of the Darwin Core standard.
+
+#### Plans for Standards, etc.
+*	We do not plan to propose a new standard or any modification to existing ones, but intend to provide a current best practice for building TDWG vocabularies.
 
 ## DQIG Plans for 2017-2018
 Meetings at TDWG2018 will set the workplan for the next twelve months.  We hope to use the Symposium and working meeting at TDWG to identify and recruit new people to help progress the work of the group over the next twelve months.
