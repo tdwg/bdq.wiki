@@ -68,13 +68,13 @@ It is proposed that the next steps be:
 
 
 #### Recommendations/plans on possible wind up of the Task Group
-*	It is planned to Wind up TG1 in the next twelve months 
+*	It is planned to wind up TG1 in the next twelve months 
 
 ## Task Group 2 – Data Quality Tests and Assertions 
 Task Group 2 is led by **Lee Belbin** who is the Science Advisor to The Atlas of Living Australia and who works from Tasmania, Australia.
 
-#### Goals
-To develop a set or Core tests and assertions for documenting the quality of Biodiversity Data.
+#### Goal
+To develop a Core set of tests and assertions for documenting the quality and improving of Biodiversity Data.
 
 #### Achievements 2016-2017: 
 *	January 16-19, 2018 workshop was held at iDigBio in Gainesville, Florida to finalize the core tests and assertions. Attending were Lee Belbin and Arthur Chapman (sponsored by the ALA), John Wieczorek and Paul Morris (sponsored by Kurator), Paula Zermoglio and Alex Thompson (sponsored by iDigBio)
@@ -91,7 +91,7 @@ To develop a set or Core tests and assertions for documenting the quality of Bio
 ## Task Group 3 – Use Case Library
 Task Group 3 is led by **Miles Nicholls** from The Atlas of Living Australia, Canberra, Australia.
 
-#### Goals
+#### Goal
 To develop a method for capturing Use Cases and document Use Cases collected from users.
 
 #### Achievements 2016-2017
@@ -108,7 +108,7 @@ There has been minimal activity in TG3
 ## Task Group 4 – Vocabularies
 Task Group 4 is led by **Paula Zermoglio** from the University of Buenos Aires, Buenos Aires, Argentina.
 
-#### Aims: 
+#### Goal: 
 To create a framework within which to build biodiversity data vocabularies, particularly by developing a standard format for building TDWG vocabularies concerning the values used under the Darwin Core terms.
 
 #### Achievements 2016-2017: 
