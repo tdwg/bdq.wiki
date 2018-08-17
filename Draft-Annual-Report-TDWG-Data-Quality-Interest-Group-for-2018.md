@@ -72,7 +72,7 @@ Task Group 2 is led by **Lee Belbin** who is the Science Advisor to The Atlas of
 
 
 #### Achievements 2016-2017: 
-*	January 16-19, 2018 workshop was held at iDigBio in Gainesville, Florida to finalize the core tests and assertions. 
+*	January 16-19, 2018 workshop was held at iDigBio in Gainesville, Florida to finalize the core tests and assertions. Attending were Lee Belbin and Arthur Chapman (sponsored by the ALA), John Wieczorek, Paul Morris (sponsored by Kurator), Paula Zermoglio and Alex Thompson (sponsored by iDigBio)
 *	Completed the TG2 components of the manuscript on _Improving Biodiversity Data Quality through a Fitness for Use Framework_, but further edit will be required post discussions ending at the Dunedin meeting.
 *	An implementation of the core tests/assertions has been achieved by Paul Morris for Kurator: https://github.com/kurator-org/ffdq-api/tree/master/src/main/java/org/datakurator/ffdq/api 
 *	It is hoped that at least a draft suite of validation data and generic code for each test will be completed by the end of the 2018.
