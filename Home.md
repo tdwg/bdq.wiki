@@ -73,7 +73,7 @@ Three Task Groups were established after the TDWG2014. A fourth Task Group was p
 -    **Task Group 1: Biodiversity Data Quality Framework** (leader: Allan Koch Veiga)
 -    **Task Group 2: Biodiversity Data Quality Tests and Assertions** (leader: Lee Belbin)
 -    **Task Group 3: Biodiversity Data Quality Use Case Library** (leader: Miles Nicholls)
--    **Task Group 4 (Proposed): Vocabularies** (leader: Paula Zermoglio)
+-    **Task Group 4: Vocabularies** (leader: Paula Zermoglio)
 
 All annual Reports, reports from inter-TDWG meetings, and all key documents are published here on the Wiki.
 
