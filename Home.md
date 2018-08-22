@@ -1,4 +1,5 @@
-## TDWG GBIF Data Quality Interest Group Wiki
+# TDWG GBIF Data Quality Interest Group Wiki
+![Burchell's Zebra](https://farm9.staticflickr.com/8157/7547263896_370aa10051_k.jpg)
 
 ### Index to Documents
 
