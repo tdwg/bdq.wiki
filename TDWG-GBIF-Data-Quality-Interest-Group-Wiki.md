@@ -1,4 +1,4 @@
-![Burchell's Zebra](<a data-flickr-embed="true"  href="https://www.flickr.com/photos/arthur_chapman/7547263896" title="Equus quagga burchellii (Burchell&#x27;s Zebra)"><img src="https://farm9.staticflickr.com/8157/7547263896_370aa10051_k.jpg" width="2048" height="1365" alt="Equus quagga burchellii (Burchell&#x27;s Zebra)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>)
+![Burchell's Zebra](https://farm9.staticflickr.com/8157/7547263896_370aa10051_k.jpg)
 
 ## Index to Documents
 
