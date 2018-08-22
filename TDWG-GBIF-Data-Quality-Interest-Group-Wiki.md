@@ -1,8 +1,6 @@
-![Equus quagga burchellii](https://www.flickr.com/photos/arthur_chapman/7547263896)
+![Burchell's Zebra](<a data-flickr-embed="true"  href="https://www.flickr.com/photos/arthur_chapman/7547263896" title="Equus quagga burchellii (Burchell&#x27;s Zebra)"><img src="https://farm9.staticflickr.com/8157/7547263896_370aa10051_k.jpg" width="2048" height="1365" alt="Equus quagga burchellii (Burchell&#x27;s Zebra)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>)
 
-## TDWG/GBIF Data Quality Interest Group Wiki
-
-### Index to Documents
+## Index to Documents
 
 #### Charters
 -    [Biodiversity Data Quality Interest Group](https://www.tdwg.org/community/bdq/)
