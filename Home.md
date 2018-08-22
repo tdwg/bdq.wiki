@@ -1,4 +1,4 @@
-![Equus quagga burchellii (Burchell's Zebra)](https://www.flickr.com/photos/arthur_chapman/7547263896)
+![Equus quagga burchellii](https://www.flickr.com/photos/arthur_chapman/7547263896)
 
 ## TDWG/GBIF Data Quality Interest Group Wiki
 
