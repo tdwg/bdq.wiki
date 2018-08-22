@@ -1,4 +1,6 @@
-## Index to Documents
+## TDWG GBIF Data Quality Interest Group Wiki
+
+### Index to Documents
 
 #### Charters
 -    [Biodiversity Data Quality Interest Group](https://www.tdwg.org/community/bdq/)
