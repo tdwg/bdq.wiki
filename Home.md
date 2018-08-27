@@ -36,7 +36,7 @@
 -    [TG2 - Tests and Assertions Spreadsheet](https://docs.google.com/spreadsheets/d/1td7zJ9GH3WWhu0Pa1X-1fkaWk71U8qqr54-kkbfwbfE/edit#gid=1444049182)
 -    [TG2 - ALA Blog: International data quality workshops focus on fitness for use (Jan 2018)](https://www.ala.org.au/blogs-news/international-data-quality-workshops-focus-on-fitness-for-use/)
 -    [TG2 - Summary of Workshop held in Gainesville, Florida (Jan 2018)](https://github.com/tdwg/bdq/wiki/TDWG-DQIG---TG2-Workshop-on-Core-Tests-and-Assertions)
--    [TG2 - A Proposal-for-identifying-synthetic-data](https://github.com/tdwg/bdq/wiki/TG2---Proposal-for-identifying-synthetic-data)
+-    [TG2 - A Proposal for identifying synthetic data](https://github.com/tdwg/bdq/wiki/TG2---Proposal-for-identifying-synthetic-data)
 
 ***
 
