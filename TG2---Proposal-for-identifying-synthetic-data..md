@@ -6,7 +6,7 @@ Tests of the quality of biodiversity data will need data sets for the purpose of
 
 Use the values in the original source, without modification except: 
 
-If no dwc:datasetID is provided, add a value for dwc:datasetID, preferably the doi of the source data set in which the example record was found.
+If no dwc:datasetID is provided, add a value for dwc:datasetID, preferably the doi of the source data set in which the example record was found.  Data sets assembled for testing would be expected to contain data derived from a variety of original data set sources.
 
 ## Real data with synthetic modifications used as examples:
 
@@ -25,7 +25,9 @@ C. Include resource relationship terms in the modified example pointing at the o
 
     dwc:relatedResourceID = the ID (e.g. occurrenceID) for the original source record.
     dwc:relationshipOfResource = “source for modified example record”
-    dwc:relationshipRemarks:  Structured data specifying the original values for institutionID, institutionCode, collectionCode, collectionID, and occurrenceID, the doi for the data set the original example record was found in, a list of the modifications made to the original record, and potentially, a list of standard tests and expected test results that this example illustrates. 
+    dwc:relationshipRemarks: Structured data as below.
+
+dwc:relationshipRemarks: Structured data specifying the original values for institutionID, institutionCode, collectionCode, collectionID, and occurrenceID, the doi for the data set the original example record was found in, a list of the modifications made to the original record, and potentially, a list of standard tests and expected test results that this example illustrates. 
 
 ## Wholly Synthetic Data (not recommended)
 
