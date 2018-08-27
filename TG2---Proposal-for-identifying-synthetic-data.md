@@ -10,12 +10,12 @@ If no dwc:datasetID is provided, add a value for dwc:datasetID, preferably the d
 
 ## Real data with synthetic modifications used as examples:
 
-A. Provide values for record level terms to unambiguously mark the record as modified.
+A. Provide values for record level terms to unambiguously mark the record as modified.   [RFC 2606](https://tools.ietf.org/html/rfc2606) reserves the top level domain .invalid "_for use in online construction of domain names that are sure to be invalid and which it is obvious at a glance are invalid._"
 
-    dwc:institutionCode = **"example.org"**
-    dwc:institutionID = **“http://example.org/"**
-    dwc:collectionCode =  **"Modified Example"**
-    dwc:collectionID = **"urn:uuid:1887c794-7291-4005-8eee-1afbe9d7814e"**
+    dwc:institutionCode = "example.invalid"
+    dwc:institutionID = “http://example.invalid/"
+    dwc:collectionCode =  "Modified Example"
+    dwc:collectionID = "urn:uuid:1887c794-7291-4005-8eee-1afbe9d7814e"
 
 B. Provide a new GUID for the modified record.
  			
@@ -33,10 +33,10 @@ dwc:relationshipRemarks: Structured data specifying the original values for inst
 
 A. Provide values for record level terms to unambiguously mark the record as synthetic.
 
-    dwc:institutionCode = **"example.org"**
-    dwc:institutionID = **“http://example.org/"**
-    dwc:collectionCode =  **"Synthetic Example"**
-    dwc:collectionID = **"urn:uuid:0b1b9546-64aa-446b-bd9c-cbb0eacf4332"**
+    dwc:institutionCode = "example.invalid"
+    dwc:institutionID = “http://example.invalid/"
+    dwc:collectionCode =  "Synthetic Example"
+    dwc:collectionID = "urn:uuid:0b1b9546-64aa-446b-bd9c-cbb0eacf4332"
 
 B. Provide a new GUID for the synthetic record.
 
