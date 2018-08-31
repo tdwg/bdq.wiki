@@ -24,7 +24,7 @@ Little progress had been made over the past twelve months.  No new use cases wer
 
 The Task Group had achieved its objectives, and will be preparing a report for the executive over the next twelve months that will recommend the winding up of the Task Group. 
 
-### Proposed TG4 – Vocabularies
+### TG4 – Vocabularies
 
 **Status:** It was noted that the Task Group was formed earlier in 2018, and that work was beginning on the Scoping Document.
 
