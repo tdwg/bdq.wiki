@@ -2,7 +2,7 @@
 
 TDWG and SPNHC (Society for the Preservation of Natural History Collections) held joint meetings in Dunedin from 26-31 August 2018. The Data Quality Interest Group had a very busy and successful series of meetings and symposia - some as TDWG meetings and some as part of the SPNHC Agenda. 
 
-## Sunday Meeting
+# Sunday Meeting
 
 About 20-25 people attended various parts of the meeting throughout the day.  It was a good group of people that were willing to contribute to the deliberations of the Groups.
 ### TG1 – Framework for Data Quality 
@@ -51,5 +51,5 @@ Progressing paper is behind schedule. “_Improving Biodiversity Data Quality th
 
 Established at [BDQ Listserve](http://lists.tdwg.org/mailman/listinfo/tdwg-bdq)
 
-## Around the Rooms (DQ during the SPNHC and TDWG Meetings)
+# Around the Rooms (DQ during the SPNHC and TDWG Meetings)
 
