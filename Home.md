@@ -5,7 +5,7 @@
 
 #### Charters
 -    [Biodiversity Data Quality Interest Group](https://www.tdwg.org/community/bdq/)
--    [Task Group 1 - Biodiversity Data Quality Framework](https://www.tdwg.org/community/bdq/tg-1/)
+-    [Task Group 1 - Framework on Data Quality](https://www.tdwg.org/community/bdq/tg-1/)
 -    [Task Group 2 - Data Quality Tests and Assertions](https://www.tdwg.org/community/bdq/tg-2/)
 -    [Task Group 3 - Data Quality Use Cases](https://www.tdwg.org/community/bdq/tg-3/)
 -    [Task Group 4 - Best Practice for Development of Vocabularies of Value](https://www.tdwg.org/community/bdq/tg-4/)
@@ -75,9 +75,9 @@ The Interest Group is co-chaired by **Arthur Chapman** and **Antonio Mauro Sarai
 
 Three Task Groups were established after the TDWG2014. A fourth Task Group was established in 2018– viz.
    
--    **Task Group 1: Biodiversity Data Quality Framework** (leader: Allan Koch Veiga)
--    **Task Group 2: Biodiversity Data Quality Tests and Assertions** (leader: Lee Belbin)
--    **Task Group 3: Biodiversity Data Quality Use Case Library** (leader: Miles Nicholls)
+-    **Task Group 1: Framework on Data Quality** (leader: Allan Koch Veiga)
+-    **Task Group 2: Data Quality Tests and Assertions** (leader: Lee Belbin)
+-    **Task Group 3: Data Quality Use Case Library** (leader: Miles Nicholls)
 -    **Task Group 4: Best Practices for Development of Vocabularies of Value** (leader: Paula Zermoglio)
 
 All annual Reports, reports from inter-TDWG meetings, and all key documents are published here on the Wiki.
