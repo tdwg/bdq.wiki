@@ -14,7 +14,7 @@ Allan reported on achievements with the Framework and noted
 *    that there are ongoing projects on implementation with Kurator and RCPol
 *    the need to formalize the concepts (e.g. for the negative tests for which Paul Morris has a spec).
 *    Examine the steps needed to prepare a Standard. Paul Morris has an RDF Implementation that may be good for a **Technical Specification**
-*    Work on updating the Glossary/Vocabulary
+*    Work on updating the Glossary/Vocabulary with the aim of preparing a DQ Vocabulary as a **Data Standard**
 *    Prepare final report for the TDWG Executive
 
 **Schedule**
@@ -48,7 +48,7 @@ During the meetings at TDWG/SPNHC, all tests were finalized - needing only minor
      1.	   Once finalised, pull tests off GitHub Issues into a csv file
      2.	   Load up into an html/RDF document in preparation for a standard (Kurator has some scripts - will work with iDigBio and Lee)
 
-*    Extract terms of value from the tests as a first step in preparation of a Vocabulary of terms used in the Tests
+*    Extract terms of value from the tests as a first step in preparation of a Vocabulary.
 *    Reevaluate criteria for inclusion and exclusion of CORE tests.
 *    Coding is well advanced. A call for people to help with coding identified a small group that will continue with this activity. Kurator/iDigBio to coordinate.
 *    Prepare test dataset (this will be a real dataset with synthetic modifications). An explanation can be found at https://github.com/tdwg/bdq/wiki/TG2---Proposal-for-identifying-synthetic-data
