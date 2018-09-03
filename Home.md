@@ -8,7 +8,7 @@
 -    [Task Group 1 - Biodiversity Data Quality Framework](https://www.tdwg.org/community/bdq/tg-1/)
 -    [Task Group 2 - Biodiversity Data Quality Tests and Assertions](https://www.tdwg.org/community/bdq/tg-2/)
 -    [Task Group 3 - Biodiversity Data Quality Use Cases](https://www.tdwg.org/community/bdq/tg-3/)
--    [Task Group 4 - Vocabularies](https://www.tdwg.org/community/bdq/tg-4/)
+-    [Task Group 4 - Vocabularies of values](https://www.tdwg.org/community/bdq/tg-4/)
 #### Annual Reports of Interest Group
 -    [Annual Report for 2015](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2015)
 -    [Annual Report for 2016](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-GBIF-Data-Quality-Interest-Group-for-2016)
@@ -47,7 +47,7 @@
 
 ***
 
--    [TG4 - Vocabulary Task Group Workplan](https://github.com/tdwg/bdq/blob/master/Vocabularies/Workplan.md)
+-    [TG4 - Vocabularies of values Task Group Workplan](https://github.com/tdwg/bdq/blob/master/Vocabularies/Workplan.md)
 -    [TG4 - Preliminary list of Biodiversity-related Vocabularies](https://docs.google.com/spreadsheets/d/1SDbtZxEzg0t10OSNDPJN0XSye6mMOTTCIBH3xh-HUYA/edit#gid=0)
 
 ***
@@ -78,7 +78,7 @@ Three Task Groups were established after the TDWG2014. A fourth Task Group was e
 -    **Task Group 1: Biodiversity Data Quality Framework** (leader: Allan Koch Veiga)
 -    **Task Group 2: Biodiversity Data Quality Tests and Assertions** (leader: Lee Belbin)
 -    **Task Group 3: Biodiversity Data Quality Use Case Library** (leader: Miles Nicholls)
--    **Task Group 4: Vocabularies** (leader: Paula Zermoglio)
+-    **Task Group 4: Vocabularies of values** (leader: Paula Zermoglio)
 
 All annual Reports, reports from inter-TDWG meetings, and all key documents are published here on the Wiki.
 
