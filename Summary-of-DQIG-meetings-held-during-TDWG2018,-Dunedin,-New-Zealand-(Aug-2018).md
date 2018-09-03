@@ -63,7 +63,7 @@ Little progress had been made over the past twelve months.  No new use cases wer
 
 The Task Group had achieved its objectives, and will be preparing a report for the executive over the next twelve months that will recommend winding up the Task Group. A detailed summary of the project and results will be included in the paper being prepared for BISS (see below).
 
-### TG4 – Best Practice for development of Vocabularies of Value
+### TG4 – Best Practice for Development of Vocabularies of Value
 
 **Status:** It was noted that the Task Group was formed earlier in 2018, and that work was progressing on the Scoping Document.
 
