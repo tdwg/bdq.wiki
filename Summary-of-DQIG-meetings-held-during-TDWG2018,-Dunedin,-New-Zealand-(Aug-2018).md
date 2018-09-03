@@ -14,6 +14,7 @@ Allan reported on achievements with the Framework and noted
 *    that there are ongoing projects on implementation with Kurator and RCPol
 *    the need to formalize the concepts (e.g. for the negative tests for which Paul Morris has a spec).
 *    Examine the steps needed to prepare a Standard. Paul Morris has an RDF Implementation that may be good for a **Technical Specification**
+*    Work on updating the Glossary/Vocabulary
 *    Prepare final report for the TDWG Executive
 
 **Schedule**
@@ -47,7 +48,7 @@ During the meetings at TDWG/SPNHC, all tests were finalized - needing only minor
      1.	   Once finalised, pull tests off GitHub Issues into a csv file
      2.	   Load up into an html/RDF document in preparation for a standard (Kurator has some scripts - will work with iDigBio and Lee)
 
-*    Extract terms of value from the tests as a first step in preparation of a Data Quality Vocabulary
+*    Extract terms of value from the tests as a first step in preparation of a Vocabulary of terms used in the Tests
 *    Reevaluate criteria for inclusion and exclusion of CORE tests.
 *    Coding is well advanced. A call for people to help with coding identified a small group that will continue with this activity. Kurator/iDigBio to coordinate.
 *    Prepare test dataset (this will be a real dataset with synthetic modifications). An explanation can be found at https://github.com/tdwg/bdq/wiki/TG2---Proposal-for-identifying-synthetic-data
@@ -72,7 +73,7 @@ There was some discussion from some groups on what a Vocabulary should include a
 
 The current list of Vocabularies was advertised and people invited to add vocabularies to it. It was noted that a new column needed to be added to the Spreadsheet to record the native language(s) of the vocabularies included.
 
-Steve Baskauf clarified that the **TDWG Standards Documentation Standard** (https://www.tdwg.org/standards/sds/) that had a section on Vocabularies. It was noted that the **Vocabularies of Values Best Current Practices** Document must conform with that document, but that a Vocabularies of Values standard was still needed as the **TDWG Standards Documentation Standard** did not cover all the criteria needed - for example guides as to the type of vocabulary required (Thesaurus, Vocabulary, Dictionary, Ontology, etc.), synonymy, languages, etc.  It was also agreed that anyone looking for guidance on preparing a Vocabulary would be unlikely to look at the **TDWG Standards Documentation Standard** and thus a separate **Vocabularies of Values Best Current Practices** document was required.
+Steve Baskauf clarified that the **TDWG Standards Documentation Standard** (SDS; https://www.tdwg.org/standards/sds/) described how to create Data standards (for Vocabularies) as well as Best Current Practices documents. The **Vocabularies of Values Best Current Practices** Document must conform with that document, just as any vocabularies of values must also conform to the specifications set out in the SDS. The DQIG believes that a **Vocabularies of Values Best Current Practices** document is needed to provide more specific and common guidance on vocabularies of values construction and maintenance - for example, guidance on the type of vocabulary to use (Thesaurus, Vocabulary, Dictionary, Ontology, etc.), and how to deal with synonymy, multiple languages, etc.
 
 There was some discussion on the idea that Vocabularies that followed the Vocabularies Best Practice could somehow be "TDWG Accredited".  This would need much more discussion with the TAG and TDWG Executive further down the line.
 
@@ -114,8 +115,9 @@ Throughout the week of Symposia and Workshops, there was barely a session in whi
 ## Possible Future Standards
 Throughout the week, the possible standards arising from the work of the DQIG and the Task Groups were thought to include
 *    Framework - **Technical Specification** (RDF)
+*    Data Quality Vocabulary arising from the Framework - **Data Standard**
 *    Tests and Assertions - **Best Current Practices Document** OR **Applicability Statement** to the Framework TS (or maybe to Darwin Core)
-*    Data Quality Vocabulary - **Data Standard**
+*    Vocabulary of Terms used in the Tests and Assertions with links to the Framework Vocabulary - **Data Standard**
 *    Vocabularies of Values - **Best Current Practices Document** 
 
 
