@@ -50,7 +50,7 @@ Task group 1 is led by **Allan Koch Veiga** from the University of Säo Paulo, B
 #### Goal: 
 Develop a conceptual framework that serves as a common ground for a collaborative mapping of DQ needs and DQ methods, tools and DQ reports for DQ Assessment and Management based on data fitness for use.
 
-#### Achievements 2016-2017:
+#### Achievements 2017-2018:
 *	The main goal of the task group has been achieved and has been consolidated by the engagement of the other task groups on using the Framework as a common backbone, and by putting the framework in practice in initiatives such as the Kurator Project and the Online Pollen Catalogs Network (RCPol). 
 *	A contribution is being made to a new paper, entitled "Improving Biodiversity Data Quality through a Fitness for use Framework". This will spread and consolidate the principles and concepts in a more practical way 
 *	For the same purpose, in August 2018, the conceptual framework was presented in a webinar of the Biodiversity Informatics Training Curriculum (https://www.youtube.com/watch?v=FJ7HLjl5_fg)
@@ -76,14 +76,14 @@ Task Group 2 is led by **Lee Belbin** who is the Science Advisor to The Atlas of
 #### Goal
 To provide a report of the practical tests, rules, assertions, software and workflows associated with data quality of biodiversity-related records. To achieve this by developing a Core set of tests and assertions for documenting and improving the quality of Biodiversity Data.
 
-#### Achievements 2016-2017: 
+#### Achievements 2017-2018: 
 *	January 16-19, 2018 workshop was held at iDigBio in Gainesville, Florida to finalize the core tests and assertions. Attending were Lee Belbin and Arthur Chapman (sponsored by the ALA), John Wieczorek and Paul Morris (sponsored by Kurator), Paula Zermoglio and Alex Thompson (sponsored by iDigBio)
 *	Completed the TG2 components of the manuscript on _Improving Biodiversity Data Quality through a Fitness for Use Framework_, but further edit will be required post discussions ending at the Dunedin meeting.
 *	An implementation of the core tests/assertions has been achieved by Paul Morris for Kurator: https://github.com/kurator-org/ffdq-api/tree/master/src/main/java/org/datakurator/ffdq/api 
 *	It is hoped that at least a draft suite of validation data and generic code for each test will be completed by the end of the 2018.
 
 
-#### Plans for 2017-2018: 
+#### Plans for 2018-2019: 
 *	A round-up meeting of the Interest Group on the Sunday of prior to TDWG2018 in Dunedin will identify outstanding issues. During that meeting and the Conference, it is hoped that any outstanding issues will be identified and a strategy for solutions developed.
 *	**Standardization of the responses arising from the tests/assertions**. Results of discussions can be seen in https://github.com/tdwg/bdq/issues/142. This issue is linked with the work of the **Annotations Interest Group**: http://www.tdwg.org/activities/annotations/. We believe that the assertions arising from the tests should conform with the standard that will be proposed from this Interest Group. This will, we hope, imply that assertions will always be retained (and travel with) the associated data.
 
@@ -94,12 +94,12 @@ Task Group 3 is led by **Miles Nicholls** from The Atlas of Living Australia, Ca
 #### Goal
 To document use cases in a structured format based on Toward A Conceptual Framework for the Assessment and Management of the Fitness for Use of Biodiversity Data (Veiga et al. 2017).  The use case template will be placed in a collaborative editing environment for completion and discussion.
 
-#### Achievements 2016-2017
+#### Achievements 2017-2018
 There has been minimal activity in TG3
 
 *	No additional use cases have been submitted in the available form or spreadsheet since October 2017. Collecting Data Quality use cases requires active follow up   
 
-#### Plans for 2017-2018
+#### Plans for 2018-2019
 *	Using the methods developed by the task group: collect, document and implement key use cases in the Atlas of Living Australia as filters or views   
 
 #### Recommendations/plans on possible wind up of the Task Group
@@ -111,7 +111,7 @@ Task Group 4 is led by **Paula Zermoglio** from the University of Buenos Aires, 
 #### Goal: 
 To create a framework within which to build biodiversity data vocabularies, particularly by developing a standard format for building TDWG vocabularies concerning the values used under the Darwin Core terms.
 
-#### Achievements 2016-2017: 
+#### Achievements 2017-2018: 
 *	The Task Group was established and the Charter approved by the TDWG Executive in February 2018.
 *	At the time of this report it was expected that a Scoping Document and a current best practice for building vocabularies would be ready. However there were delays, and these documents are not yet ready.
 With respect to the goals proposed in the Charter, the group has:
@@ -120,7 +120,7 @@ With respect to the goals proposed in the Charter, the group has:
     3. Evaluated the current state of data shared through aggregators in relation to the use of controlled values. Data is being gathered and some preliminary analyses are being performed. This is not yet open to the community.
 
 
-#### Plans for 2017-2018: 
+#### Plans for 2018-2019: 
 The workplan for the next twelve months includes the activities proposed in the charter:
 
 *	Finalizing Scoping Document.
@@ -135,7 +135,7 @@ The workplan for the next twelve months includes the activities proposed in the 
 #### Plans for Standards, etc.
 *	We do not plan to propose a new standard or any modification to existing ones, but intend to provide a current best practice for building TDWG vocabularies.
 
-## DQIG Plans for 2017-2018
+## DQIG Plans for 2018-2019
 Meetings at TDWG2018 will set the workplan for the next twelve months.  We hope to use the Symposium and working meeting at TDWG to identify and recruit new people to help progress the work of the group over the next twelve months.
 It is planned that the next twelve months will be a major implementation phase, with continual liaison with key data aggregators (ALA, GBIF, iDigBio, SIBBR, OBIS), data custodians and data users. Tentative plans that we will take to the meeting at TDWG2018 include:
 *	Complete and submit paper to Biodiversity Information Science and Standards
