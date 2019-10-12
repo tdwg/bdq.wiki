@@ -190,12 +190,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
        </a>
     </td>
   </tr>
-  <tr>
-    <td style="width:20%">georeferenceVerificationStatus</td>
-    <td align="center"> :heavy_check_mark:
-    <td><td>
-    <td>{'requires verification', 'verified by collector', or 'verified by curator' }</td>
-  </tr>
+  
  
 
 
