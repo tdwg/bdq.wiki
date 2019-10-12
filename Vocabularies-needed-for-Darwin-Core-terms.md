@@ -218,7 +218,9 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td>taxonID, scientificNameID, acceptedNameUsageID, originalNameUsageID, taxonConceptID</td>
     <td align="center"> :heavy_check_mark:
     <td> <a href="https://github.com/tdwg/bdq/issues/70">
-         [1] </a>
+         [1] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/57">
+         [2] </a>
     </td>
     <td></td>
   </tr>  
@@ -238,7 +240,9 @@ List of the terms in the Darwin Core standard that have been identified as needi
          <a href="https://github.com/tdwg/bdq/issues/83">
          [6] </a>,
          <a href="https://github.com/tdwg/bdq/issues/28">
-         [7] </a>
+         [7] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/57">
+         [8] </a>
     </td>
     <td></td>
  </tr>
@@ -252,7 +256,9 @@ List of the terms in the Darwin Core standard that have been identified as needi
          <a href="https://github.com/tdwg/bdq/issues/46">
          [3] </a>,
          <a href="https://github.com/tdwg/bdq/issues/45">
-         [4] </a>
+         [4] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/57">
+         [5] </a>
     </td>
     <td></td>
  </tr>
@@ -264,7 +270,9 @@ List of the terms in the Darwin Core standard that have been identified as needi
          <a href="https://github.com/tdwg/bdq/issues/46">
          [2] </a>,
          <a href="https://github.com/tdwg/bdq/issues/45">
-         [3] </a>
+         [3] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/57">
+         [4] </a>
     </td>
     <td></td>
  </tr>
@@ -272,7 +280,9 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td>vernacularName</td>
     <td align="center"> :heavy_check_mark:
     <td> <a href="https://github.com/tdwg/bdq/issues/70">
-         [1] </a>
+         [1] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/57">
+         [2] </a>
     </td>
     <td></td>
  </tr>
@@ -282,7 +292,9 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td> <a href="https://github.com/tdwg/bdq/issues/162">
          [1] </a> ,
          <a href="https://github.com/tdwg/bdq/issues/163">
-         [2] </a>
+         [2] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/57">
+         [3] </a>
     </td>
     <td></td>
   </tr>
