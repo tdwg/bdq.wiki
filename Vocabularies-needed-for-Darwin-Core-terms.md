@@ -76,7 +76,15 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>occurrenceStatus *</td>
-    <td><td><td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/116">
+         [1] </a> ,
+         <a href="https://github.com/tdwg/bdq/issues/115">
+         [2] </a> ,
+         <a href="https://github.com/tdwg/bdq/issues/75">
+         [3] </a>
+    </td>
+    <td>
   </tr>
   <tr>
     <td>disposition</td>
