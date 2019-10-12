@@ -141,7 +141,7 @@ Meetings at TDWG2019 (Biodiversity Next) will set the workplan for the next twel
 *	Finalise Code and the Test Datasets for the Tests and Assertions
 *	Submit Tests and Assertions as a TDWG Standard
 *	Liaise with Annotations Interest Group on standardising Assertions as Annotations
-*	Hold working meeting in first half of 2020
+*	Hold working meeting for TG2 in first half of 2020 (funds and locations permitting)
 *	Continue liaison with ALA, GBIF, iDigBio and others on harmonizing/aligning Data Quality procedures.
 *	Encourage uptake of standard tests and assertions
 *	Outreach and dissemination of information
