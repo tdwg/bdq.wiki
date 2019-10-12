@@ -61,19 +61,108 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td><td><td>
   </tr>
   <tr>
-    <td>establishmentMeans</td>
-    <td align="center"> :heavy_check_mark: *
+    <td>establishmentMeans *</td>
+    <td align="center"> :heavy_check_mark:
     <td><td><td>
   </tr>
   <tr>
-    <td>occurrenceStatus</td>
-    <td align="center"> :heavy_check_mark: *
+    <td>occurrenceStatus *</td>
+    <td align="center"> :heavy_check_mark:
     <td><td><td>
   </tr>
   <tr>
     <td>disposition</td>
     <td align="center"> :heavy_check_mark:
     <td><td><td>
+  </tr>
+  <tr>
+    <td><i><b>Organism</b></i></td>
+    <td>organismScope</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td><td>
+    </td>
+  </tr>
+  <tr>
+    <td><i><b>Event</b></i></td>
+    <td>sampleSizeUnit</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td>
+    <td>
+       <a href="http://www.wurvoc.org/vocabularies/om-1.8/">
+       Ontology of Units of Measure
+       </a>
+      </td>
+  </tr>
+  <tr>
+    <td rowspan="11"><i><b>Location</b></i></td>
+    <td>higherGeographyID</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
+  </tr>
+   <tr>
+    <td>continent</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
+  </tr>
+  <tr>
+    <td>waterbody</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
+  </tr>
+  <tr>
+    <td>islandGroup</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
+  </tr>
+  <tr>
+    <td>island</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
+  </tr>
+  <tr>
+    <td>country</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
+  </tr>
+  <tr>
+    <td>countryCode</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2">
+       ISO 3166-1-alpha-2
+       </a>
+     </td>
   </tr>
 
 
