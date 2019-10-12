@@ -175,7 +175,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
     </td>
   </tr>
   <tr>
-    <td>verbatimCoordinateSystem</td>
+    <td style="width:20%">verbatimCoordinateSystem</td>
     <td align="center"> :heavy_check_mark:
     <td><td>
     <td></td>
