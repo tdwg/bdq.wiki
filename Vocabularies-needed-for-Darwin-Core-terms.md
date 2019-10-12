@@ -154,7 +154,9 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>country</td>
-    <td><td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/21">
+         [1] </a>
     <td>
       <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
        Getty Thesaurus of Geographic Names
@@ -172,7 +174,14 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>geodeticDatum</td>
-    <td><td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/102">
+         [1] </a> ,
+         <a href="https://github.com/tdwg/bdq/issues/60">
+         [2] </a> ,
+         <a href="https://github.com/tdwg/bdq/issues/59">
+         [3] </a>
+    </td>
     <td>
       <a href="https://www.epsg-registry.org/">
        EPSG
