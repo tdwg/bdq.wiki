@@ -212,7 +212,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
          <a href="https://github.com/tdwg/bdq/issues/56">
          [4] </a>,
          <a href="https://github.com/tdwg/bdq/issues/51">
-         [4] </a>
+         [5] </a>
     </td>
     <td>
       <a href="https://www.epsg-registry.org/">
