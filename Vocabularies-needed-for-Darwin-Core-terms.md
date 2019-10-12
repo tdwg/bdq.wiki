@@ -118,7 +118,13 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
    <tr>
     <td>continent</td>
-    <td><td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/95">
+         [1] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/139">
+         [2] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/118">
+         [3] </a>
     <td>
       <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
        Getty Thesaurus of Geographic Names
@@ -135,16 +141,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
     </td>
   </tr>
   <tr>
-    <td>islandGroup</td>
-    <td><td>
-    <td>
-      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
-       Getty Thesaurus of Geographic Names
-       </a>
-    </td>
-  </tr>
-  <tr>
-    <td>island</td>
+    <td>islandGroup, island</td>
     <td><td>
     <td>
       <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
@@ -156,7 +153,13 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td>country</td>
     <td align="center"> :heavy_check_mark:
     <td> <a href="https://github.com/tdwg/bdq/issues/21">
-         [1] </a>
+         [1] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/95">
+         [2] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/139">
+         [3] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/118">
+         [4] </a>
     <td>
       <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
        Getty Thesaurus of Geographic Names
@@ -165,12 +168,37 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>countryCode</td>
-    <td><td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/95">
+         [1] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/139">
+         [2] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/118">
+         [3] </a>
+    </td>
     <td>
       <a href="https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2">
        ISO 3166-1-alpha-2
        </a>
      </td>
+  </tr>
+  <tr>
+    <td>stateProvince, county, municipality</td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/95">
+         [1] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/139">
+         [2] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/118">
+         [3] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/56">
+         [4] </a>
+    </td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
   </tr>
   <tr>
     <td>geodeticDatum</td>
@@ -180,7 +208,11 @@ List of the terms in the Darwin Core standard that have been identified as needi
          <a href="https://github.com/tdwg/bdq/issues/60">
          [2] </a> ,
          <a href="https://github.com/tdwg/bdq/issues/59">
-         [3] </a>
+         [3] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/56">
+         [4] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/51">
+         [4] </a>
     </td>
     <td>
       <a href="https://www.epsg-registry.org/">
