@@ -191,14 +191,14 @@ List of the terms in the Darwin Core standard that have been identified as needi
     </td>
   </tr>
   <tr>
-    <td>georeferenceVerificationStatus</td>
+    <td style="width:50%">georeferenceVerificationStatus</td>
     <td align="center"> :heavy_check_mark:
     <td><td>
     <td>{'requires verification', 'verified by collector', or 'verified by curator' }</td>
   </tr>
   <tr>
     <td><i><b>Identification</b></i></td>
-    <td>identificationVerificationStatus</td>
+    <td style="width:50%">identificationVerificationStatus</td>
     <td align="center"> :heavy_check_mark:
     <td><td>
     <td>HISPID/ABCD</td>
