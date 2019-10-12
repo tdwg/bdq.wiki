@@ -195,7 +195,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td></td>
   </tr>
   <tr>
-    <td rowspan="2"><i><b>MeasurementOr Fact</b></i></td>
+    <td rowspan="2"><i><b>Measurement OrFact</b></i></td>
     <td>measurementType</td>
     <td><td>
     <td></td>
