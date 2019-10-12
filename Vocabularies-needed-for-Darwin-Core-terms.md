@@ -154,7 +154,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
     </td>
   </tr>
   <tr>
-    <td style="width:20%">verbatimCoordinateSystem</td>
+    <td>verbatimCoordinateSystem</td>
     <td><td>
     <td></td>
   </tr>
@@ -172,11 +172,49 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td><td>
     <td>{'requires verification', 'verified by collector', or 'verified by curator' }</td>
   </tr>
-<tr>
+  <tr>
     <td><i><b>Identification</b></i></td>
     <td>identificationVerificationStatus</td>
     <td><td>
     <td>HISPID/ABCD</td>
+  </tr>
+  <tr>
+    <td rowspan="3"><i><b>Taxon</b></i></td>
+    <td>taxonRank</td>
+    <td><td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>nomenclaturalCode</td>
+    <td><td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>taxonomicStatus</td>
+    <td><td>
+    <td></td>
+  </tr>
+  <tr>
+    <td rowspan="2"><i><b>MeasurementOrFact</b></i></td>
+    <td>measurementType</td>
+    <td><td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>measurementUnit</td>
+    <td><td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/International_System_of_Units#Base_units">
+       International System of Units (SI)
+       </a>
+     </td>
+  </tr>
+  <tr>
+    <td><i><b>ResourceRelationship</b></i></td>
+    <td>relationshipOfResource</td>
+    <td><td>
+    <td></td>
+  </tr>
 
  
 
