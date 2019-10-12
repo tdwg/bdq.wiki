@@ -10,7 +10,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <th align="left"><b>Recommended vocabulary</b></th>
   </tr>
   <tr>
-    <td rowspan="3"><i><b>Record-level</b></i></td>
+    <td rowspan="4"><i><b>Record-level</b></i></td>
     <td>dcterms:type</td>
     <td><td>
     <td>
@@ -23,6 +23,16 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td>dcterms:language</td>
     <td><td>
     <td>RFC 4646</td>
+  </tr>
+  <tr>
+    <td>dcterms:license</td>
+    <td align="center"> :heavy_check_mark:
+    <td> TG2-VALIDATION_LICENSE_NOTSTANDARD, TG2-AMENDMENT_LICENSE_STANDARDIZED</td>
+    <td>
+       <a href="https://creativecommons.org/">
+       Creative Commons
+      </a>
+    </td>
   </tr>
   <tr>
     <td>basisOfRecord</td>
