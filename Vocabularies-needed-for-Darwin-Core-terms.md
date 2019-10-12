@@ -4,16 +4,14 @@ List of the terms in the Darwin Core standard that have been identified as needi
 <table>
   <tr>
     <th align="left" style="width:10%"><b>Class</b></th>
-    <th align="left" style="width:20%"><b>Term</b></th>
-    <th align="center"><b>Needs vocabulary from definition / community use</b></th>
+    <th align="left"><b>Term</b></th>
     <th align="center"><b>Needs vocabulary for core tests</b></th>
     <th align="left"><b>Relevant tests</b></th>
     <th align="left"><b>Recommended vocabulary</b></th>
   </tr>
   <tr>
-    <td rowspan="3" style="width:10%"><i><b>Record-level</b></i></td>
+    <td rowspan="3"><i><b>Record-level</b></i></td>
     <td>dcterms:type</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
       <a href="http://dublincore.org/documents/dcmi-type-vocabulary/#H7">
@@ -23,13 +21,11 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>dcterms:language</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>RFC 4646</td>
   </tr>
   <tr>
     <td>basisOfRecord</td>
-    <td align="center"> :heavy_check_mark:
     <td align="center"> :heavy_check_mark:
     <td>
     <td>
@@ -41,51 +37,42 @@ List of the terms in the Darwin Core standard that have been identified as needi
   <tr>
     <td rowspan="7"><i><b>Occurrence</b></i></td>
     <td>sex</td>
-    <td align="center"> :heavy_check_mark:
     <td><td><td>
     </td>
   </tr>
   <tr>
     <td>lifeStage</td>
-    <td align="center"> :heavy_check_mark:
     <td><td><td>
   </tr>
   <tr>
     <td>reproductiveCondition</td>
-    <td align="center"> :heavy_check_mark:
     <td><td><td>
   </tr>
   <tr>
     <td>behavior</td>
-    <td align="center"> :heavy_check_mark:
     <td><td><td>
   </tr>
   <tr>
     <td>establishmentMeans *</td>
-    <td align="center"> :heavy_check_mark:
     <td><td><td>
   </tr>
   <tr>
     <td>occurrenceStatus *</td>
-    <td align="center"> :heavy_check_mark:
     <td><td><td>
   </tr>
   <tr>
     <td>disposition</td>
-    <td align="center"> :heavy_check_mark:
     <td><td><td>
   </tr>
   <tr>
     <td><i><b>Organism</b></i></td>
     <td>organismScope</td>
-    <td align="center"> :heavy_check_mark:
     <td><td><td>
     </td>
   </tr>
   <tr>
     <td><i><b>Event</b></i></td>
     <td>sampleSizeUnit</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
        <a href="http://www.wurvoc.org/vocabularies/om-1.8/">
@@ -96,7 +83,6 @@ List of the terms in the Darwin Core standard that have been identified as needi
   <tr>
     <td rowspan="11"><i><b>Location</b></i></td>
     <td>higherGeographyID</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
       <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
@@ -106,7 +92,6 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
    <tr>
     <td>continent</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
       <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
@@ -116,7 +101,6 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>waterbody</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
       <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
@@ -126,7 +110,6 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>islandGroup</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
       <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
@@ -136,7 +119,6 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>island</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
       <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
@@ -146,7 +128,6 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>country</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
       <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
@@ -156,7 +137,6 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>countryCode</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
       <a href="https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2">
@@ -166,7 +146,6 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td>geodeticDatum</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
       <a href="https://www.epsg-registry.org/">
@@ -176,13 +155,11 @@ List of the terms in the Darwin Core standard that have been identified as needi
   </tr>
   <tr>
     <td style="width:20%">verbatimCoordinate System</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td></td>
   </tr>
   <tr>
     <td>verbatimSRS</td>
-    <td align="center"> :heavy_check_mark:
     <td><td>
     <td>
       <a href="https://www.epsg-registry.org/">
