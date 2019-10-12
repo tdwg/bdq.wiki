@@ -58,8 +58,8 @@ Achievements 2018-2019:
 #### Plans for 2019-2020:
 
 It is proposed that the next steps be:
-*	consolidate and document all the outcomes around Task Group 1 in a comprehensive public final report
-*	wind up the Task Group and plan new efforts on the application of the framework to different contexts and projects.
+*	Consolidate and document all the outcomes around Task Group 1 in a comprehensive public final report
+*	**Wind up the Task Group** and plan new efforts on the application of the framework to different contexts and projects.
 Recommendations/plans on possible wind up of the Task Group
 *	It is planned to wind up TG1 in the next twelve months
 *	A recommended is proposed for a new Task Group to work on the development of a Standard.  This is yet to be defined.
