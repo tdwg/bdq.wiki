@@ -230,13 +230,13 @@ List of the terms in the Darwin Core standard that have been identified as needi
          <a href="https://github.com/tdwg/bdq/issues/123">
          [2] </a>,
          <a href="https://github.com/tdwg/bdq/issues/81">
-         [3] </a>
+         [3] </a>,
          <a href="https://github.com/tdwg/bdq/issues/22">
-         [4] </a>
+         [4] </a>,
          <a href="https://github.com/tdwg/bdq/issues/77">
-         [5] </a>
+         [5] </a>,
          <a href="https://github.com/tdwg/bdq/issues/83">
-         [6] </a>
+         [6] </a>,
          <a href="https://github.com/tdwg/bdq/issues/28">
          [7] </a>
     </td>
@@ -250,7 +250,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
          <a href="https://github.com/tdwg/bdq/issues/122">
          [2] </a>,
          <a href="https://github.com/tdwg/bdq/issues/46">
-         [3] </a>
+         [3] </a>,
          <a href="https://github.com/tdwg/bdq/issues/45">
          [4] </a>
     </td>
@@ -262,7 +262,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td> <a href="https://github.com/tdwg/bdq/issues/70">
          [1] </a>,
          <a href="https://github.com/tdwg/bdq/issues/46">
-         [2] </a>
+         [2] </a>,
          <a href="https://github.com/tdwg/bdq/issues/45">
          [3] </a>
     </td>
