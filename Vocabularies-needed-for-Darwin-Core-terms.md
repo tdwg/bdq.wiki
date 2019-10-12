@@ -214,20 +214,45 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td>HISPID/ABCD</td>
   </tr>
   <tr>
-    <td rowspan="6"><i><b>Taxon</b></i></td>
+    <td rowspan="8"><i><b>Taxon</b></i></td>
+    <td>taxonID, scientificNameID, acceptedNameUsageID, originalNameUsageID, taxonConceptID</td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/70">
+         [1] </a>
+    </td>
+    <td></td>
+  </tr>  
+  <tr>
     <td>higherClassification, kingdom, phylum, class, order, family</td>
     <td align="center"> :heavy_check_mark:
     <td> <a href="https://github.com/tdwg/bdq/issues/70">
          [1] </a> ,
          <a href="https://github.com/tdwg/bdq/issues/123">
-         [2] </a>
+         [2] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/81">
+         [3] </a>
+         <a href="https://github.com/tdwg/bdq/issues/22">
+         [4] </a>
+         <a href="https://github.com/tdwg/bdq/issues/77">
+         [5] </a>
+         <a href="https://github.com/tdwg/bdq/issues/83">
+         [6] </a>
+         <a href="https://github.com/tdwg/bdq/issues/28">
+         [7] </a>
     </td>
+    <td></td>
  </tr>
  <tr>
     <td>genus, subgenus, specificEpithet, infraspecificEpithet</td>
     <td align="center"> :heavy_check_mark:
     <td> <a href="https://github.com/tdwg/bdq/issues/70">
-         [1] </a>
+         [1] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/122">
+         [2] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/46">
+         [3] </a>
+         <a href="https://github.com/tdwg/bdq/issues/45">
+         [4] </a>
     </td>
     <td></td>
  </tr>
@@ -235,7 +260,11 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td>scientificName, scientificNameAuthorship</td>
     <td align="center"> :heavy_check_mark:
     <td> <a href="https://github.com/tdwg/bdq/issues/70">
-         [1] </a>
+         [1] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/46">
+         [2] </a>
+         <a href="https://github.com/tdwg/bdq/issues/45">
+         [3] </a>
     </td>
     <td></td>
  </tr>
