@@ -66,7 +66,7 @@
 
 -    Belbin, L. and A.D.Chapman (2017). [_A Bite from the Core - testing for data quality_](https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing). Darwin Core Hour Webinar 8 [([Vimeo](https://vimeo.com/239698443)]
 -    Veiga A.K. (2016). _A conceptual framework on biodiversity data quality_ [online]. São Paulo : Escola Politécnica, University of São Paulo. Doctoral Thesis in Sistemas Digitais. [cited 2017-05-15]. http://www.teses.usp.br/teses/disponiveis/3/3141/tde-17032017-085248/.
--    Veiga A.K. (2018). _Biodiversity Informatis Seminar #38: A Fitness-for-use Approach for Biodiversity Data Quality Assessment and Management_ [video]. São Paulo : Escola Politécnica, University of São Paulo. Doctoral Thesis in Sistemas Digitais. [cited 2017-05-15]. https://www.youtube.com/watch?v=FJ7HLjl5_fg.
+-    Veiga A.K. (2018). _Biodiversity Informatis Seminar #38: A Fitness-for-use Approach for Biodiversity Data Quality Assessment and Management_ [vimeo]. São Paulo : Escola Politécnica, University of São Paulo. Doctoral Thesis in Sistemas Digitais. [cited 2017-05-15]. https://www.youtube.com/watch?v=FJ7HLjl5_fg.
 -    Veiga, A.K., A.M.Saraiva, A.D.Chapman, P.J.Morris, C.Gendreau, D.Schigel and T.J.Robertson (2017). _A conceptual framework for quality assessment and management of biodiversity data_. PLOS ONE 12 (6): https://doi.org/10.1371/journal.pone.0178731
 -    Zermoglio, P. (2017). [_Thousands of Shades for "Controlled" Vocabularies_](https://docs.google.com/presentation/d/1rA2Y6U3CryNKQtAJcg9CvQ7GvOgn0_IlgMBg2KT29mE/edit?usp=sharing). Darwin Core Hour Webinar 2 [[Vimeo](https://vimeo.com/album/4407185/video/212404502)]
 
