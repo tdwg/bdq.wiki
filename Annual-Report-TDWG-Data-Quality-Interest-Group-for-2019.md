@@ -103,7 +103,7 @@ Plans for 2019-2020
 *	Using the methods developed by the task group: collect, document and implement key use cases in the Atlas of Living Australia as filters or views
 *	Prepare a comprehensive report as part of the paper to be published in the Biodiversity Information Science and Standards Journal later in 2019.
 Recommendations/plans on possible wind up of the Task Group
-*	It is planned to Wind up TG3 in the next twelve months
+*	It is planned to **Wind up TG3** in the next twelve months
 
 ## Task Group 4 – Vocabularies of Values
 
