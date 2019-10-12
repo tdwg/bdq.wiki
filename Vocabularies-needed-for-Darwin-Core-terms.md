@@ -38,4 +38,28 @@ List of the terms in the Darwin Core standard that have been identified as needi
       </a>
      </td>
   </tr>
+  <tr>
+    <td rowspan="7"><i><b>Occurrence</b></i></td>
+    <td>sex</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td><td>
+    </td>
+  </tr>
+  <tr>
+    <td>lifeStage</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td><td>
+  </tr>
+  <tr>
+    <td>reproductiveCondition</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td><td>
+  </tr>
+  <tr>
+    <td>behavior</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td><td>
+  </tr>
+
+
   
