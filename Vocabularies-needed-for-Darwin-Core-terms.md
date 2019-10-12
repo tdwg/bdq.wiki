@@ -27,7 +27,11 @@ List of the terms in the Darwin Core standard that have been identified as needi
   <tr>
     <td>dcterms:license</td>
     <td align="center"> :heavy_check_mark:
-    <td> TG2-VALIDATION_LICENSE_NOTSTANDARD, TG2-AMENDMENT_LICENSE_STANDARDIZED</td>
+    <td> <a href="https://github.com/tdwg/bdq/issues/38">
+         [1] </a> ,
+         <a href="https://github.com/tdwg/bdq/issues/133">
+         [2] </a>
+    </td>
     <td>
        <a href="https://creativecommons.org/">
        Creative Commons
@@ -37,7 +41,11 @@ List of the terms in the Darwin Core standard that have been identified as needi
   <tr>
     <td>basisOfRecord</td>
     <td align="center"> :heavy_check_mark:
-    <td>
+    <td> <a href="https://github.com/tdwg/bdq/issues/104">
+         [1] </a> ,
+         <a href="https://github.com/tdwg/bdq/issues/63">
+         [2] </a>
+    </td>
     <td>
       <a href="http://rs.tdwg.org/dwc/terms/index.htm">
        Darwin Core classes
