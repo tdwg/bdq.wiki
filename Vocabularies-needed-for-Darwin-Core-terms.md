@@ -389,4 +389,4 @@ List of the terms in the Darwin Core standard that have been identified as needi
 
   </table>
 
-\* this terms are currently in review following......
+\* These terms are currently in review following the work of the [Invasive Organism Information Task Group](https://www.tdwg.org/community/species/invasive-organisms/) of the Species Information Interest Group
