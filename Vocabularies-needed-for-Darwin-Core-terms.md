@@ -4,7 +4,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
 <table>
   <tr>
     <th align="left" style="width:10%"><b>Class</b></th>
-    <th align="left"><b>Term</b></th>
+    <th align="left" style="width:80%"><b>Term</b></th>
     <th align="center"><b>Needs vocabulary from definition / community use</b></th>
     <th align="center"><b>Needs vocabulary for core tests</b></th>
     <th align="left"><b>Relevant tests</b></th>
