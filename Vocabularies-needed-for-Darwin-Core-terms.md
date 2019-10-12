@@ -214,7 +214,40 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td>HISPID/ABCD</td>
   </tr>
   <tr>
-    <td rowspan="3"><i><b>Taxon</b></i></td>
+    <td rowspan="6"><i><b>Taxon</b></i></td>
+    <td>higherClassification, kingdom, phylum, class, order, family</td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/70">
+         [1] </a> ,
+         <a href="https://github.com/tdwg/bdq/issues/123">
+         [2] </a>
+    </td>
+ </tr>
+ <tr>
+    <td>genus, subgenus, specificEpithet, infraspecificEpithet</td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/70">
+         [1] </a>
+    </td>
+    <td></td>
+ </tr>
+ <tr>
+    <td>scientificName, scientificNameAuthorship</td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/70">
+         [1] </a>
+    </td>
+    <td></td>
+ </tr>
+ <tr>
+    <td>vernacularName</td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/70">
+         [1] </a>
+    </td>
+    <td></td>
+ </tr>
+ <tr>
     <td>taxonRank</td>
     <td align="center"> :heavy_check_mark:
     <td> <a href="https://github.com/tdwg/bdq/issues/162">
