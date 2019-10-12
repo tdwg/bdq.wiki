@@ -39,6 +39,7 @@
 -    [TG2 - ALA Blog: International data quality workshops focus on fitness for use (Jan 2018)](https://www.ala.org.au/blogs-news/international-data-quality-workshops-focus-on-fitness-for-use/)
 -    [TG2 - Summary of Workshop held in Gainesville, Florida (Jan 2018)](https://github.com/tdwg/bdq/wiki/TDWG-DQIG---TG2-Workshop-on-Core-Tests-and-Assertions)
 -    [TG2 - A Proposal for identifying synthetic data](https://github.com/tdwg/bdq/wiki/TG2---Proposal-for-identifying-synthetic-data)
+-    [TG2 - Data Quality Task Group 2: Tests and Assertions - Abstract _Biodiversity Information Science and Standards_ 3: e35626](https://biss.pensoft.net/article/35626/)
 
 ***
 
