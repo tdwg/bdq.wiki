@@ -13,7 +13,7 @@ Discussions with the broad membership are held on **[Data Quality GitHub](https:
 
 The Interest Group is currently writing a paper for the TDWG Journal **Biodiversity Information Science and Standards**: _Developing Standards for Improved Data Quality and for Selecting Fit for Use Biodiversity Data_. It is hoped to have the paper completed and submitted shortly after the 2019 TDWG meeting. There has been some hold-up with this paper as we have needed to finalize a Case Study, and this has caused a refining of some of the tests.
 
-##Standouts
+## Standouts
 
 Significant highlights for the year were
 
