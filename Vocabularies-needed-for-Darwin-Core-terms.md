@@ -208,11 +208,21 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td>{'requires verification', 'verified by collector', or 'verified by curator' }</td>
   </tr>
   <tr>
-    <td><i><b>Identification</b></i></td>
+    <td rowspan="2"><i><b>Identification</b></i></td>
     <td>identificationVerificationStatus</td>
     <td><td>
     <td>HISPID/ABCD</td>
   </tr>
+  <tr>
+    <td>identificationQualifier</td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/106">
+         [1] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/97">
+         [2] </a>
+    </td>
+    <td></td>
+  </tr>  
   <tr>
     <td rowspan="8"><i><b>Taxon</b></i></td>
     <td>taxonID, scientificNameID, acceptedNameUsageID, originalNameUsageID, taxonConceptID</td>
@@ -262,7 +272,9 @@ List of the terms in the Darwin Core standard that have been identified as needi
          <a href="https://github.com/tdwg/bdq/issues/57">
          [5] </a>,
          <a href="https://github.com/tdwg/bdq/issues/106">
-         [6] </a>
+         [6] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/97">
+         [7] </a>
     </td>
     <td></td>
  </tr>
@@ -280,7 +292,9 @@ List of the terms in the Darwin Core standard that have been identified as needi
          <a href="https://github.com/tdwg/bdq/issues/71">
          [5] </a>,
          <a href="https://github.com/tdwg/bdq/issues/106">
-         [6] </a>
+         [6] </a>,
+         <a href="https://github.com/tdwg/bdq/issues/97">
+         [7] </a>
     </td>
     <td></td>
  </tr>
