@@ -77,10 +77,14 @@ The Interest Group is co-chaired by **Arthur Chapman** and **Antonio Mauro Sarai
 
 Three Task Groups were established after the TDWG2014. A fourth Task Group was established in 2018– viz.
    
--    **Task Group 1: Framework on Data Quality** (leader: Allan Koch Veiga)
--    **Task Group 2: Data Quality Tests and Assertions** (leader: Lee Belbin)
--    **Task Group 3: Data Quality Use Case Library** (leader: Miles Nicholls)
--    **Task Group 4: Best Practices for Development of Vocabularies of Value** (leader: Paula Zermoglio)
+
+- ### [Task Group 1 (Framework on Data Quality) - leader Allan Koch](https://tdwg.github.io/bdq/tg1/site)
+
+- ### [Task Group 2 ( Data Quality Tests and Assertions) - leader Lee Belbin](https://github.com/tdwg/bdq/blob/master/tg2/README.md)
+
+- ### [Task Group 3 (Data Quality Use Cases - leader Miles Nicholls)](https://github.com/tdwg/bdq/blob/master/tg3/README.md)
+
+- ### [Task Group 4 (Best Practices for Development of Vocabularies of Value) - leader Paula Zermoglio](https://github.com/tdwg/bdq/blob/master/tg4/README.md)
 
 All annual Reports, reports from inter-TDWG meetings, and all key documents are published here on the Wiki.
 
