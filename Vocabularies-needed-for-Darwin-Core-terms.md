@@ -60,6 +60,23 @@ List of the terms in the Darwin Core standard that have been identified as needi
     <td align="center"> :heavy_check_mark:
     <td><td><td>
   </tr>
+  <tr>
+    <td>establishmentMeans</td>
+    <td align="center"> :heavy_check_mark: *
+    <td><td><td>
+  </tr>
+  <tr>
+    <td>occurrenceStatus</td>
+    <td align="center"> :heavy_check_mark: *
+    <td><td><td>
+  </tr>
+  <tr>
+    <td>disposition</td>
+    <td align="center"> :heavy_check_mark:
+    <td><td><td>
+  </tr>
 
 
-  
+  </table>
+
+\* this terms are currently in review following......
