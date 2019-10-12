@@ -216,7 +216,12 @@ List of the terms in the Darwin Core standard that have been identified as needi
   <tr>
     <td rowspan="3"><i><b>Taxon</b></i></td>
     <td>taxonRank</td>
-    <td><td>
+    <td align="center"> :heavy_check_mark:
+    <td> <a href="https://github.com/tdwg/bdq/issues/162">
+         [1] </a> ,
+         <a href="https://github.com/tdwg/bdq/issues/163">
+         [2] </a>
+    </td>
     <td></td>
   </tr>
   <tr>
