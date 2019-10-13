@@ -50,7 +50,7 @@
 ***
 
 -    [TG4 - Vocabularies of values Task Group Workplan](https://github.com/tdwg/bdq/blob/master/Vocabularies/Workplan.md)
--    [TG4 - Vocabularies of values Scoping Document](https://docs.google.com/document/d/1WXHpnXrNxDiaOI6LgypCJavj4iC6qB1VLGXDSBF8RnM/edit?usp=sharing)
+-    [TG4 - Vocabularies of values Scoping Document](https://github.com/tdwg/bdq/blob/master/tg4/Scoping%20Document.md)
 -    [TG4 - Preliminary list of Biodiversity-related Vocabularies](https://docs.google.com/spreadsheets/d/1SDbtZxEzg0t10OSNDPJN0XSye6mMOTTCIBH3xh-HUYA/edit#gid=0)
 -    [TG4 - Vocabularies needed for Darwin Core Terms](https://github.com/tdwg/bdq/wiki/Vocabularies-needed-for-Darwin-Core-terms)
 
