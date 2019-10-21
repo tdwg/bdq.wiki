@@ -54,7 +54,7 @@
 -    [TG4 - Preliminary list of Biodiversity-related Vocabularies](https://docs.google.com/spreadsheets/d/1SDbtZxEzg0t10OSNDPJN0XSye6mMOTTCIBH3xh-HUYA/edit#gid=0)
 -    [TG4 - Vocabularies needed for Darwin Core Terms](https://github.com/tdwg/bdq/wiki/Vocabularies-needed-for-Darwin-Core-terms)
 -    [TG4 - Vocabularies of values Workshop - Biodiversity Next, Leiden Oct 2019](http://tiny.cc/d8uvez)
--    [TDWG Standards Documentation Specification](http://tiny.cc/vdvvez)
+-    [TDWG Standards Documentation Specification](https://github.com/tdwg/vocab/blob/master/sds/documentation-specification.md)
 
 
 ***
