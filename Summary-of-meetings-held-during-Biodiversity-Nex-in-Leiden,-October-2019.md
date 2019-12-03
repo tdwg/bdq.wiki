@@ -30,14 +30,14 @@ It was agreed that Task Group 3 be wound up. The paper currently being prepared 
 Paula Zermoglio, Task Group leader, ran a workshop on the morning of Monday 21st October. As an introduction, she presented a Power Point that covered most of the issues. This presentation can be found at http://tiny.cc/d8uvez. 
 She covered topics such as 
 
-* 	the difference between
+*  	The difference between
     *      Controlled Vocabularies
     *      Thesauri
     *	   Ontologies.
 * 	The need for Vocabularies of Values 
     * 	   For Darwin Core Terms
     * 	   For the Tests as part of Task Group 2.
-* 	and laid out the process to be followed over the next period.  
+*  	and laid out the process to be followed over the next period.  
 
 She talked about the TDWG Standards Documentation Specification. She noted that the Standards have several parts (see the Power Point presentation), and that these included
 
