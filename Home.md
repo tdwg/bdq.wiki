@@ -25,6 +25,7 @@
 -    [Notes from the Joint Data Quality/Annotations Interest Groups meeting at SPNHC (Jun 2017)](https://github.com/tdwg/annotations/blob/master/Meetings/DQIG_AIG_SPNHC2017/Notes.md)
 -    [Summary of DQIG meetings during TDWG2017, Ottawa, Canada (Oct 2017)](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2017,-Ottawa-(Oct-2017))
 -    [Summary of DQIG Meetings held during TDWG2018, Dunedin, New Zealand](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-held-during-TDWG2018,-Dunedin,-New-Zealand-(Aug-2018))
+-    [Summary of DQIG Meetings held during Biodiversity Next (TDWG2019), Leiden, The N etherlands](https://github.com/tdwg/bdq/wiki/Summary-of-meetings-held-during-Biodiversity-Nex-in-Leiden,-October-2019))
 
 #### Other Reports and Documents
 -    [TG1 - Veiga, A.K. et al., _A conceptual framework for quality assessment and management of biodiversity data_. PLOS ONE 12 (6):](https://doi.org/10.1371/journal.pone.0178731)
