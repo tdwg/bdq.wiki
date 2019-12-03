@@ -31,12 +31,12 @@ Paula Zermoglio, Task Group leader, ran a workshop on the morning of Monday 21st
 She covered topics such as 
 
 *  	The difference between
-    *      Controlled Vocabularies
-    *      Thesauri
-    *	   Ontologies.
+    *	Controlled Vocabularies
+    *	Thesauri
+    *	Ontologies.
 * 	The need for Vocabularies of Values 
-    * 	   For Darwin Core Terms
-    * 	   For the Tests as part of Task Group 2.
+    *	For Darwin Core Terms
+    *	For the Tests as part of Task Group 2.
 *  	and laid out the process to be followed over the next period.  
 
 She talked about the TDWG Standards Documentation Specification. She noted that the Standards have several parts (see the Power Point presentation), and that these included
