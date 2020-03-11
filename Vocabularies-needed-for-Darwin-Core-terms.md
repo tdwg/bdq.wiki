@@ -22,7 +22,7 @@ List of the terms in the Darwin Core standard that have been identified as needi
   <tr>
     <td>dcterms:language</td>
     <td><td>
-    <td>RFC 4646</td>
+    <td>RFC 5646</td>
   </tr>
   <tr>
     <td>dcterms:license</td>
