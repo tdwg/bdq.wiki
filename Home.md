@@ -69,6 +69,7 @@
 #### Publications
 
 -    Belbin L & Chapman AD (2017). [_A Bite from the Core - testing for data quality_](https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing). Darwin Core Hour Webinar 8 [([Vimeo](https://vimeo.com/239698443)]
+-    Chapman AD, Belbin L, Zermoglio PF, Wieczorek J, Morris PJ, Nicholls M, Rees ER, Veiga AK, Thompson A, Saraiva AM, James SA, Gendreau C, Benson A, Schigel D (2020). _Developing Standards for Improved Data Quality and for Selecting Fit for Use Biodiversity Data_. Biodiversity Information Science and Standards 4: e50889. https://doi.org/10.3897/biss.4.50889
 -    Veiga AK (2016). _A conceptual framework on biodiversity data quality_ [online]. São Paulo : Escola Politécnica, University of São Paulo. Doctoral Thesis in Sistemas Digitais. [cited 2017-05-15]. http://www.teses.usp.br/teses/disponiveis/3/3141/tde-17032017-085248/.
 -    Veiga AK (2018). _Biodiversity Informatis Seminar #38: A Fitness-for-use Approach for Biodiversity Data Quality Assessment and Management_ [vimeo]. São Paulo : Escola Politécnica, University of São Paulo. Doctoral Thesis in Sistemas Digitais. [cited 2017-05-15]. https://www.youtube.com/watch?v=FJ7HLjl5_fg.
 -    Veiga AK, Saraiva AM, Chapman AD, Morris PJ, Gendreau C, Schigel D, & Robertson TJ (2017). _A conceptual framework for quality assessment and management of biodiversity data_. PLOS ONE 12 (6): https://doi.org/10.1371/journal.pone.0178731
