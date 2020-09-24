@@ -70,7 +70,7 @@
 
 -    Belbin L & Chapman AD (2017). [_A Bite from the Core - testing for data quality_](https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing). Darwin Core Hour Webinar 8 [([Vimeo](https://vimeo.com/239698443)]
 -    Chapman AD, Belbin L, Zermoglio PF, Wieczorek J, Morris PJ, Nicholls M, Rees ER, Veiga AK, Thompson A, Saraiva AM, James SA, Gendreau C, Benson A, Schigel D (2020). _Developing Standards for Improved Data Quality and for Selecting Fit for Use Biodiversity Data_. Biodiversity Information Science and Standards 4: e50889. https://doi.org/10.3897/biss.4.50889
-     - Chapman AD, Wieczorek JR, Belbin L, Morris PJ, Koch AK (2020). Suppl. material 1: Vocabulary of Terms used for the TDWG Task Group on Data Quality Tests and Assertions. https://biss.pensoft.net/article/download/suppl/5449427/.
+      - Chapman AD, Wieczorek JR, Belbin L, Morris PJ, Koch AK (2020). Suppl. material 1: Vocabulary of Terms used for the TDWG Task Group on Data Quality Tests and Assertions. https://biss.pensoft.net/article/download/suppl/5449427/.
      - Rees ER, Nicholls M (2020). Suppl. material 2: Data Quality Use Case Study Result. https://biss.pensoft.net/article/download/suppl/5255738/.
      - Wieczorek JR (2020). Suppl. material 3: Counts of occurrence records in 2019-04-15 snapshot of GBIF for date-related validation tests. https://biss.pensoft.net/article/download/suppl/5255739/. 
      - Belbin L, Chapman AD, Wieczorek JR, Zermoglio PF, Morris PJ (2020). Suppl. material 4: TG2 Test Descriptions. https://biss.pensoft.net/article/download/suppl/5411743/.
