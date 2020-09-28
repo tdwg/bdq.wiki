@@ -15,6 +15,7 @@
 -    [Annual Report for 2017](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2017)
 -    [Annual Report for 2018](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2018)
 -    [Annual Report for 2019](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2019)
+-    [Annual Report for 2020](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2020)
 
 #### Between TDWG Meeting Reports
 
