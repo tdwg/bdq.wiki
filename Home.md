@@ -9,7 +9,7 @@
 -    [Task Group 2 - Data Quality Tests and Assertions](https://www.tdwg.org/community/bdq/tg-2/)
 -    [Task Group 3 - Data Quality Use Cases](https://www.tdwg.org/community/bdq/tg-3/)
 -    [Task Group 4 - Best Practice for Development of Vocabularies of Value](https://www.tdwg.org/community/bdq/tg-4/)
-#### Annual Reports of Interest Group
+#### Annual Reports of Interest Group and Task Groups
 -    [Annual Report for 2015](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2015)
 -    [Annual Report for 2016](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-GBIF-Data-Quality-Interest-Group-for-2016)
 -    [Annual Report for 2017](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2017)
