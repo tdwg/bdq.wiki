@@ -36,28 +36,34 @@ TDWG Biodiversity Data Quality Interest Group: Task Group 2 (Data Quality Tests 
 
 This document contains ... 
 
-### 1.1. Status of the content of this document
+### 1.1 Audience
+<!---Extract something form 1.5 below?--->
+
+### 1.2. Status of the content of this document
 
 Section 1 is informative.  Section 2 is informative.  Portions of sections 3-6 are informative, and portions are normative.  These are marked as such.
 
-### 1.2 RFC 2119 keywords
+### 1.3 RFC 2119 keywords
 
 The key words “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL NOT”, “SHOULD”, “SHOULD NOT”, “RECOMMENDED”, “MAY”, and “OPTIONAL” in this document are to be interpreted as described in RFC 2119.
 
-### 1.3 Namespace abbreviations (Paul and John)
+### 1.4 Namespace abbreviations (Paul and John)
 
 The following namespace abbreviations are used in this document:
 
-* Abbreviation	IRI
-* Abbreviation	IRI
-* bdq:	https://rs.tdwg.org/bdq/terms/
-* bdqffdq:	https://rs.tdwg.org/bdq/ffdq/
-* dwc:	https://rs.tdwg.org/dwc/terms/
-* dwciri:	https://rs.tdwg.org/dwc/iri/
-* dc:	https://purl.org/dc/elements/1.1/
-* dcterms:	https://purl.org/dc/terms/
 
-### 1.4 About the tests, their use and specifications. (Lee)
+| **Prefix**   | **Namespace**                                    |
+|--------------|--------------------------------------------------|
+| bdq          | https://rs.tdwg.org/bdq/terms/                   |
+| bdqffdq      | https://rs.tdwg.org/bdq/ffdq/                    |
+| dc           | https://purl.org/dc/elements/1.1/                |
+| dcterms      | https://purl.org/dc/elements/1.1/                |
+| dwc          | http://rs.tdwg.org/dwc/terms/                    |
+| dwciri       | http://rs.tdwg.org/dwc/iri/                      |
+| oa           |                                                  |
+| owl          | http://www.w3.org/2002/07/owl#                   |
+
+### 1.5 About the tests, their use and specifications. (Lee)
 
 This standard is a specification of tests for the quality of biodiversity data, not a specification of the quality to which biodiversity data are expected to conform. ‘Fitness for use’ of a biodiversity data record will greatly depend on the use to which it is applied.
 
@@ -71,7 +77,7 @@ The test specifications all assume that data are presented to the tests in struc
 
 The core tests are all defined as single record-level tests, working on a set of data structured into Darwin Core terms. None of the tests rely on more than a single Darwin Core encoded record, but may require reference to external data such as standard vocabularies of terms or names. The test results may be accumulated across multiple records, for example 75% of the records do not have a valid value for dwc:basisOfRecord.
 
-### 1.5 Test Specifications
+### 1.6 Test Specifications
 
 **Title**: A standardised, human readable name of the test-assertion based on the template OUTPUTTYPE_TERMS_RESPONSE. These names were considered helpful for human-human communication and to assist with code implementation, maintenance and searches. Example: VALIDATION_BASISOFRECORD_STANDARD.
 
@@ -112,7 +118,7 @@ The core tests are all defined as single record-level tests, working on a set of
 
 **Notes**: Additional comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of. Example: For VALIDATION_COUNTRYCODE_CONSISTENT, “The country code determination service should be able to match the name of a country in the original language. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters”.
 
-### 1.6 Framework for describing data quality (Paul)
+### 1.7 Framework for describing data quality (Paul)
 Included in this standard is a specification for a framework for describing data quality. Each of the tests in this standard has been designed within this framework and is framed using the terms and concepts from the framework. The framework provides the context for each test, and has shaped decisions made about each test.
 
 * Data Quality Control, Data Quality Assurance.
@@ -337,6 +343,7 @@ Alex Thompson, Paulo Zermoglio, Antonio Mauro Saraiva, Allan Koch Veiga, Tim Rob
 * CRIA
 * GBIF
 * iDigBio
+* IRI
 * TDWG
 
 ## 9. References
