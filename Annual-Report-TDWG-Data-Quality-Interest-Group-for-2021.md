@@ -37,9 +37,11 @@ The Interest Group currently has 4 Task Groups
 
 ## TG1: Framework on Data Quality Task Group 
 
-### Phase of work:
+**Phase of work:**
 •	Approaching wind-up of TG
-### Activities:
+
+**Activities:**
+
 •	Preparation of document for final report of Task Group
 ### Accomplishments:
 •	No Progress due to COVID-19 
