@@ -129,17 +129,17 @@ The framework generalizes data sets into SingleRecords and MultiRecords, being a
 
 The framework has an abstract concept of InformationElements. To frame tests on Darwin Core terms in a usable way, we list specific Darwin Core terms as the information elements in each test.
 
-# 2. Guidance for Consumers of Data Quality Reports (Informative)
+## 2. Guidance for Consumers of Data Quality Reports (Informative)
 
-## 2.1 Introduction (Arthur)
+### 2.1 Introduction (Arthur)
 An internationally agreed standard suite of core tests and resulting assertions can be used by all data providers, data collectors and data users to improve the quality of the data. This will allow for more appropriate and more accurate use of biodiversity data.
 Other than data availability, ‘Data Quality’ is probably the most significant issue for users of biodiversity data and this is especially so for the research community. 
 The tests will not correct all issues that exist with the data, but reports from the tests will identify issues that need to be addressed by users of the data. This may require the user to make decisions on the data - i.e., data that may need to be excluded, data that may need examining for possible improvement, and data that can be used as is. It is always the purview of the user to decide what data is of suitable quality for their use.
 
-## 2.2 Biodiversity Data Quality Tests (Lee)
+### 2.2 Biodiversity Data Quality Tests (Lee)
 What are the important attributes of data quality for biodiversity data?  How are we proposing to assess data quality in the domain?  What is the scope of the tests?   What is out of scope for the tests.  How did we develop the test specifications? 
 
-### 2.2.1 Introductory (Informative)
+**2.2.1 Introductory (Informative)**
 Tests are listed in section 5 Test Specifications
 
 We identified four fundamental aspects of biodiversity-related data that we needed to cover by the tests: Name (taxonomic information); space (geographic location); time (temporal terms) and other (all other terms such as dwc:basisOfRecord). A record without a taxonomic name, a location or a date has limited value. Three tests in this standard specifically target records with no name, space and time values.
@@ -148,11 +148,11 @@ We identified four fundamental aspects of biodiversity-related data that we need
 
 In this particular issue, and perhaps in all others where this has come up, I do not see that the uncertainty associated with the date actually has anything to do with what we are testing. This test can't assess if a date is actually within a Gregorian date interval, except in special cases where the Julian and Gregorian calendars coincide, and even that is ignoring all other possible calendars. Instead, it is able to test that a date following the ISO 8601-1 date specification is within a range specified in that context. We can't effectively do anything else because Darwin Core doesn't even provide for stating the original calendar used - it's forcing people to use the Gregorian calendar without describing the responsibility for doing so and the consequences of not doing so. I think the place for awareness of the implications of dates with unknown calendars is in the Darwin Core date terms.]
 
-### 2.2.2 Tests (Normative)
+**2.2.2 Tests (Normative)**
 (normative statements about the tests in general that don’t belong in the test specifications section, if
 any).
 
-### 2.2.3 Notes on Tests (Informative)
+**2.2.3 Notes on Tests (Informative)**
 Event and Calendars
 
 Different calendars have been used at different times in different places, and the transcription of an
@@ -163,28 +163,28 @@ Countries and researchers have changed from the Julian calendar to the Gregorian
 https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.xml
 
-# 3. A Framework for Data Quality (Paul)
+## 3. A Framework for Data Quality (Paul)
 
-[*** need to migrate from https://raw.githubusercontent.com/kurator-org/kurator-ffdq/master/ competencyquestions/rdf/ffdq.owl to tdwg repository ***]
+[need to migrate from https://raw.githubusercontent.com/kurator-org/kurator-ffdq/master/ competencyquestions/rdf/ffdq.owl to tdwg repository]
 
-## 3.1 Introduction
+### 3.1 Introduction
 
-## 3.2 Framework (Normative)
+### 3.2 Framework (Normative)
 
 [Include generated text]
 
-# 4. Vocabularies (Arthur)
+## 4. Vocabularies (Arthur)
 
-## 4.1 Introduction
+### 4.1 Introduction
 The included vocabulary (see Supplement 2) is of terms used for the Data Quality Tests and Assertions. Some definitions have been updated since the publication by Veiga et al. and where the change is significant, this is noted in the comments. Vocabulary terms include a column that indicates the Context in which the terms are used.
 
-## 4.2 Vocabularies
+### 4.2 Vocabularies
 SUPP 2
 
 [Include generated text]
 
-# 5. Test Specifications (Paul)
-## 5.1 Introduction (Informative)
+## 5. Test Specifications (Paul)
+### 5.1 Introduction (Informative)
 General principles of test design:
 
 Each test focuses on a single aspect of data quality, usually a single dimension of a single term or small set of related terms.
@@ -204,7 +204,7 @@ Amendments propose changes to the data (either in the form of AMENDED, proposing
 
 The specification of the tests within the Framework allows the same set of tests to apply to both Data Quality Control (correcting errors) and Data Quality Assurance (filtering out problematic records to limit data to that with quality for meeting a particular need). The design of the Validations andMeasures are intended to be agnostic as to whether their use is for Data Quality Control (finding problematic data), or Data Quality Assurance (filtering out NOT_COMPLIANT records).
 
-### 5.1.1 Parameters (Informative)
+**5.1.1 Parameters (Informative)**
 Some tests have been defined as parameterized. A parameterized test will behave differently on the same data when given different parameter values. Parameterized tests are those for which we saw the high likelihood of different data quality needs within the community of CORE users and CORE needs.
 
 The existence of national requirements for spatial data to be represented with a particular datum lead us to identify a requirement that some tests be able to be adjusted to the needs of particular communities. An example is AMENDMENT_GEODETICDATUM_ASSUMEDDEFAULT, which takes a Parameter 
@@ -214,7 +214,7 @@ Similarly, parameters are specified for depth and elevation information based on
 
 Parameters are not intended to relax the the definition of data having quality for CORE needs. The specifications deliberately do not include parameters that would relax tests on secondary terms for downstream research users or tighten them for upstream data capture. Some tests which would serve the needs of users engaged in data capture or preparing data for aggregation, but not of downstream aggregators or research users were considered, but deemed non-CORE and are not specified here. We have similarly resisted the temptation to parameterize tests to meet the needs of different portions of the data life cycle.
 
-### 5.1.2 Workflows and Sequencing Tests (Informative)
+**5.1.2 Workflows and Sequencing Tests (Informative)**
 The test descriptions are agnostic to the framework within which the tests are run. The tests are largely agnostic to the extent to which they are run in parallel and the sequence in which particular tests are run. An exception is certain of the amendments, where the order of execution can be important.
 
 A good practice for executing the tests is to execute all of the validations and measures in a preamendment phase, then to execute all of the amendments in an amendment phase, then to execute all of the validations again on the data with the proposed changes from the amendments applied to the data in a post-amendment phase. Such as sequence of phases allows assertions to be made about the quality of the data as they were initially presented, and how much the quality of the data would be improved if the amendments were accepted. Within pre-amendment and post-amendment phases, the validations and measures are agnostic about the order in which they are run, the extent to which they are run in
@@ -247,7 +247,7 @@ SELECT
 FROM event
     WHERE day < 1 or day > 31
 
-### 5.1.3. Amendments where order is important (Normative)
+**5.1.3. Amendments where order is important (Normative)**
 When Amendments are executed in a workflow where downstream Amendments operate on data with the changes proposed by upstream Amendments applied, the following sequences SHOULD be followed. Similarly when Amendments are executed in parallel these sequences SHOULD be applied.
 
 Given amendments propose a value to a primary term from secondary terms priority over those which back fill secondary terms from a primary term, AMENDMENT_EVENT_FROM_EVENTDATE SHOULD be run after the following Ammendments that propose changes to dwc:eventDate: 
@@ -267,7 +267,7 @@ The following Amendments SHOULD be composed to run in an ordered sequence:
 first, AMENDMENT_EVENTDATE_FROM_VERBATIM, 
 second, AMENDMENT_EVENTDATE_FROM_YEARSTARTDAYOFYEARENDDAYOFYEAR and finally AMENDMENT_EVENTDATE_FROM_YEARMONTHDAY,
 
-## 5.2 Implementation (Normative)
+### 5.2 Implementation (Normative)
 
 PLACEHOLDER: The value supplied for the parameter for the test is not an attribute of the data, it is an attribute of the Mechanism (of the system assessing the data quality). If we had included assertions about the validity values of parameters, they should only return external prerequisites not met, as they are assertions about externalities to the data and will change if the same data are run on the same test with a different configuration.
 
@@ -283,7 +283,7 @@ Implementations MUST provide implementations of parameterized tests that support
 
 How a test responds when given a parameter value that is not supported by the implementation is not specified. Implementers SHOULD handle this in a manner appropriate for their implementation framework. Unless specified in the Specification, implementations MUST_NOT use Response.status=EXTERNAL_PREREQUISITES_NOT_MET to indicate a non-supported parameter value.
 
-## 5.3 Extension points (Normative)
+### 5.3 Extension points (Normative)
 
 A response MAY include a Response.qualifier.  This is intended as a place to include structured assertions concerning uncertainty in a response.
 
@@ -292,40 +292,38 @@ is ActedUpon, while the InformationElement verbatimEventDate is Consulted. We do
 
 Tests MAY specify that information elements are ActedUpon or Consulted. We do not do so here, but ActedUpon and Consulted properties of an Information Element are an extension point that may be included when specifying the Information Elements pertinent to a test
 
-## 5.4 Core Test Specifications (Normative)
+### 5.4 Core Test Specifications (Normative)
 [Generate from https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv]
 
-## 5.5 MultiRecord Measure Specifications (Normative)
+### 5.5 MultiRecord Measure Specifications (Normative)
 
 [Include generated text]
 
-# 6. Validating test implementations (Lee)
+## 6. Validating test implementations (Lee)
 Test data…and something needed about PROCEDURE for updating test data if relevant NORMATIVE terms change! See email 11/6/2023 from Lee back to all on Pau’s issue with DataID 320.
 
-## 6.1 Introduction
+### 6.1 Introduction
 
-## 6.2 Example data for validating tests (Informative)
+### 6.2 Example data for validating tests (Informative)
 SUPP 3
-### 6.2.2 Where to get the validation data
+**6.2.2 Where to get the validation data**
 https://raw.githubusercontent.com/tdwg/bdq/master/tg2/core/TG2_test_validation_data.csv
 
 Validation data file containing non-printing characters (for testing implementation of EMPTY)
 https://raw.githubusercontent.com/tdwg/bdq/master/tg2/core/TG2_test_validation_data_nonprintingchars.csv
 
-## 6.3 Implementation (Normative)
+### 6.3 Implementation (Normative)
 In order to be considered as compliant with this standard, an implementation MUST fulfill the
 requirements of this section.
 
 Implementations SHOULD provide support for each parameter value specified in the example data.For each test in an implementation, that test MUST produce the same results as are specified in a row of the validation data for that test, except when a bdq:sourceAuthority parameter specifies a web service other than the default sourceAuthority specified for that test.
 
-## 6.4 Identifying example data (Normative) (Paul)
+### 6.4 Identifying example data (Normative) (Paul)
 
-# 7. Acknowledgements
+## 7. Acknowledgements
 Alex Thompson, Paulo Zermoglio, Antonio Mauro Saraiva, Allan Koch Veiga, Tim Roberston, Yi-Min Gan 
 
-# 8. References
-
-
+## 8. References
 
 * Chapman AD, Belbin L, Zermoglio PF, Wieczorek J, Morris PJ, Nicholls M, Rees ER, Veiga AK, Thompson A, Saraiva AM, James SA, Gendreau C, Benson A, Schigel D (2020). Developing Standards for Improved Data Quality and for Selecting Fit for Use Biodiversity Data. Biodiversity Information Science and Standards 4: e50889. https://doi.org/10.3897/biss.4.50889
 * Rees ER, Nicholls M (2020). Suppl. material 2: Data Quality Use Case Study Result. https://biss.pensoft.net/article/download/suppl/5255738/.
