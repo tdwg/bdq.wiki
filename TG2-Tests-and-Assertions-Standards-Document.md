@@ -177,9 +177,11 @@ In this particular issue, and perhaps in all others where this has come up, I do
 
 ### 4.1 Introduction
 The included vocabulary (see Supplement 2) is of terms used for the Data Quality Tests and Assertions. Some definitions have been updated since the publication by Veiga et al. 2017, and where the change is significant, this is noted in the comments. Vocabulary terms include a column that indicates the Context in which the terms are used.
+<!---Do we need two things here - a link to the Framework Glossary and the TG2 Vocabulary--->
 
 ### 4.2 Vocabularies
-SUPP 2
+1. Framework Glossary - <!---Owl Paul?--->
+2. SUPP 2
 
 [Include generated text]
 
@@ -272,6 +274,8 @@ first, AMENDMENT_EVENTDATE_FROM_VERBATIM,
 second, AMENDMENT_EVENTDATE_FROM_YEARSTARTDAYOFYEARENDDAYOFYEAR and finally AMENDMENT_EVENTDATE_FROM_YEARMONTHDAY,
 
 ### 5.2 Implementation (Normative)
+
+**Guidelines for Implementers (Informative)**
 
 PLACEHOLDER: The value supplied for the parameter for the test is not an attribute of the data, it is an attribute of the Mechanism (of the system assessing the data quality). If we had included assertions about the validity values of parameters, they should only return external prerequisites not met, as they are assertions about externalities to the data and will change if the same data are run on the same test with a different configuration.
 
