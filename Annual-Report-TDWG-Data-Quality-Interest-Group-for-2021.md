@@ -1,10 +1,10 @@
 **Phase of work:**
 
 The Interest Group currently has 4 Task Groups
-•	TG1 – Framework on Data Quality
-•	TG2 – Data Quality Tests and Assertions
-•	TG3 – Data Quality Use Cases
-•	TG4 – Best Practices for Development of Vocabularies of Value \
+* TG1 – Framework on Data Quality
+*  TG2 – Data Quality Tests and Assertions
+*  TG3 – Data Quality Use Cases
+*  TG4 – Best Practices for Development of Vocabularies of Value 
 
 **Activities:** 
 
