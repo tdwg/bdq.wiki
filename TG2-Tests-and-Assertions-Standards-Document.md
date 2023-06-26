@@ -97,8 +97,6 @@ The core tests are all defined as single record-level tests, working on a set of
 
 **Data Quality Dimension**: A test will focus on one of the following scenarios based on the Data Quality Framework: "Completeness" (the extent to which data elements are present and sufficient); "Conformance" (conforms to a format, syntax, type, range, standard or to the own nature of the information element); "Consistency" (agreement among related information elements in the data); "Likeliness" (low probability that values are real); "Resolution" (is sufficient detail present in the value/s - a measure the granularity of the data).
 
-**Term Actions**: <!---Lee to write--->
-
 **Warning Type**: The nature of the flag associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely.
 
 **Parameter(s)**: Parameters that modify the behavior of the test, along with default values or links to source authorities. Example: bdq:sourceAuthority.	
