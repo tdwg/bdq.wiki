@@ -131,9 +131,9 @@ COVID-19
 * Preparing best practices document
 * Vocabularies building - joint effort with the GBIF Informatics team.
 * Community engagement: 
-      * NAOC Bird Data Harmonization Workshop. Virtual. 22-26/02/2021. Building vocabularies with the Ornithologists community.
-      * TDWG Controlled Vocabularies Workshop (WKSH05) TDWG 2021.
-      * Translation of vocabularies (Workshop at TDWG 2021)
+  * NAOC Bird Data Harmonization Workshop. Virtual. 22-26/02/2021. Building vocabularies with the Ornithologists community.
+  * TDWG Controlled Vocabularies Workshop (WKSH05) TDWG 2021.
+  * Translation of vocabularies (Workshop at TDWG 2021)
 
 **Accomplishments:**
 
