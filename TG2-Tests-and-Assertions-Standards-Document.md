@@ -113,52 +113,52 @@ The core tests are all defined as single record-level tests, working on a set of
 **Notes**: Additional comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of. Example: For VALIDATION_COUNTRYCODE_CONSISTENT, “The country code determination service should be able to match the name of a country in the original language. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters”.
 
 ### 1.6 Framework for describing data quality (Paul)
-Included in this standard is a specification for a framework for describing data quality. Each of the tests in this standard has been designed within this framework and is framed using the terms and concepts from this framework. The framework provides the context for each test, and has shaped decisions made about each test.
+Included in this standard is a specification for a framework for describing data quality. Each of the tests in this standard has been designed within this framework and is framed using the terms and concepts from the framework. The framework provides the context for each test, and has shaped decisions made about each test.
 
-Data Quality Control, Data Quality Assurance.
+* Data Quality Control, Data Quality Assurance.
 
-Data Quality Needs, Data Quality Mechanisms, Data Quality Reports.
+* Data Quality Needs, Data Quality Mechanisms, Data Quality Reports.
 
-Horizontal: Needs, Reports, Vertical: Test informal, describes both need and reporting.
+* Horizontal: Needs, Reports, Vertical: Test informal, describes both need and reporting.
 
 Amendments propose changes.
 Measures measure quality.
 Validations assess compliance with a need.
 
-The framework generalizes data sets into SingleRecords and MultiRecords, being agnostic  about whether a SingleRecord is a flat row (e.g. as in flat Darwin Core), or spread across several tables by primary key-foreign key relationships (as in Star Schema records), or has some more complex structure, while a MultiRecord is a set of SingleRecords, e.g. a CSV file of flat Darwin Core or a Darwin Core Archive with a core and related tables.
+The framework generalizes data sets into SingleRecords and MultiRecords, being agnostic about whether a SingleRecord is a flat row (e.g. as in flat Darwin Core), or spread across several tables by primary key-foreign key relationships (as in Star Schema records), or has some more complex structure, while a MultiRecord is a set of SingleRecords, e.g. a CSV file of flat Darwin Core or a Darwin Core Archive with a core and related tables.
 
 The framework has an abstract concept of InformationElements. To frame tests on Darwin Core terms in a usable way, we list specific Darwin Core terms as the information elements in each test.
 
 ## 2. Guidance for Consumers of Data Quality Reports (Informative)
 
 ### 2.1 Introduction (Arthur)
-An internationally agreed standard suite of core tests and resulting assertions can be used by all data providers, data collectors and data users to improve the quality of the data. This will allow for more appropriate and more accurate use of biodiversity data.
-Other than data availability, ‘Data Quality’ is probably the most significant issue for users of biodiversity data and this is especially so for the research community. 
-The tests will not correct all issues that exist with the data, but reports from the tests will identify issues that need to be addressed by users of the data. This may require the user to make decisions on the data - i.e., data that may need to be excluded, data that may need examining for possible improvement, and data that can be used as is. It is always the purview of the user to decide what data is of suitable quality for their use.
+An internationally agreed standard suite of core tests and resulting assertions can be used by all data providers, data collectors and data users to improve the quality of the data. This will allow for more appropriate and more accurate use of biodiversity data. Other than data availability, ‘Data Quality’ is probably the most significant issue for users of biodiversity data and this is especially so for the research community. The tests will not correct all issues that exist with the data, but reports from the tests will identify issues that need to be addressed by users of the data. This may require the user to make decisions on the data - i.e., data that may need to be excluded, data that may need examining for possible improvement, and data that can be used as is. It is always the purview of the user to decide what data is of suitable quality for their use.
 
 ### 2.2 Biodiversity Data Quality Tests (Lee)
 What are the important attributes of data quality for biodiversity data?  How are we proposing to assess data quality in the domain?  What is the scope of the tests?   What is out of scope for the tests.  How did we develop the test specifications? 
 
 **2.2.1 Introductory (Informative)**
+
 Tests are listed in section 5 Test Specifications
 
-We identified four fundamental aspects of biodiversity-related data that we needed to cover by the tests: Name (taxonomic information); space (geographic location); time (temporal terms) and other (all other terms such as dwc:basisOfRecord). A record without a taxonomic name, a location or a date has limited value. Three tests in this standard specifically target records with no name, space and time values.
-
-[John’s statement on calendars as a placeholder (https://github.com/tdwg/bdq/issues/76#issuecomment-1591985055): “I don't think we are in any position to posit a date after which the Gregorian calendar assumption is safe. It is still not safe today, it's just that its use for civil purposes has ever fewer exceptions as time goes on (so far). Making a statement about a particular date (other than the date of its origin) for a date of special mention necessarily has discriminatory implications. We do NOT want that.
-
-In this particular issue, and perhaps in all others where this has come up, I do not see that the uncertainty associated with the date actually has anything to do with what we are testing. This test can't assess if a date is actually within a Gregorian date interval, except in special cases where the Julian and Gregorian calendars coincide, and even that is ignoring all other possible calendars. Instead, it is able to test that a date following the ISO 8601-1 date specification is within a range specified in that context. We can't effectively do anything else because Darwin Core doesn't even provide for stating the original calendar used - it's forcing people to use the Gregorian calendar without describing the responsibility for doing so and the consequences of not doing so. I think the place for awareness of the implications of dates with unknown calendars is in the Darwin Core date terms.]
+We identified four fundamental aspects of biodiversity-related data that we needed to cover with the tests: Name (taxonomic information); space (geographic location); time (temporal terms) and other (all other terms such as dwc:basisOfRecord). A record without a taxonomic name, a location or a date has limited value. Three tests in this standard specifically target records with no name, space and time values.
 
 **2.2.2 Tests (Normative)**
-(normative statements about the tests in general that don’t belong in the test specifications section, if
-any).
+
+(normative statements about the tests in general that don’t belong in the test specifications section, if any).
 
 **2.2.3 Notes on Tests (Informative)**
-Event and Calendars
+
+**Event and Calendars**
 
 Different calendars have been used at different times in different places, and the transcription of an
 original date in one calendar into dwc:eventDate, where a Gregorian Calendar is assumed, may or may not have been done with the correct translation of the date, and metadata may or not be present to even identify such records.
 
 Countries and researchers have changed from the Julian calendar to the Gregorian calendar at different times. For example, Russia adopted the Gregorian Calendar on 1918-02-14, the British Empire in 1752-09-14, different regions in France between 1582 and 1760, with France also adopting the French Republican Calendar 1793-1805. The difference between the Gregorian and Julian calendar has typically been around 10 days. But, the day that is considered the first day of the year has also changed at different times in different countries, meaning that the difference can be as great as 1 year and 10 days. Given the complexity, and ongoing nature of transitions between calendars, we do not advocate using VALIDATION_EVENTDATE_INRANGE for quality assurance by selecting a transition date and using it as a threshold.
+
+[John’s statement on calendars as a placeholder (https://github.com/tdwg/bdq/issues/76#issuecomment-1591985055): “I don't think we are in any position to posit a date after which the Gregorian calendar assumption is safe. It is still not safe today, it's just that its use for civil purposes has ever fewer exceptions as time goes on (so far). Making a statement about a particular date (other than the date of its origin) for a date of special mention necessarily has discriminatory implications. We do NOT want that.
+
+In this particular issue, and perhaps in all others where this has come up, I do not see that the uncertainty associated with the date actually has anything to do with what we are testing. This test can't assess if a date is actually within a Gregorian date interval, except in special cases where the Julian and Gregorian calendars coincide, and even that is ignoring all other possible calendars. Instead, it is able to test that a date following the ISO 8601-1 date specification is within a range specified in that context. We can't effectively do anything else because Darwin Core doesn't even provide for stating the original calendar used - it's forcing people to use the Gregorian calendar without describing the responsibility for doing so and the consequences of not doing so. I think the place for awareness of the implications of dates with unknown calendars is in the Darwin Core date terms.]
 
 https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.xml
@@ -176,7 +176,7 @@ https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.xml
 ## 4. Vocabularies (Arthur)
 
 ### 4.1 Introduction
-The included vocabulary (see Supplement 2) is of terms used for the Data Quality Tests and Assertions. Some definitions have been updated since the publication by Veiga et al. and where the change is significant, this is noted in the comments. Vocabulary terms include a column that indicates the Context in which the terms are used.
+The included vocabulary (see Supplement 2) is of terms used for the Data Quality Tests and Assertions. Some definitions have been updated since the publication by Veiga et al. 2017, and where the change is significant, this is noted in the comments. Vocabulary terms include a column that indicates the Context in which the terms are used.
 
 ### 4.2 Vocabularies
 SUPP 2
@@ -184,6 +184,7 @@ SUPP 2
 [Include generated text]
 
 ## 5. Test Specifications (Paul)
+
 ### 5.1 Introduction (Informative)
 General principles of test design:
 
@@ -197,12 +198,15 @@ Tests are usually paired with a VALIDATION that assesses some aspect of data qua
 
 Each test is designed to stand in isolation. This is by design to both support the mixing and matching of these and other tests to meet particular data quality needs, and so as not impose any particular model of test execution on implementation frameworks. Implementations of test execution frameworks may execute tests in on data records parallel, on data records in sequence, as queries on data sets, on unique values.
 
-Each concept area within CORE has one or a small set of terms that have the ability to carry by themselves the most important information for CORE purposes, and are treated as the targets for data quality improvement (dwc:taxonID, dwc:eventDate, dwc:decimalLatitude, dwc:decimalLongitude, dwc:geodeticDatum, dwc:coordinateUncertaintyInMeters) while other terms support DarwinCore’s mission of permissive sharing of data from different source formats. The by design redundancy of DarwinCore imposes a conflict between the principle of tests standing in isolation with the principle of some terms having priority. This conflict is most evident in the Amendments related to TIME terms, where day/month/year,  startDayOfYear/endDayOfYear, and verbatimDate may all carry information relevant to dwc:eventDate, and have the potential to produce conflicting proposals.
-The tests are designed to be run at any point in the life cycle of biodiversity data. They may be run at the point of initial collection or observation of organisms. They may be run to support data transcription. They may be run in loading data into databases of record from field or transcription sources. They may be run in preparing data from databases of record for aggregation. They may be run during data aggregation. 
+<!--- NOTE:  VALIDATION-AMENDMENT-VALIDATION--->
+
+Each concept area within CORE has one or a small set of terms that have the ability to carry by themselves the most important information for CORE purposes, and are treated as the targets for data quality improvement (dwc:taxonID, dwc:eventDate, dwc:decimalLatitude, dwc:decimalLongitude, dwc:geodeticDatum, dwc:coordinateUncertaintyInMeters) while other terms support DarwinCore’s mission of permissive sharing of data from different source formats. The by design redundancy of DarwinCore imposes a conflict between the principle of tests standing in isolation with the principle of some terms having priority. This conflict is most evident in the Amendments related to TIME terms, where day/month/year, startDayOfYear/endDayOfYear, and verbatimDate may all carry information relevant to dwc:eventDate, and have the potential to produce conflicting proposals. 
+
+The tests are designed to be run at any point in the life cycle of biodiversity data. They may be run at the point of initial collection or observation of organisms. They may be run to support data transcription. They may be run in loading data into databases of records from field or transcription sources. They may be run in preparing data from databases of record for aggregation. They may be run during data aggregation. 
 
 Amendments propose changes to the data (either in the form of AMENDED, proposing a change to the data, or FILLED_IN proposing a value for an empty term).
 
-The specification of the tests within the Framework allows the same set of tests to apply to both Data Quality Control (correcting errors) and Data Quality Assurance (filtering out problematic records to limit data to that with quality for meeting a particular need). The design of the Validations andMeasures are intended to be agnostic as to whether their use is for Data Quality Control (finding problematic data), or Data Quality Assurance (filtering out NOT_COMPLIANT records).
+The specification of the tests within the Framework allows the same set of tests to apply to both Data Quality Control (correcting errors) and Data Quality Assurance (filtering out problematic records to limit data to that with quality for meeting a particular need). The design of the Validations and Measures are intended to be agnostic as to whether their use is for Data Quality Control (finding problematic data), or Data Quality Assurance (filtering out NOT_COMPLIANT records).
 
 **5.1.1 Parameters (Informative)**
 Some tests have been defined as parameterized. A parameterized test will behave differently on the same data when given different parameter values. Parameterized tests are those for which we saw the high likelihood of different data quality needs within the community of CORE users and CORE needs.
