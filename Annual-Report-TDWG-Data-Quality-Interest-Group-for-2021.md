@@ -49,7 +49,7 @@ The Interest Group currently has 4 Task Groups
 
 * No Progress due to COVID-19 
 
-**Impediments to progress:
+**Impediments to progress:**
 
 * COVID-19 and inability to formally meet
 * Leader having contracted COVID during the year. 
