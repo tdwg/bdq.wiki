@@ -38,78 +38,118 @@ The Interest Group currently has 4 Task Groups
 ## TG1: Framework on Data Quality Task Group 
 
 **Phase of work:**
+
 •	Approaching wind-up of TG
 
 **Activities:**
 
 •	Preparation of document for final report of Task Group
-### Accomplishments:
+
+**Accomplishments:**
+
 •	No Progress due to COVID-19 
-### Impediments to progress:
+
+**Impediments to progress:
+
 •	COVID-19 and inability to formally meet
 •	Leader having contracted COVID during the year. 
-### Changes in goals or scope:
+
+**Changes in goals or scope:**
+
 •	Task Group to be wound up in 2022
-### Plans for next calendar year:
+
+**Plans for next calendar year:**
+
 •	Consolidate and document all the outcomes from Task Group 1 in a comprehensive public final report.
 •	A final recommendation from the Task Group will be for a proposed new Task Group (see Task Group 5, below) to develop a representation of the framework as a TDWG Technical Specification.
 
 ## TG2: Data Quality Tests and Assertions Task Group
 
-### Phase of work:
+**Phase of work:**
+
 ●	Completing test data suite (last task before submission as a standard).
-### Activities:
+
+**Activities:**
+
 •	Finalized 99 CORE tests and documented them against a standard template: https://github.com/tdwg/bdq/issues?q=is%3Aissue+is%3Aopen+label%3ATest. 
 •	The generation of test datasets that can be used to validate the installation of the test code is approaching completion with some issues still to be worked out on the final structure of the test data. See https://github.com/tdwg/bdq/tree/master/tg2/core/testdata for a subset
-### Accomplishments:
+
+**Accomplishments:**
+
 •	Tests and their specifications (based on a single template) are final
 •	Test data template agreed
-•	Code has been written to extract the parameters of each of the tests to RDF and we believe that this will form the basis of the proposed TDWG ### standard for the Tests and Assertions.
+•	Code has been written to extract the parameters of each of the tests to RDF and we believe that this will form the basis of the proposed TDWG standard for the Tests and Assertions.
 •	Finalized 99 CORE tests and documented them against a standard template: https://github.com/tdwg/bdq/issues?q=is%3Aissue+is%3Aopen+label%3ATest. 
-### Impediments to progress:
+
+**Impediments to progress:**
+
 •	Inability to meet ‘face-to-face’.
 •	Busy TG2 members
 •	‘Burnt out’ TG2 members. This work has taken much longer than anyone in the group anticipated. This has largely been due to the complexity of the task.
 •	COVID-19 
-### Changes in goals or scope:
+
+**Changes in goals or scope:**
+
 •	Zero
-### Plans for next calendar year:
+
+**Plans for next calendar year:**
+
 •	Proof and finalise Test Data and make available for public review 
 •	Develop a technical specification (see Task Group 5, below)
 •	Submit the work of TG2 as a TDWG standard.
 
 ## TG3: Data Quality Use Cases Task Group 
 
-### Phase of work:
+**Phase of work:**
+
 •	All work completed
-### Activities:
+
+**Activities:**
+
 •	No work carried out during 2021
-### Accomplishments:
-### Impediments to progress:
+
+**Accomplishments:**
+
+**Impediments to progress:**
+
 •	COVID-19 
-### Changes in goals or scope:
-### Plans for next calendar year:
+
+**Changes in goals or scope:**
+
+**Plans for next calendar year:**
+
 •	Task Group to be wound up in 2022
 
 ## TG4: Best Practices for development of Vocabularies of Value Task Group 
 
-### Phase of work:
+**Phase of work:**
+
 •	Preparing best practices document
-### Activities:
+
+**Activities:**
+
 •	Preparing best practices document
 •	Vocabularies building - joint effort with the GBIF Informatics team.
 •	Community engagement: 
 o	NAOC Bird Data Harmonization Workshop. Virtual. 22-26/02/2021. Building vocabularies with the Ornithologists community.
 o	TDWG Controlled Vocabularies Workshop (WKSH05) TDWG 2021.
 •	Translation of vocabularies (Workshop at TDWG 2021)
-### Accomplishments:
+
+**Accomplishments:**
+
 •	Very slow progress during 2021 due to convener personal circumstances. 
 •	Progress on translation of some vocabularies at TDWG 2021.
-### Impediments to progress:
+
+**Impediments to progress:**
+
 •	COVID-19 and convenor personal circumstances
-### Changes in goals or scope:
+
+**Changes in goals or scope:**
+
 •	None
-### Plans for next calendar year:
+
+**Plans for next calendar year:**
+
 •	The Task Group does not plan to propose a new data standard or any modification to existing ones but intends to provide a best current practice for building TDWG vocabularies of values.
 
 
