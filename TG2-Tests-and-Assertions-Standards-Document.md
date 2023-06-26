@@ -278,8 +278,11 @@ Where multiple Amendments on secondary terms could propose conflicting changes t
 
 The following Amendments SHOULD be composed to run in an ordered sequence:
 
-first, AMENDMENT_EVENTDATE_FROM_VERBATIM, 
-second, AMENDMENT_EVENTDATE_FROM_YEARSTARTDAYOFYEARENDDAYOFYEAR and finally AMENDMENT_EVENTDATE_FROM_YEARMONTHDAY,
+| order       | test                                                       |
+|-------------|------------------------------------------------------------|
+| first       | AMENDMENT_EVENTDATE_FROM_VERBATIM                          | 
+| second      | AMENDMENT_EVENTDATE_FROM_YEARSTARTDAYOFYEARENDDAYOFYEAR    |
+| and finally | AMENDMENT_EVENTDATE_FROM_YEARMONTHDAY                      |
 
 ### 5.2 Implementation (Normative)
 
