@@ -349,6 +349,7 @@ Alex Thompson, Paulo Zermoglio, Antonio Mauro Saraiva, Allan Koch Veiga, Tim Rob
 * GBIF
 * iDigBio
 * IRI
+* ISO
 * TDWG
 
 ## 9. References
