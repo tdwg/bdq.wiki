@@ -302,6 +302,8 @@ Implementations MUST provide implementations of parameterized tests that support
 
 How a test responds when given a parameter value that is not supported by the implementation is not specified. Implementers SHOULD handle this in a manner appropriate for their implementation framework. Unless specified in the Specification, implementations MUST_NOT use Response.status=EXTERNAL_PREREQUISITES_NOT_MET to indicate a non-supported parameter value.
 
+**If timezone is not included as a component of date and time, the date and time information is expected to be consistent throughout the event terms**
+
 ### 5.3 Extension points (Normative)
 
 A response MAY include a Response.qualifier.  This is intended as a place to include structured assertions concerning uncertainty in a response.
