@@ -57,14 +57,13 @@
 -    [TG4 - Preliminary list of Biodiversity-related Vocabularies](https://docs.google.com/spreadsheets/d/1SDbtZxEzg0t10OSNDPJN0XSye6mMOTTCIBH3xh-HUYA/edit#gid=0)
 -    [TG4 - Vocabularies needed for Darwin Core Terms](https://github.com/tdwg/bdq/wiki/Vocabularies-needed-for-Darwin-Core-terms)
 -    [TG4 - Vocabularies of Values Workshop - Biodiversity Next, Leiden Oct 2019](http://tiny.cc/d8uvez)
--    [TDWG Standards Documentation Specification](https://github.com/tdwg/vocab/blob/master/sds/documentation-specification.md)
 
 
 ***
 
 -    [Annotations IG - (Draft) Data Quality Assertions in the W3C annotation data model](https://github.com/tdwg/annotations/blob/master/Meetings/TDWG2017/Annotation_example_draft.md)
 -    [Annotations IG - Paul Morris's slide presentation from SPNHC (June 2017)](https://github.com/tdwg/annotations/blob/master/Meetings/DQIG_AIG_SPNHC2017/DQ_slides_PJM.pdf)
-
+-    [TDWG Standards Documentation Specification](https://github.com/tdwg/vocab/blob/master/sds/documentation-specification.md)
 ***
 
 
