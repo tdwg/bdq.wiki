@@ -187,7 +187,8 @@ The included vocabulary (see Supplement 2) is of terms used for the Data Quality
 
 ### 4.2 Vocabularies
 1. Framework Glossary - <!---Owl Paul?--->
-2. SUPP 2
+2. Vocabulary of the terms used within the Tests and Assertions (Currently at #152) SUPP 2
+3. List of Namespace terms used in the Tests and Assertions (Currently at #205) SUPP
 
 [Include generated text]
 
