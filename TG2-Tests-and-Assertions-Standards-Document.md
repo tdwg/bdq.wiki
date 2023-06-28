@@ -62,7 +62,7 @@ The following namespace abbreviations are used in this document:
 | dcterms      | https://purl.org/dc/elements/1.1/                |
 | dwc          | http://rs.tdwg.org/dwc/terms/                    |
 | dwciri       | http://rs.tdwg.org/dwc/iri/                      |
-| oa           |                                                  |
+| oa           | https://www.w3.org/TR/annotation-vocab/          |
 | owl          | http://www.w3.org/2002/07/owl#                   |
 
 ### 1.5 About the tests, their use and specifications. (Lee)
