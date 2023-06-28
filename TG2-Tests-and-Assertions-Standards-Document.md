@@ -81,7 +81,7 @@ The core tests are all defined as single record-level tests, working on a set of
 
 ### 1.6 Test Specifications
 
-**Title**: A standardised, human readable name of the test-assertion based on the template OUTPUTTYPE_TERMS_RESPONSE. These names were considered helpful for human-human communication and to assist with code implementation, maintenance and searches. Example: VALIDATION_BASISOFRECORD_STANDARD.
+**Title**: A standardised, human readable name of the test-assertion based on the template OUTPUTTYPE_TERMS_RESPONSE <!---Note that there are 15 tests that don't strictly follow this - e.g. #132, #108, #93, #88, #86, #73, #71, #68, #62, #57, #56, #52, #50, #32, #24 - Should we mention the exception stypoe here?--->. These names were considered helpful for human-human communication and to assist with code implementation, maintenance and searches. Example: VALIDATION_BASISOFRECORD_STANDARD.
 
 **GUID**: A globally unique identifier which allows software to uniquely identify each test (and in combination with parameter values, allows for specification of the expectations for the behavior of a test implementation). Example: 42408a00-bf71-4892-a399-4325e2bc1fb8. 
  
