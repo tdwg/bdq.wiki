@@ -347,6 +347,7 @@ Alex Thompson, Paulo Zermoglio, Antonio Mauro Saraiva, Allan Koch Veiga, Tim Rob
 * ALA
 * BISON
 * CRIA
+* EPSG
 * GBIF
 * iDigBio
 * IRI
