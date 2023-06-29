@@ -34,6 +34,57 @@ TDWG Biodiversity Data Quality Interest Group: Task Group 2 (Data Quality Tests 
 
 **Bibliographic citation**
 
+### Table of Contents ###
+
+```
+1 Introduction
+1.1 Audience
+1.2 Status of the content of this document
+1.3 RFC 2119 keywords
+1.4 Namespace abbreviations
+1.5 About the tests, their use and specifications
+1.6 Test Specifications
+1.7 Framework for describing data quality
+
+2 Guidance for Consumers of Data Quality Reports
+2.1 Introduction
+2.2 Biodiversity Data Quality Tests
+2.2.1 Introductory
+2.2.2 Tests
+2.2.3 Notes on tests
+Events and Calendars
+
+3 A Framework for Data Quality
+3.1 Introduction
+3.2 Framework
+
+4 Vocabularies
+4.1 Introduction
+4.2 Vocabularies
+
+5 Test specifications
+5.1 Introduction
+5.1.1 Parameters
+5.1.2 Workflows and Sequencing Test
+5.1.3 Amendments where order is important
+5.2 Implementation
+5.3 Extension points
+5.4 Core Test Specifications
+5.5 Multi-Record Measure Specifications
+
+6 Validating test implementations
+6.1 Introduction
+6.2 Example data for validating tests
+6.3 Implementation
+6.4 Identifying example data
+
+7 Acknowledgements
+
+8 Acronyms
+
+9 References
+``` 
+
 ## 1. Introduction (Informative) (Later) (John)
 
 This document contains ... 
@@ -65,7 +116,7 @@ The following namespace abbreviations are used in this document:
 | oa           | https://www.w3.org/TR/annotation-vocab/          |
 | owl          | http://www.w3.org/2002/07/owl#                   |
 
-### 1.5 About the tests, their use and specifications. (Lee)
+### 1.5 About the tests, their use and specifications (Lee)
 
 This standard is a specification of tests for the quality of biodiversity data, not a specification of the quality to which biodiversity data are expected to conform. ‘Fitness for use’ of a biodiversity data record will greatly depend on the use to which it is applied.
 
