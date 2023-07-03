@@ -368,6 +368,8 @@ The following Amendments SHOULD be composed to run in an ordered sequence:
 
 **Guidelines for Implementers (Informative)**
 
+PLACEHOLDER: Mention of the need for local caching of web-site based sourve authorities.
+
 PLACEHOLDER: The value supplied for the parameter for the test is not an attribute of the data, it is an attribute of the Mechanism (of the system assessing the data quality). If we had included assertions about the validity values of parameters, they should only return external prerequisites not met, as they are assertions about externalities to the data and will change if the same data are run on the same test with a different configuration.
 
 In order to be considered as compliant with this standard, an implementation MUST meet the requirements of this section.
