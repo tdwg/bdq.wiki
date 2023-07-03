@@ -263,13 +263,18 @@ In this particular issue, and perhaps in all others where this has come up, I do
 ## 4. Vocabularies (Arthur)
 
 ### 4.1 Introduction
-The included vocabulary (see Supplement 2) is of terms used for the Data Quality Tests and Assertions. Some definitions have been updated since the publication by Veiga et al. 2017, and where the change is significant, this is noted in the comments. Vocabulary terms include a column that indicates the Context in which the terms are used.
-<!---Do we need two things here - a link to the Framework Glossary and the TG2 Vocabulary--->
+The included vocabulary (see Supplement 2) is of terms used for the Data Quality Tests and Assertions. The definitions are a subset of the definitions from the Fitness for Use Framework (Veiga et al. 2017) and which are documented in <!---OWL DOCUMENT - Paul --->. The definitions used in the tests conform with the Framework definitions, but may be used in a more restricted way than as laid out there. Where this is the case, it is noted in the comments. A column in the Vocabulary indicates the Context in which the terms are used. 
+
+**Data Quality Dimensions**
+
+Data Quality Dimensions terms, as used in the Fitness for Use Framework, are defined in a separate document <--- Document name and link---> and are used in the tests in the same context as in that document.
+
 
 ### 4.2 Vocabularies
 1. Framework Glossary - <!---Owl Paul?--->
 2. Vocabulary of the terms used within the Tests and Assertions (Currently at #152) SUPP 2
 3. List of Namespace terms used in the Tests and Assertions (Currently at #205) SUPP
+4. Data Quality Dimension RDF document
 
 [Include generated text]
 
