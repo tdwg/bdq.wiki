@@ -93,7 +93,29 @@ This document contains ...
 
 ‘Data quality’ is used in this document, as a generic term that is interpreted here as ‘fitness for use’, as the ‘quality’ of a data record depends on the context in which it is used.
 
-The evaluation of fitness for use was made more complex because of a lack of controlled vocabularies for many Darwin Core terms.
+The evaluation of fitness for use was made more complex because of a lack of controlled vocabularies for many Darwin Core terms. Henc TG4
+
+**THIS IS FROM CHATGPT with some edits :) I thought most was relevant and highlighted some differences to our strategy**
+
+Testing for data quality in biodiversity data requires a systematic approach to ensure accuracy, reliability, and completeness. There are key steps and considerations for testing data quality in biodiversity data that widely apply:
+
+1. Data Validation: Start by validating the data against defined data standards and guidelines. This involves checking if the data structure, formatting, and values comply with established standards. Ensure that the data is properly categorized, labelled, and free from errors or inconsistencies.
+
+2. Data Completeness: Assess the completeness of the biodiversity data by verifying if all required fields are present and populated. Check if any essential information is missing, such as species names, geographic coordinates, dates, and relevant metadata. Incomplete data may hinder accurate analysis and interpretation.
+
+3. Accuracy and Consistency: Validate the accuracy and consistency of the biodiversity data by cross-referencing with trusted sources, taxonomic databases, or field observations. Verify that species names, taxonomy, and associated attributes align with accepted classifications. Address any discrepancies, outliers, or conflicting information found during the validation process.
+
+4. Data Integrity and Reliability: Ensure the integrity and reliability of the biodiversity data by assessing data collection methods, data sources, and data entry procedures. Evaluate if the data was collected using scientifically sound techniques and protocols. Verify the credibility and reputation of the data sources to ensure the reliability of the information.
+
+5. Spatial and Temporal Validity: Assess the spatial and temporal validity of biodiversity data. Verify if the locations are accurate and consistent. Examine the temporal aspect to ensure data aligns with the correct time periods and is relevant to the research or analysis being conducted.
+
+6. Data Documentation and Metadata: Evaluate the availability and completeness of data documentation and metadata. Assess if relevant metadata, including collection methods, sampling protocols, and any potential limitations, are adequately documented. Good documentation enables others to understand and use the data appropriately.
+
+7. Data Reproducibility: Test the data for reproducibility by sharing a subset with independent researchers or experts in the field. Request their feedback on the quality, usability, and any potential issues or improvements they identify. Reproducibility helps validate the data and increases its scientific value.
+
+8. Continuous Quality Control: Implement a process for ongoing quality control and monitoring. Establish data management practices, including regular data updates, version control, and mechanisms for addressing and rectifying data quality issues that arise over time.
+
+By following these steps, you can systematically assess and improve the quality of biodiversity data. It is crucial to maintain open communication with data providers and stakeholders to address any data quality concerns, ensure transparency, and foster collaboration in maintaining accurate and reliable biodiversity data.
 
 ### 1.1 Audience
 <!---Extract something form 1.5 below?--->
@@ -138,7 +160,9 @@ The core tests are all defined as single record-level tests, working on a set of
 
 ### 1.6 Test Specifications
 
-**Title**: A standardised, human readable name of the test-assertion based on the template OUTPUTTYPE_TERMS_RESPONSE <!---Note that there are 15 tests that don't strictly follow this - e.g. #132, #108, #93, #88, #86, #73, #71, #68, #62, #57, #56, #52, #50, #32, #24 - Should we mention the exception types here?--->. These names were considered helpful for human-human communication and to assist with code implementation, maintenance and searches. Example: VALIDATION_BASISOFRECORD_STANDARD.
+The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by students within the domain of biodiversity data. Terms such as the "Expected response" are aimed at ensuring that implementers have no ambiguity about how the code for the test should be composed.
+
+**Title**: A standardised, human readable name of the test-assertion based roughly on the template OUTPUTTYPE_TERMS_RESPONSE. There are 15 tests that only loosely conform to this template due to the difficulty of rendering them otherwise, for example "VALIDATION_MINELEVATION_LESSTHAN_MAXELEVATION". <!---Note that there are 15 tests that don't strictly follow this - e.g. #132, #108, #93, #88, #86, #73, #71, #68, #62, #57, #56, #52, #50, #32, #24 - Should we mention the exception types here?--->. These names were considered helpful for human-human communication and to assist with code implementation, maintenance and searches. Example: VALIDATION_BASISOFRECORD_STANDARD.
 
 **GUID**: A globally unique identifier which allows software to uniquely identify each test (and in combination with parameter values, allows for specification of the expectations for the behavior of a test implementation). Example: 42408a00-bf71-4892-a399-4325e2bc1fb8. 
  
@@ -150,19 +174,19 @@ The core tests are all defined as single record-level tests, working on a set of
 
 **Information Elements**: The Darwin Core terms that the test takes as input. Example: dwc:basisOfRecord.
 
-**Expected Response**: A concise description of the logic of the test to clarify implementation. The Expected Response takes the form (for a VALIDATION) of: EXTERNAL_PREREQUISITES_NOT_MET if <condition>; INTERNAL_PREREQUESITES_NOT_MET if <condition>; COMPLIANT if <condition>; otherwise NOT_COMPLIANT. Example: EXTERNAL_PREREQUISITES_NOT_MET if the bdq:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:basisOfRecord is EMPTY; COMPLIANT if the value of dwc:basisOfRecord is valid using the bdq:sourceAuthority; otherwise NOT_COMPLIANT.
+**Expected Response**: A concise description of the logic of the test to clarify implementation. The Expected Response takes the form (for a VALIDATION) of: EXTERNAL_PREREQUISITES_NOT_MET if <condition>; INTERNAL_PREREQUESITES_NOT_MET if <condition>; COMPLIANT if <condition>; otherwise NOT_COMPLIANT. Example: EXTERNAL_PREREQUISITES_NOT_MET if the bdq:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if dwc:basisOfRecord is EMPTY; AMENDED the value of dwc:basisOfRecord if it could be unambiguously interpreted as a value in bdq:sourceAuthority; otherwise NOT_AMENDED.
 
 **Data Quality Dimension**: A test will focus on one of the following scenarios based on the Data Quality Framework: "Completeness" (the extent to which data elements are present and sufficient); "Conformance" (conforms to a format, syntax, type, range, standard or to the own nature of the information element); "Consistency" (agreement among related information elements in the data); "Likeliness" (low probability that values are real); "Resolution" (is sufficient detail present in the value/s - a measure the granularity of the data).
 
 **Warning Type**: The nature of the flag associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely.
 
-**Parameter(s)**: Parameters that modify the behavior of the test, along with default values or links to source authorities. Example: bdq:sourceAuthority.	
+**Parameter(s)**: Parameters that modify the behavior of the test, along with default values or links to source authorities. A parameter value exists only where there are a number of alternate options. For example, "bdq:sourceAuthority default = "GBIF Backbone Taxonomy"" is parameterised as it allows for regional taxonomic authorities whereas "bdq:sourceAuthority is "EPSG:" [https://epsg.io]"" is not parameterised as there is a single source authority. Example: bdq:defaultGeodeticDatum.	
 
-**Source Authority**: A reference to the authority required by the test. Example: bdq:sourceAuthority default = "Darwin Core Terms" [https://dwc.tdwg.org/terms/#dwc:basisOfRecord].
+**Source Authority**: A reference to the authority required by the test and a default value. Example: bdq:sourceAuthority default = {Darwin Core} {Basis of record [https://dwc.tdwg.org/terms/#dwc:basisOfRecord]}.
 
 **Specification Last Updated**: Date of last change to a Normative part of the test, for example to the wording of an Expected Response. Example 2023-06-23.
 
-**Examples**: A ’pass’ and a ‘fail’ example of test data. Example: [dwc:basisOfRecord="Taxon": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="dwc:basisOfRecord matches a standard label of one of the Darwin Core classes"]
+**Examples**: A ’pass’ and a ‘fail’ example of test data. All examples have been generated from the test data suite. Example: [dwc:basisOfRecord="Taxon": Response.status=RUN_HAS_RESULT, Response.result=COMPLIANT, Response.comment="dwc:basisOfRecord matches a standard label of one of the Darwin Core classes"]
 [dwc:basisOfRecord="Specimen": Response.status=RUN_HAS_RESULT, Response.result=NOT_COMPLIANT, Response.comment="dwc:basisOfRecord does not exactly match a standard label of one of the Darwin Core classes"].
 
 **Source**: The origin of the concept of the test. Example: The Atlas of Living Australia.
@@ -173,7 +197,7 @@ The core tests are all defined as single record-level tests, working on a set of
 
 **Link to Specification Source Code**: A link to reference code set that demonstrates the test. Example: https://github.com/FilteredPush/ event_date_qc/blob/5f2e7b30f8a8076977b2a609e0318068db80599a/src/main/java/org/filteredpush/qc/date/DwCEventDQ.java#L169.
 
-**Notes**: Additional comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of. Example: For VALIDATION_COUNTRYCODE_CONSISTENT, “The country code determination service should be able to match the name of a country in the original language. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters”.
+**Notes**: Additional comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of. Example: For TAXONID_FROM_TAXON, “This is the taxonID inferred from the Darwin Core Taxon class, not from any other sense of Taxon. Return a result with no value and a Result.status of NOT_AMENDED with a Response.comment of ambiguous if the information provided does not resolve to a unique result (e.g. if homonyms exist and there is insufficient information in the provided data, for example using the lowest ranking taxa in conjunction with dwc:dwc:scientificNameAuthorship, to resolve them).  When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace "gbif:" and the form "gbif:{integer}" as the value for dwc:taxonID.”.
 
 ### 1.7 Framework for describing data quality (Paul)
 Included in this standard is a specification for a framework for describing data quality. Each of the tests in this standard has been designed within this framework and is framed using the terms and concepts from the framework. The framework provides the context for each test, and has shaped decisions made about each test.
@@ -200,7 +224,7 @@ An internationally agreed standard suite of core tests and resulting assertions 
 ### 2.2 Biodiversity Data Quality Tests (Lee)
 What are the important attributes of data quality for biodiversity data?  How are we proposing to assess data quality in the domain?  What is the scope of the tests?   What is out of scope for the tests.  How did we develop the test specifications? 
 
-**2.2.1 Introductory (Informative)**
+**2.2.1 Introduction (Informative)**
 
 Tests are listed in section 5 Test Specifications
 
