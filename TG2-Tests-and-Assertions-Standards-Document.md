@@ -166,9 +166,15 @@ The test specifications all assume that data are presented to the tests in struc
 
 The core tests are all defined as single record-level tests, working on a set of data structured into Darwin Core terms. None of the tests rely on more than a single Darwin Core encoded record, but may require reference to external data such as standard vocabularies of terms or names. The test results may be accumulated across multiple records, for example 75% of the records do not have a valid value for dwc:basisOfRecord.
 
-### 1.6 Test Specifications
+### 1.6 Test Specifications (Informative)
 
 The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by consumers of biodiversity data data quality reports. Terms such as the "Specification" are aimed at ensuring that implementers have no ambiguity about how the code for the test should be composed.
+
+TODO: Describe why tests have the (limited and specific) scope that they do.
+
+TODO: Describe "Description" (human readable for consumers) and "Specification" (for implementors).
+
+TODO: The material is currently explanatory material for section 5.4, 1.6 needs to be a more general introduction, and the block below can move into section 5.
 
 Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv  TODO: Generate human readable test descriptor document, labels here will apply in that document.  TODO: Specify form for test descriptor document, e.g. transform # to https://github.com/tdwg/bdq/issues/{n}, label as Rationale Management.
 
