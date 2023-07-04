@@ -85,6 +85,8 @@ Events and Calendars
 8 Acronyms
 
 9 References
+
+10 Supplement: Rationale Management Documentation
 ``` 
 
 ## 1. Introduction (Informative) (Later) (John)
@@ -502,15 +504,15 @@ Implementations SHOULD provide support for each parameter value specified in the
 Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbrecht, GBIF, IDigBio, ALA, CRIA, TDWG...
 
 ## 8. Acronyms
-* ALA
+* ALA  Atlas of Living Australia
 * BISON
 * CRIA
-* EPSG
-* GBIF
+* EPSG European Petroleum Survey Group
+* GBIF Global Bidodiversity Information Facility
 * iDigBio
-* IRI
-* ISO
-* TDWG
+* IRI Internationalized Resource Identifier
+* ISO International Standards Organization
+* BDQ TG1, TG2, TG3, TG4 TDWG Biodiversity Data Quality Task Groups.
 
 ## 9. References
 
