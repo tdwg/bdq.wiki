@@ -164,7 +164,21 @@ The core tests are all defined as single record-level tests, working on a set of
 
 ### 1.6 Test Specifications
 
-The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by students within the domain of biodiversity data. Terms such as the "Expected response" are aimed at ensuring that implementers have no ambiguity about how the code for the test should be composed.
+The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by consumers of biodiversity data data quality reports. Terms such as the "Specification" are aimed at ensuring that implementers have no ambiguity about how the code for the test should be composed.
+
+"#":"20" github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement nnnn for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
+
+"GUID":"0493bcfb-652e-4d17-815b-b0cce0742fb" machine readable identifier for the test TODO: rs.tdwg.org namespace.
+
+"DateLastUpdated":"2022-05-02" most recent date of update of the test specifications of relevance to implementors.
+
+"Label":"VALIDATION_COUNTRYCODE_STANDARD" human readable label identifying the test.  
+
+"IE Category","IE Class","Information Element","Parameters","Specification","Description","Criterion Label","Type","Resource Type","Dimension","Warning Type","Example","Source","References","Example Implementations (Mechanisms)","Link to Specification Source Code","Notes","IssueState","IssueLabels"
+
+,,"Location","dwc:countryCode","","EXTERNAL_PREREQUISITES_NOT_MET if the bdq:SourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if the value of dwc:countryCode is found in bdq:sourceAuthority; otherwise NOT_COMPLIANT bdq:sourceAuthority is ""ISO 3166-1-alpha-2"" [https://restcountries.eu/#api-endpoints-list-of-codes, https://www.iso.org/obp/ui/#search]","Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code?","Conformance: standard","Validation","SingleRecord","Conformance","Invalid",,"TG2","<ul><li>ISO (n.dat.). ISO 3166 Country Codes (https://www.iso.org/iso-3166-country-codes.html)</li><li>Wikipedia (2020). ISO 3166-1 alpha-2 (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)</li><li>DataHub (2018). List of all countries with their two digit codes (ISO 3166-1)(https://datahub.io/core/country-list)</li><li>Chapman, AD and Wieczorek, JR (2020). Georeferencing Best Practices. Copenhagen: GBIF Secretariat (https://doi.org/10.15468/doc-gg7h-s853)</li></ul>","","","Locations outside of a jurisdiction covered by a country code should not have a value in the field dwc:countryCode. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters.","open","TG2 Validation SPACE Test VOCABULARY Conformance ISO/DCMI STANDARD"
+
+TODO: Update this section based on document conformed to framework as above, include section below on the markdown tables in the Issues in an appendix - the difference will be needed to support understanding of the rationale management in the github issues,
 
 **Title**: A standardised, human readable name of the test-assertion based roughly on the template OUTPUTTYPE_TERMS_RESPONSE. There are 15 tests that only loosely conform to this template due to the difficulty of rendering them otherwise, for example "VALIDATION_MINELEVATION_LESSTHAN_MAXELEVATION". <!---Note that there are 15 tests that don't strictly follow this - e.g. #132, #108, #93, #88, #86, #73, #71, #68, #62, #57, #56, #52, #50, #32, #24 - Should we mention the exception types here?--->. These names were considered helpful for human-human communication and to assist with code implementation, maintenance and searches. Example: VALIDATION_BASISOFRECORD_STANDARD.
 
