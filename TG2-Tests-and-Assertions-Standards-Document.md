@@ -452,7 +452,7 @@ Implementations SHOULD provide support for each parameter value specified in the
 ### 6.4 Identifying example data (Normative) (Paul)
 
 ## 7. Acknowledgements
-Alex Thompson, Paulo Zermoglio, Antonio Mauro Saraiva, Allan Koch Veiga, Tim Roberston, Yi-Min Gan 
+Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbrecht, GBIF, IDigBio, ALA, CRIA, TDWG...
 
 ## 8. Acronyms
 * ALA
