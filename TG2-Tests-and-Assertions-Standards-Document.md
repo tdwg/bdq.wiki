@@ -3,9 +3,9 @@
 # Title
 Data Quality Tests and Assertions
 
-**Date version issued**
+**Date version issued**  (Draft)
 
-**Date created**
+**Date created** (Draft)
 
 **Part of TDWG Standard**
 
