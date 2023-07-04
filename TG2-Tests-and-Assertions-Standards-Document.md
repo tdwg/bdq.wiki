@@ -118,7 +118,9 @@ Testing for data quality in biodiversity data requires a systematic approach to 
 By following these steps, you can systematically assess and improve the quality of biodiversity data. It is crucial to maintain open communication with data providers and stakeholders to address any data quality concerns, ensure transparency, and foster collaboration in maintaining accurate and reliable biodiversity data.
 
 ### 1.1 Audience
-<!---Extract something form 1.5 below?--->
+This standard is designed for all curators, aggregators, data publishers, and other practitioners that wish to improve the quality of the biodiversity data within their institutions or that they make available to users. It is also for any individuals or organizations who require data to be of a sufficient quality for their individual needs. Database designers are encouraged to use this standard when designing tools for data capture in the field, data transcription from paper records, in data processing pipelines for ingesting data into databases, for integration of data into collections management systems and other systems for managing databases, data aggregation pipelines, for data curators to check and improve the quality of legacy data, for data aggregators, for managing extended specimen network data, and for data processing and publishing pipelines for research on aggregated biodiversity data. 
+
+Above all, this document will help data end users to understand the implications of trying to use records that have not undergone sufficient data quality checks.
 
 ### 1.2. Status of the content of this document
 
