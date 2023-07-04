@@ -38,6 +38,7 @@ TDWG Biodiversity Data Quality Interest Group: Task Group 2 (Data Quality Tests 
 
 ### Table of Contents ###
 
+[[_TOC_]]
 ```
 1 Introduction
 1.1 Audience
