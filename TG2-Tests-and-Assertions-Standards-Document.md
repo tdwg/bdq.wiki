@@ -168,7 +168,9 @@ The core tests are all defined as single record-level tests, working on a set of
 
 The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by consumers of biodiversity data data quality reports. Terms such as the "Specification" are aimed at ensuring that implementers have no ambiguity about how the code for the test should be composed.
 
-**"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement nnnn for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
+Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv  TODO: Generate human readable test descriptor document, labels here will apply in that document.  TODO: Specify form for test descriptor document, e.g. transform # to https://github.com/tdwg/bdq/issues/{n}, label as Rationale Management.
+
+**"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement [Section 10](https://github.com/tdwg/bdq/wiki/TG2-Tests-and-Assertions-Standards-Document#10-supplement-rationale-management-documentation) for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
 
 **"GUID"**:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable identifier for the test TODO: rs.tdwg.org namespace.
 
@@ -196,7 +198,7 @@ The specifications of the tests are those terms that are necessary to comprehens
 
 **"Resource Type"**:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures.
 
-**"Dimension"**:"Conformance" The data quality dimension https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv for this test.
+**"Dimension"**:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
 
 **"Warning Type"**:"Invalid" The nature of a data quality issue associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely. 
 
