@@ -166,17 +166,49 @@ The core tests are all defined as single record-level tests, working on a set of
 
 The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by consumers of biodiversity data data quality reports. Terms such as the "Specification" are aimed at ensuring that implementers have no ambiguity about how the code for the test should be composed.
 
-"#":"20" github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement nnnn for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
+**"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement nnnn for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
 
-"GUID":"0493bcfb-652e-4d17-815b-b0cce0742fb" machine readable identifier for the test TODO: rs.tdwg.org namespace.
+**"GUID"**:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable identifier for the test TODO: rs.tdwg.org namespace.
 
-"DateLastUpdated":"2022-05-02" most recent date of update of the test specifications of relevance to implementors.
+**"DateLastUpdated"**:"2022-05-02" The most recent date of update of normative elements of the test specifications or an update to a non-normative section that should trigger a review of the behavior of code by implementors.  
 
-"Label":"VALIDATION_COUNTRYCODE_STANDARD" human readable label identifying the test.  
+**TODO:VersionDate** The most recent date of update to any element of a test.
 
-"IE Category","IE Class","Information Element","Parameters","Specification","Description","Criterion Label","Type","Resource Type","Dimension","Warning Type","Example","Source","References","Example Implementations (Mechanisms)","Link to Specification Source Code","Notes","IssueState","IssueLabels"
+**"Label"**:"VALIDATION_COUNTRYCODE_STANDARD" A human readable label identifying the test.  
 
-,,"Location","dwc:countryCode","","EXTERNAL_PREREQUISITES_NOT_MET if the bdq:SourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if the value of dwc:countryCode is found in bdq:sourceAuthority; otherwise NOT_COMPLIANT bdq:sourceAuthority is ""ISO 3166-1-alpha-2"" [https://restcountries.eu/#api-endpoints-list-of-codes, https://www.iso.org/obp/ui/#search]","Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code?","Conformance: standard","Validation","SingleRecord","Conformance","Invalid",,"TG2","<ul><li>ISO (n.dat.). ISO 3166 Country Codes (https://www.iso.org/iso-3166-country-codes.html)</li><li>Wikipedia (2020). ISO 3166-1 alpha-2 (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)</li><li>DataHub (2018). List of all countries with their two digit codes (ISO 3166-1)(https://datahub.io/core/country-list)</li><li>Chapman, AD and Wieczorek, JR (2020). Georeferencing Best Practices. Copenhagen: GBIF Secretariat (https://doi.org/10.15468/doc-gg7h-s853)</li></ul>","","","Locations outside of a jurisdiction covered by a country code should not have a value in the field dwc:countryCode. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters.","open","TG2 Validation SPACE Test VOCABULARY Conformance ISO/DCMI STANDARD"
+**"IE Category"**: ?unused
+
+**"IE Class"**:"Location" The Information Element in the original terms of the framework, the general sort of information this test operates on.  
+
+**"Information Element"**:"dwc:countryCode" A list of the specific Darwin Core terms that serve as an input to this test, the Specific Information Elements for the test.
+
+**"Parameters"**:"" Any parameters that change the behavior of the test for a subset of users with special data quality needs within the domain.
+
+**"Specification"**,"EXTERNAL_PREREQUISITES_NOT_MET if the bdq:SourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if the value of dwc:countryCode is found in bdq:sourceAuthority; otherwise NOT_COMPLIANT bdq:sourceAuthority is ""ISO 3166-1-alpha-2"" [https://restcountries.eu/#api-endpoints-list-of-codes, https://www.iso.org/obp/ui/#search]"  The specification for implementors describing the expected behavior of the test.  
+
+**"Description"**:"Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code?" A non-technical description of what the test does, intended for consumers of data quality reports in concert with the Response.comment.
+
+**"Criterion Label"**:"Conformance: standard" A label for the Criterion.
+
+**"Type"**:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Problem.
+
+**"Resource Type"**:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures.
+
+**"Dimension"**:"Conformance" The data quality dimension https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv for this test.
+
+**"Warning Type"**:"Invalid" The nature of a data quality issue associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely. 
+
+"Example",
+"Source",
+"References",
+"Example Implementations (Mechanisms)",
+"Link to Specification Source Code",
+"Notes",
+"IssueState",
+"IssueLabels"
+
+
+,"Validation","SingleRecord","Conformance","Invalid",,"TG2","<ul><li>ISO (n.dat.). ISO 3166 Country Codes (https://www.iso.org/iso-3166-country-codes.html)</li><li>Wikipedia (2020). ISO 3166-1 alpha-2 (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)</li><li>DataHub (2018). List of all countries with their two digit codes (ISO 3166-1)(https://datahub.io/core/country-list)</li><li>Chapman, AD and Wieczorek, JR (2020). Georeferencing Best Practices. Copenhagen: GBIF Secretariat (https://doi.org/10.15468/doc-gg7h-s853)</li></ul>","","","Locations outside of a jurisdiction covered by a country code should not have a value in the field dwc:countryCode. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters.","open","TG2 Validation SPACE Test VOCABULARY Conformance ISO/DCMI STANDARD"
 
 TODO: Update this section based on document conformed to framework as above, include section below on the markdown tables in the Issues in an appendix - the difference will be needed to support understanding of the rationale management in the github issues,
 
