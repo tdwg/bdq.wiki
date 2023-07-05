@@ -297,7 +297,7 @@ The included vocabulary (see Supplement 2) is of terms used for the Data Quality
 
 **Data Quality Dimensions**
 
-Data Quality Dimensions terms, as used in the Fitness for Use Framework, are defined in a separate document <--- Document name and link---> and are used in the tests in the same context as in that document.
+Data Quality Dimensions terms, used as values for the Fitness for Use Framework **Data Quality Dimension** are used in the test descriptions and are defined in a [separate document](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) TODO: Build RDF and human readable documents from that file, include human readable here.
 
 
 ### 4.2 Vocabularies
