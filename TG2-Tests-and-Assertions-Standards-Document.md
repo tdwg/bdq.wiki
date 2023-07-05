@@ -228,8 +228,7 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 
 
-
-### 1.7 Framework for describing data quality (Paul)
+### 1.7 Framework for describing data quality (Paul) (Informative)
 Included in this standard is a specification for a framework for describing data quality. Each of the tests in this standard has been designed within this framework and is framed using the terms and concepts from the framework. The framework provides the context for each test, and has shaped decisions made about each test.
 
 * Data Quality Control, Data Quality Assurance.
@@ -248,23 +247,23 @@ The framework has an abstract concept of InformationElements. To frame tests on 
 
 ## 2. Guidance for Consumers of Data Quality Reports (Informative)
 
-### 2.1 Introduction (Arthur)
+### 2.1 Introduction (Arthur) (Informative)
 An internationally agreed standard suite of core tests and resulting assertions can be used by all data providers, data collectors and data users to improve the quality of the data. This will allow for more appropriate and more accurate use of biodiversity data. Other than data availability, ‘Data Quality’ is probably the most significant issue for users of biodiversity data and this is especially so for the research community. The tests will not correct all issues that exist with the data, but reports from the tests will identify issues that need to be addressed by users of the data. This may require the user to make decisions on the data - i.e., data that may need to be excluded, data that may need examining for possible improvement, and data that can be used as is. It is always the purview of the user to decide what data is of suitable quality for their use.
 
-### 2.2 Biodiversity Data Quality Tests (Lee)
+### 2.2 Biodiversity Data Quality Tests (Lee) (Informative
 What are the important attributes of data quality for biodiversity data?  How are we proposing to assess data quality in the domain?  What is the scope of the tests?   What is out of scope for the tests.  How did we develop the test specifications? 
 
-**2.2.1 Introduction (Informative)**
+#### **2.2.1 Introduction (Informative)**
 
 Tests are listed in section 5 Test Specifications
 
 We identified four fundamental aspects of biodiversity-related data that we needed to cover with the tests: Name (taxonomic information); space (geographic location); time (temporal terms) and other (all other terms such as dwc:basisOfRecord). A record without a taxonomic name, a location or a date has limited value. Three tests in this standard specifically target records with no name, space and time values.
 
-**2.2.2 Tests (Normative)**
+#### **2.2.2 Tests (Informative)**
 
-(normative statements about the tests in general that don’t belong in the test specifications section, if any).
+The intent of the tests...
 
-**2.2.3 Notes on Tests (Informative)**
+#### **2.2.3 Notes on Tests (Informative)**
 
 **Event and Calendars**
 
