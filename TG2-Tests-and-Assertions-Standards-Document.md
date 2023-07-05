@@ -449,11 +449,7 @@ Pseudocode for an implementation follows the sequence of RESPONSE,critera; of th
 
     Function isfoundCountryCode(countryCode,sourceAuthority) returns boolean throws NetworkException {...}
 
-#### 5.2.3 Guidelines for Implementers (Informative)
-
-PLACEHOLDER: Mention of the need for local caching of web-site based sourve authorities.
-
-PLACEHOLDER: The value supplied for the parameter for the test is not an attribute of the data, it is an attribute of the Mechanism (of the system assessing the data quality). If we had included assertions about the validity values of parameters, they should only return external prerequisites not met, as they are assertions about externalities to the data and will change if the same data are run on the same test with a different configuration.
+#### 5.2.3 Compliant Implementation (Normative)
 
 In order to be considered as compliant with this standard, an implementation MUST meet the requirements of this section.
 
@@ -466,6 +462,14 @@ For each core SingleRecord Validation, an implementation intended for Quality As
 Implementations MUST provide implementations of parameterized tests that support the default parameter values. Implementations SHOULD provide for parameterized tests to take parameters, but MAY produce an implementation of a parameterized test that takes no parameters but only uses the default parameter value.
 
 How a test responds when given a parameter value that is not supported by the implementation is not specified. Implementers SHOULD handle this in a manner appropriate for their implementation framework. Unless specified in the Specification, implementations MUST_NOT use Response.status=EXTERNAL_PREREQUISITES_NOT_MET to indicate a non-supported parameter value.
+
+#### 5.2.4 Guidelines for Implementers (Informative)
+
+PLACEHOLDER: Mention of the need for local caching of web-site based sourve authorities.
+
+PLACEHOLDER: The value supplied for the parameter for the test is not an attribute of the data, it is an attribute of the Mechanism (of the system assessing the data quality). If we had included assertions about the validity values of parameters, they should only return external prerequisites not met, as they are assertions about externalities to the data and will change if the same data are run on the same test with a different configuration.
+
+
 
 **If timezone is not included as a component of date and time, the date and time information is expected to be consistent throughout the event terms**
 
