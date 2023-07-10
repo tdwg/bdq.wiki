@@ -80,13 +80,15 @@ Events and Calendars
 6.3 Implementation
 6.4 Identifying example data
 
-7 Acknowledgements
+7 Implications for the Darwin Core Standard (John)
 
-8 Acronyms
+8 Acknowledgements
 
-9 References
+9 Acronyms
 
-10 Supplement: Rationale Management Documentation
+10 References
+
+11 Supplement: Rationale Management Documentation
 ``` 
 
 ## 1. Introduction (Informative) (Later) (John)
@@ -547,9 +549,6 @@ Darwin Core input columns are specified as "dc:type","dcterms:license","dwc:acce
 
 
 
-
-
-
 ### 6.3 Implementation (Normative)
 In order to be considered as compliant with this standard, an implementation MUST fulfill the requirements of this section.
 
@@ -557,10 +556,12 @@ Implementations SHOULD provide support for each parameter value specified in the
 
 ### 6.4 Identifying example data (Normative) (Paul)
 
-## 7. Acknowledgements
+## 7. Implications for the Darwin Core Standard (John)
+
+## 8. Acknowledgements
 Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbrecht, GBIF, IDigBio, ALA, CRIA, TDWG...
 
-## 8. Acronyms
+## 9. Acronyms
 * ALA  Atlas of Living Australia
 * BISON
 * CRIA
@@ -571,7 +572,7 @@ Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbre
 * ISO International Standards Organization
 * BDQ TG1, TG2, TG3, TG4 TDWG Biodiversity Data Quality Task Groups.
 
-## 9. References
+## 10. References
 
 * Chapman AD, Belbin L, Zermoglio PF, Wieczorek J, Morris PJ, Nicholls M, Rees ER, Veiga AK, Thompson A, Saraiva AM, James SA, Gendreau C, Benson A, Schigel D (2020). Developing Standards for Improved Data Quality and for Selecting Fit for Use Biodiversity Data. Biodiversity Information Science and Standards 4: e50889. https://doi.org/10.3897/biss.4.50889
 * Rees ER, Nicholls M (2020). Suppl. material 2: Data Quality Use Case Study Result. https://biss.pensoft.net/article/download/suppl/5255738/.
@@ -579,7 +580,7 @@ Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbre
 * Veiga AK, Saraiva AM, Chapman AD, Morris PJ, Gendreau C, Schigel D, Robertson TJ (2017). A conceptual framework for quality assessment and management of biodiversity data. PLOS ONE 12(6): e0178731. https://doi.org/10.1371/journal.pone.0178731
 * Wieczorek J, Bloom D, Guralnick R, Blum S, Döring M, Giovanni R, Robertson T, Vieglais D (2012) Darwin Core: An Evolving Community-Developed Biodiversity Data Standard. PLoS ONE 7(1): e29715. https://doi.org/10.1371/journal.pone.0029715
 
-## 10. Supplement: Rationale Management Documentation
+## 11. Supplement: Rationale Management Documentation
 
 The development of each test, with documentation of why particular decisions were made with regard to that test, has been documented in issues in the tdwg/bdq github repository. Each issue has table in markdown format in its Issue.  The terminology in this markdown table differs slightly from the Framework, so to support understanding of the rationale management the non-standard terminology used there is documented below:
 
