@@ -557,6 +557,7 @@ Implementations SHOULD provide support for each parameter value specified in the
 ### 6.4 Identifying example data (Normative) (Paul)
 
 ## 7. Implications for the Darwin Core Standard (John)
+Early recognition that estimating 'fitness for use'/'quality was made difficult because of the lack of vocabularies...TG4.
 
 ## 8. Acknowledgements
 Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbrecht, GBIF, IDigBio, ALA, CRIA, TDWG...
