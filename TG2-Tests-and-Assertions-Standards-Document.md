@@ -97,29 +97,8 @@ This document contains ...
 
 ‘Data quality’ is used in this document, as a generic term that is interpreted here as ‘fitness for use’, as the ‘quality’ of a data record depends on the context in which it is used.
 
-The evaluation of fitness for use was made more complex because of a lack of controlled vocabularies for many Darwin Core terms. Henc TG4
+The evaluation of fitness for use was made more complex because of a lack of controlled vocabularies for many Darwin Core terms. Hence TG4
 
-**THIS IS FROM CHATGPT with some edits :) I thought most was relevant and highlighted some differences to the domain of our work**
-
-Testing for data quality in biodiversity data requires a systematic approach to ensure accuracy, reliability, and completeness. There are key steps and considerations for testing data quality in biodiversity data that widely apply:
-
-1. Data Validation: Start by validating the data against defined data standards and guidelines. This involves checking if the data structure, formatting, and values comply with established standards. Ensure that the data is properly categorized, labelled, and free from errors or inconsistencies.
-
-2. Data Completeness: Assess the completeness of the biodiversity data by verifying if all required fields are present and populated. Check if any essential information is missing, such as species names, geographic coordinates, dates, and relevant metadata. Incomplete data may hinder accurate analysis and interpretation.
-
-3. Accuracy and Consistency: Validate the accuracy and consistency of the biodiversity data by cross-referencing with trusted sources, taxonomic databases, or field observations. Verify that species names, taxonomy, and associated attributes align with accepted classifications. Address any discrepancies, outliers, or conflicting information found during the validation process.
-
-4. Data Integrity and Reliability: Ensure the integrity and reliability of the biodiversity data by assessing data collection methods, data sources, and data entry procedures. Evaluate if the data was collected using scientifically sound techniques and protocols. Verify the credibility and reputation of the data sources to ensure the reliability of the information.
-
-5. Spatial and Temporal Validity: Assess the spatial and temporal validity of biodiversity data. Verify if the locations are accurate and consistent. Examine the temporal aspect to ensure data aligns with the correct time periods and is relevant to the research or analysis being conducted.
-
-6. Data Documentation and Metadata: Evaluate the availability and completeness of data documentation and metadata. Assess if relevant metadata, including collection methods, sampling protocols, and any potential limitations, are adequately documented. Good documentation enables others to understand and use the data appropriately.
-
-7. Data Reproducibility: Test the data for reproducibility by sharing a subset with independent researchers or experts in the field. Request their feedback on the quality, usability, and any potential issues or improvements they identify. Reproducibility helps validate the data and increases its scientific value.
-
-8. Continuous Quality Control: Implement a process for ongoing quality control and monitoring. Establish data management practices, including regular data updates, version control, and mechanisms for addressing and rectifying data quality issues that arise over time.
-
-By following these steps, you can systematically assess and improve the quality of biodiversity data. It is crucial to maintain open communication with data providers and stakeholders to address any data quality concerns, ensure transparency, and foster collaboration in maintaining accurate and reliable biodiversity data.
 
 ### 1.1 Audience
 This standard is designed for all curators, aggregators, data publishers, and other practitioners that wish to improve the quality of the biodiversity data within their institutions or that they make available to users. It is also for any individuals or organizations who require data to be of a sufficient quality for their individual needs. 
@@ -170,23 +149,27 @@ The core tests are all defined as single record-level tests, working on a set of
 
 ### 1.6 Test Specifications (Informative) 
 
-**What do we call this as "Specification is being used generally and specifically?**
+**TODO: What do we call this as "Specification is being used generally and specifically?**
 
-The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by consumers of biodiversity data data quality reports. Terms such as the "Specification" ensure that implementers have no ambiguity about how the test should be coded. The scope of each test is also largely provided by the "Specification". The Darwin Core terms used in the specification are included in the "Information Elements". The "Specification" also includes references to external (to Darwin Core) authorities that are required by the test, for example, references to an ISO standard. Such authoritative references are listed under "Source Authority with a link to the authority and optionally, a link to a specific resource required for implementation.
+The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by consumers of biodiversity data data quality reports. Terms such as the "Specification" ensure that implementers have no ambiguity about how the test should be coded. The scope of each test is also largely provided by the "Specification". The Darwin Core terms used in the specification are included in the "Information Elements". The "Specification" also includes references to external (to the Darwin Core standard) authorities that are required to implement the test, for example, references to an ISO standard. Such authoritative references are listed under "Source Authority" with a link to the authority and optionally, a link to a specific resource required for the implementation of the test.
 
-Where there are options available for a resource that supports the test, the test specification will be designated as "Parameterized" and a default provided with a link. For example, the "GBIF taxonomic backbone" is suggested as a default for most of the tests related to taxonomic names, but the standard recognizes that other Source Authorities may be more applicable in other circumstances, for example, The World Register of Marine Organisms.
+Where there are options available for a resource that supports the test, the test specification will be designated as "Parameterized" and a default provided with a link. For example, the "GBIF taxonomic backbone" is suggested as a default for most of the tests related to taxonomic names, but the standard recognizes that other Source Authorities may be applicable in other circumstances, for example, The World Register of Marine Organisms or a national taxonomic authority.
 
-The specification "Data Quality Dimension" derives directly from the Data Quality Task Group 1: Fitness for Use Framework, and refers to attributes in one or more Information Elements that can be individually assessed, interpreted, and improved. Includes Completeness (e.g., dwc:basisOfRecord is NOT_EMPTY), Conformance (e.g., dwc:day in range), Consistency (e.g., dwc:eventDate is consistent with date and time values),  Likeliness (e.g., coordinates are not zero), Reliability (e.g., the number of validation type tests that are compliant), and Resolution (e.g., dwc:dataGeneralizations is NOT_EMPTY)
+The specification "Data Quality Dimension" derives directly from the Data Quality Task Group 1: Fitness for Use Framework, and refers to attributes in one or more Information Elements that can be individually assessed, interpreted, and improved. Includes Completeness (e.g., dwc:basisOfRecord is NOT_EMPTY), Conformance (e.g., dwc:day in range), Consistency (e.g., dwc:eventDate is consistent with date and time values),  Likeliness (e.g., coordinates are not zero), Reliability (e.g., the number of validation type tests that are compliant), and Resolution (e.g., dwc:dataGeneralizations is NOT_EMPTY).
 
-A "Warning Type" for each test was included to complement "Data Quality Dimension" and originated when we had originally differentiated the response of a test being either a 'Warning' or an 'Error'. The "Warning Type" makes an assertion from running the test: Ambiguous, Amended (apples only to AMENDMENTS), Incomplete, Inconsistent, Invalid, Issue (applies only to ISSUES), Report and Unlikely. 
+A "Warning Type" for each test is a complement to "Data Quality Dimension" and originated when we had originally differentiated the response of a test being either a 'Warning' or an 'Error'. The "Warning Type" makes an assertion from running the test: Ambiguous, Amended (apples only to AMENDMENTS), Incomplete, Inconsistent, Invalid, Issue (applies only to ISSUES), Report and Unlikely. 
 
 **TODO: The material is currently explanatory material for section 5.4, 1.6 needs to be a more general introduction, and the block below can move into section 5.**
 
-Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv  TODO: Generate human readable test descriptor document, labels here will apply in that document.  TODO: Specify form for test descriptor document, e.g. transform # to https://github.com/tdwg/bdq/issues/{n}, label as Rationale Management.
+Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv  TODO: Generate human readable test descriptor document, labels here will apply in that document.  
+
+**TODO: Specify form for test descriptor document, e.g. transform # to https://github.com/tdwg/bdq/issues/{n}, label as Rationale Management.**
 
 **"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement [Section 10](https://github.com/tdwg/bdq/wiki/TG2-Tests-and-Assertions-Standards-Document#10-supplement-rationale-management-documentation) for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
 
-**"GUID"**:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable identifier for the test TODO: rs.tdwg.org namespace.
+**"GUID"**:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable unique identifier for the test 
+
+**TODO: rs.tdwg.org namespace.**
 
 **"DateLastUpdated"**:"2022-05-02" The most recent date of update of normative elements of the test specifications or an update to a non-normative section that should trigger a review of the behavior of code by implementors.  
 
@@ -470,24 +453,15 @@ How a test responds when given a parameter value that is not supported by the im
 
 #### 5.2.4 Guidelines for Implementers (Informative)
 
-PLACEHOLDER: Mention of the need for local caching of web-site based sourve authorities.
+**TODO: Mention of the need for local caching of web-site based soure authorities.**
 
-PLACEHOLDER: The value supplied for the parameter for the test is not an attribute of the data, it is an attribute of the Mechanism (of the system assessing the data quality). If we had included assertions about the validity values of parameters, they should only return external prerequisites not met, as they are assertions about externalities to the data and will change if the same data are run on the same test with a different configuration.
-
-
+**TODO: The value supplied for the parameter for the test is not an attribute of the data, it is an attribute of the Mechanism (of the system assessing the data quality). If we had included assertions about the validity values of parameters, they should only return external prerequisites not met, as they are assertions about externalities to the data and will change if the same data are run on the same test with a different configuration.**
 
 **If timezone is not included as a component of date and time, the date and time information is expected to be consistent throughout the event terms**
 
 **Placeholder for TIME issue**
-The event_date_qc implementation of AMENDMENT_EVENT_FROM_EVENTDATE
-contains this commented out block of code, pertinent to time zone
-issues.   It would popluated eventTime from eventDate, converting a
-local time in eventDate to UTC, where other blocks in the Amendment
-should but may not have taken account of a local time zone in
-populating day/month/yaar/startDayOfYear/endDayOfYear
-(day/month/yaar/startDayOfYear/endDayOfYear/eventTime should all be
+The event_date_qc implementation of AMENDMENT_EVENT_FROM_EVENTDATE contains this commented out block of code, pertinent to time zone issues.   It would popluated eventTime from eventDate, converting a local time in eventDate to UTC, where other blocks in the Amendment should but may not have taken account of a local time zone in populating day/month/yaar/startDayOfYear/endDayOfYear (day/month/yaar/startDayOfYear/endDayOfYear/eventTime should all be
 consistent, but there aren't unit tests in place to confirm this).
-
 
 // Time could also be populated, but it isn't in scope for this issue.
 // Here is a minimal implementation,
@@ -517,16 +491,35 @@ Tests MAY specify that information elements are ActedUpon or Consulted. We do no
 [Include generated text]
 
 ## 6. Validating test implementations (Lee)
-Test data…and something needed about PROCEDURE for updating test data if relevant NORMATIVE terms change! <!---See email 11/6/2023 from Lee back to all on Paul’s issue with DataID 320--->.
+
+**TODO: Test data…and something needed about PROCEDURE for updating test data if relevant NORMATIVE terms change! <!---See email 11/6/2023 from Lee back to all on Paul’s issue with DataID 320--->.**
 
 ### 6.1 Introduction
 
-Supplemental to this standard is a set of synthetic data for validating that implementations of the CORE tests perform as expected.  There are about 10 validation cases for each test.  These validation data are intended to cover each decision path in the specification of each test.  
+Supplemental to this standard is a set of 1190 synthetic Darwin Core data records for validating that implementations of the tests perform as expected.  There are an average of approximately ten records for each test, and these are designed to examine each of the decision pathways in the specification of each test.
+
+The following parameters are used for the test data records-
+
+* GitHub Issue: The link to the relevant test, e.g., "https://github.com/tdwg/bdq/issues/20"
+* Number: The test number used in GitHub (a local identifier for the test), e.g., "20"
+* Output Type: As per test specification - Either a VALIDATION, AMENDMENT or ISSUE. Except for EVENTDATE_PRECISIONINSECONDS, MEASURES are not included as they apply to the result of running all VALIDATIONS and AMENDMENTS. E.g., "VALIDATION"
+* Label: The human-readable name of the test, e.g., "VALIDATION	COUNTRY_FOUND"
+* Dimension: As per test specification - either "NAME", "SPACE", "TIME" or "OTHER"
+* dataID: A within test data unique identifier of the data record, e.g., "123"
+* InTestLine #: A within test identifier of the data record, e.g., "1"
+* Input.data: A list of the Darwin Core terms and associated values of the test data record, e.g., "dwc:minimumDepthInMeters="-1", dwc:maximumDepthInMeters="-1""
+* Output.data: A list of Darwin Core terms and associated values if an AMENDMENT to Input.data has been successful, e.g., "dwc:dateIdentified="2021-10-28"" from Input.data "dwc:dateIdentified="2021-28-10"" 
+* Response.status: The status on applying the test to the test data record. For VALIDATIONS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT". For AMENDMENTS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET", "FILLED_IN", "AMENDED" or "NOT_AMENDED". For ISSUES, the term "RUN_HAS_RESULT". For ISSUE, one of the terms "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT"
+* Response.result: The result of running the test on the test data record. For VALIDATIONS and AMENDMENTS, "NULL" where the Response.status is either "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET". For VALIDATIONS, either "COMPLIANT" or "NOT_COMPLIANT" where Response.status is "RUN_HAS_RESULT".  For AMENDMENTS where Response.status is either "FILLED_IN" or "AMENDED, the Response.result takes the values of Output.data. 
+* Response.comment: A human-readable statement identifying the key issue/s if any about Input.data.
 
 ### 6.2 Example data for validating tests (Informative)
 SUPP 3
 
-**6.2.2 Where to get the validation data**
+VALIDATION_COUNTRYCODE_STANDARD | dwc:countryCode="MX", bdq:sourceAuthority="https://invalid/invalidservice" | EXTERNAL_PREREQUISITES_NOT_MET
+
+
+**6.2.1 Where to get the validation data**
 
 The validation data is in two files, one containing normal data values, the other containing validation cases using non-printing characters.
 
@@ -626,3 +619,99 @@ The development of each test, with documentation of why particular decisions wer
 
 **Notes**: Additional comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of. Example: For TAXONID_FROM_TAXON, “This is the taxonID inferred from the Darwin Core Taxon class, not from any other sense of Taxon. Return a result with no value and a Result.status of NOT_AMENDED with a Response.comment of ambiguous if the information provided does not resolve to a unique result (e.g. if homonyms exist and there is insufficient information in the provided data, for example using the lowest ranking taxa in conjunction with dwc:dwc:scientificNameAuthorship, to resolve them).  When referencing a GBIF taxon by GBIF's identifier for that taxon, use the the pseudo-namespace "gbif:" and the form "gbif:{integer}" as the value for dwc:taxonID.”.
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/LEEBEL~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/LEEBEL~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+x\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.51in;
+	mso-footer-margin:.51in;}
+.font5
+	{color:black;
+	font-size:9.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Tahoma, sans-serif;
+	mso-font-charset:1;}
+.font6
+	{color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding:0px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:1;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl66
+	{color:windowtext;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:1;}
+.xl67
+	{color:windowtext;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:1;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+VALIDATION | COUNTRYCODE_STANDARD
+-- | --
+
+
+
+
+</body>
+
+</html>
