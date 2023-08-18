@@ -516,10 +516,10 @@ The following parameters are used for the test data records-
 ### 6.2 Example data for validating tests (Informative)
 SUPP 3
 
-|       GitHub Issue                    | Output Type |       Label          | Dimension | DataID | InLine# |     Input.data     |  Output.data  |  Response.status | Response.result | Response.comment |
-|---------------------------------------|-------------|----------------------|-----------|--------|---------|--------------------|---------------|----------------|------------------|------------------|
-| https://github.com/tdwg/bdq/issues/20 | VALIDATION  | COUNTRYCODE_STANDARD |   SPACE   |   1    |    1    | dwc:countryCode="" | 
- INTERNAL_PREREQUISITES_NOT_MET |       |dwc:countryCode is EMPTY |
+|          GitHub Issue                 | Output Type |       Label          | Dimension | DataID | InLine# |     Input.data     |  Output.data  |     
+    Response.status            | Response.result |     Response.comment     |
+|---------------------------------------|-------------|----------------------|-----------|--------|---------|--------------------|---------------|--------------------------------------|-----------------|--------------------------|
+| https://github.com/tdwg/bdq/issues/20 | VALIDATION  | COUNTRYCODE_STANDARD |   SPACE   |   1    |    1    | dwc:countryCode="" |               | INTERNAL_PREREQUISITES_NOT_MET |                 | dwc:countryCode is EMPTY |
 
 
 
