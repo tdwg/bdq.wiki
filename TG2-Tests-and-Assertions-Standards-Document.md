@@ -199,6 +199,8 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"Warning Type"**:"Invalid" The nature of a data quality issue associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely. 
 
+**"Source Authority"**: A reference to an external (non-Darwin Core) authority required for the test. bdq:sourceAuthority="Normative String Identifier" {"normative resource"} {informative list of api endponts or other resources}. The "Normative String Identifer" is critical when the bdq:sourceAuthority is a parameter, this would be the string that would be expected to be passed in as the parameter value.  Other non-empty strings would select other source authorities.
+
 **"Example"**: TODO: Bugfix, examples not carried over from Markdown tables.  A ’pass’ and a ‘fail’ example of test data. All examples listed are present in the the validation data suite.
 
 **"Source"**:"TG2": The origin of the concept of the test.
@@ -214,8 +216,6 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 **"IssueState"**:"open"  Deprecate and remove?  The GitHub issue state.
 
 **"IssueLabels**":"TG2 Validation SPACE Test VOCABULARY Conformance ISO/DCMI STANDARD"  Deprecate and remove?  The labels on the github issue.
-
-
 
 ### 1.7 Framework for describing data quality (Paul) (Informative)
 Included in this standard is a specification for a framework for describing data quality. Each of the tests in this standard has been designed within this framework and is framed using the terms and concepts from the framework. The framework provides the context for each test, and has shaped decisions made about each test.
