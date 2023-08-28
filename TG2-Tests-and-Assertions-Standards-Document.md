@@ -133,7 +133,7 @@ The following namespace abbreviations are used in this document:
 
 ### 1.5 About the tests, their use and specifications (Lee)
 
-This standard is a specification of tests for the quality of biodiversity data, not a specification of the quality to which biodiversity data are expected to conform. ‘Fitness for use’ of a biodiversity data record will greatly depend on the use to which it is applied: A record that is unsuitable to be used in one application, may be suitable for another application.
+This standard is a specification of tests for the quality of biodiversity data, not a specification of the quality to which biodiversity data are expected to conform. ‘Fitness for use’ of a biodiversity data record will greatly depend on the use to which it is applied: A record that is unsuitable to be used in one application, may be suitable for another application (Reference).
 
 This standard consists of a framework for describing data quality, a set of vocabularies related to data quality in the biodiversity domain, the description of a set of tests of biodiversity data quality and a suite of test data that can be used to validate test implementations.   A user guide to interpretation of the results of the tests, and a guide to implementation of the tests are included.
 
