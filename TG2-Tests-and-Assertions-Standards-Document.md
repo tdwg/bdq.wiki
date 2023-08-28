@@ -191,7 +191,7 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"Criterion Label"**:"Conformance: standard" A label for the Criterion.
 
-**"Type"**:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Problem.
+**"Type"**:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Problem {!**This Issue now isn't it?**].
 
 **"Resource Type"**:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures.
 
