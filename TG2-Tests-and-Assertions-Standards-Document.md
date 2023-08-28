@@ -157,7 +157,7 @@ Where there are options available for a resource that supports the test, the tes
 
 The specification "Data Quality Dimension" derives directly from the Data Quality Task Group 1: Fitness for Use Framework, and refers to attributes in one or more Information Elements that can be individually assessed, interpreted, and improved. Includes Completeness (e.g., dwc:basisOfRecord is NOT_EMPTY), Conformance (e.g., dwc:day in range), Consistency (e.g., dwc:eventDate is consistent with date and time values),  Likeliness (e.g., coordinates are not zero), Reliability (e.g., the number of validation type tests that are compliant), and Resolution (e.g., dwc:dataGeneralizations is NOT_EMPTY).
 
-A "Warning Type" for each test is a complement to "Data Quality Dimension" and originated when we had originally differentiated the response of a test being either a 'Warning' or an 'Error'. The "Warning Type" makes an assertion from running the test: Ambiguous, Amended (apples only to AMENDMENTS), Incomplete, Inconsistent, Invalid, Issue (applies only to ISSUES), Report and Unlikely. {**This list is reported under #1.6 below - probably unnecessary to repeat here**} 
+A "Warning Type" for each test is a complement to "Data Quality Dimension" and originated when we had originally differentiated the response of a test being either a 'Warning' or an 'Error'. The "Warning Type" makes an assertion from running the test: Ambiguous, Amended (apples only to AMENDMENTS), Incomplete, Inconsistent, Invalid, Issue (applies only to ISSUES), Report and Unlikely. {**This list is reported under "Warning" below - probably unnecessary to repeat here**} 
 
 **TODO: The material is currently explanatory material for section 5.4, 1.6 needs to be a more general introduction, and the block below can move into section 5.**
 
@@ -197,7 +197,7 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"Dimension"**:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
 
-**"Warning Type"**:"Invalid" The nature of a data quality issue associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely. 
+**"Warning Type"**:"Invalid" The nature of a data quality issue associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely". 
 
 **"Source Authority"**: A reference to an external (non-Darwin Core) authority required for the test. bdq:sourceAuthority="Normative String Identifier" {"normative resource"} {informative list of api endponts or other resources}. The "Normative String Identifer" is critical when the bdq:sourceAuthority is a parameter, this would be the string that would be expected to be passed in as the parameter value.  Other non-empty strings would select other source authorities.
 
