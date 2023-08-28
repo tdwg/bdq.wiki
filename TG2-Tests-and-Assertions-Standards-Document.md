@@ -571,6 +571,7 @@ Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbre
 
 ## 9. Acronyms
 * ALA  Atlas of Living Australia
+* BDQ  TDWG Biodiversity Data Quality Interest Group
 * BISON
 * CRIA
 * EPSG European Petroleum Survey Group
@@ -578,7 +579,11 @@ Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbre
 * iDigBio
 * IRI Internationalized Resource Identifier
 * ISO International Standards Organization
-* BDQ TG1, TG2, TG3, TG4 TDWG Biodiversity Data Quality Task Groups.
+* TDWG  Biodiversity Information Standards
+* TG1  Biodiversity Data Quality Interest Group Task Group 1: Framework on Data Quality
+* TG2  Biodiversity Data Quality Interest Group Task Group 2: Data Quality Tests and Assertions
+* TG3  Biodiversity Data Quality Interest Group Task Group 3: Data Quality Use Cases
+* TG4  Biodiversity Data Quality Interest Group Task Group 4: Best Practices for Development of Vocabularies of Value
 
 ## 10. References
 
