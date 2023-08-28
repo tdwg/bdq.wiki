@@ -97,7 +97,7 @@ This document contains ...
 
 ‘Data quality’ is used in this document, as a generic term that is interpreted here as ‘fitness for use’, as the ‘quality’ of a data record depends on the context in which it is used.
 
-The evaluation of fitness for use was made more complex because of a lack of controlled vocabularies for many Darwin Core terms. Hence TG4
+The evaluation of fitness for use was made more complex because of a lack of controlled vocabularies for many Darwin Core terms. Hence TG4. Where available, internationally recognized vocabularies are used, for example the GBIF Taxonomiuc Backbone, Dublin Core ...., etc.
 
 
 ### 1.1 Audience
