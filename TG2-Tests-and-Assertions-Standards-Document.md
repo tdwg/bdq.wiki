@@ -235,7 +235,7 @@ Validations assess compliance with a need.
 
 The framework generalizes data sets into SingleRecords and MultiRecords, being agnostic about whether a SingleRecord is a flat row (e.g. as in flat Darwin Core), or spread across several tables by primary key-foreign key relationships (as in Star Schema records), or has some more complex structure, while a MultiRecord is a set of SingleRecords, e.g. a CSV file of flat Darwin Core or a Darwin Core Archive with a core and related tables.
 
-The framework has an abstract concept of InformationElements. To frame tests on Darwin Core terms in a usable way, we list specific Darwin Core terms as the information elements in each test.
+The framework has an abstract concept of Information Elements. To frame tests on Darwin Core terms in a usable way, we list specific Darwin Core terms as the information elements in each test.
 
 ## 2. Guidance for Consumers of Data Quality Reports (Informative)
 
