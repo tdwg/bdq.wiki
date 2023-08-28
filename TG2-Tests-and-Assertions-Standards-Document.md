@@ -193,7 +193,7 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"Type"**:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Problem {!**This is Issue now isn't it?**].
 
-**"Resource Type"**:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures.
+**"Resource Type"**:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures. **[!Aren't we using "single record" "multi record" now rather than SingleRecord ...]**
 
 **"Dimension"**:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
 
