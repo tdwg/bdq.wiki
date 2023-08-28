@@ -1,6 +1,5 @@
 <!---Comment: Do we need to write something about Positive/Negative tests i.e. that all tests are framed in the positive--->
 
-**Some issues" Upper vs Lower Case for Validations, Amend,memts etc. and use of Single Record/MultyiRecord versus "single record/multi record" etc. The latter is, I think, what we agree on for the vocabulary**
 
 # Title
 Data Quality Tests and Assertions
@@ -16,6 +15,8 @@ Data Quality Tests and Assertions
 **Latest version**
 
 **Previous version**
+
+{**Some issues" Upper vs Lower Case for Validations, Amend,memts etc. and use of Single Record/MultyiRecord versus "single record/multi record" etc. The latter is, I think, what we agree on for the vocabulary**]
 
 **Abstract (Lee)**
 There was a recognition at TDWG 2010 that a standard suite of ‘data quality’ tests applied to Darwin Core records (Wieczorek et al. 2012) would have extensive benefits to biodiversity-related data collectors and to subsequent users of those records. The work was made more complex due to the lack of controlled vocabularies for a range of Darwin Core terms. This issue led to the establishment of the Data Quality Task Group 4: Best practices for development of vocabularies of values ("Vocabularies").
