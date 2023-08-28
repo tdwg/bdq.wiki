@@ -1,5 +1,7 @@
 <!---Comment: Do we need to write something about Positive/Negative tests i.e. that all tests are framed in the positive--->
 
+**Some issues" Upper vs Lower Case for Validations, Amend,memts etc. and use of Single Record/MultyiRecord versus "single record/multi record" etc. The latter is, I think, what we agree on for the vocabulary**
+
 # Title
 Data Quality Tests and Assertions
 
