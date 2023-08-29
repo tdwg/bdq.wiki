@@ -154,71 +154,38 @@ The core tests are all defined as single record-level tests, working on a set of
 
 **TODO: What do we call this as "Specification is being used generally and specifically?**
 
-The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by consumers of biodiversity data quality reports. Terms such as the "Specification" ensure that implementers have no ambiguity about how the test should be coded. The scope of each test is also largely provided by the "Specification". The Darwin Core terms used in the specification are included in the "Information Elements". The "Specification" also includes references to external (to the Darwin Core standard) authorities that are required to implement the test, for example, references to an ISO standard. Such authoritative references are listed under "Source Authority" with a link to the authority and optionally, a link to a specific resource required for the implementation of the test.
+The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by consumers of biodiversity data quality reports. Terms such as the "Specification" ensure that implementers have no ambiguity about how the test should be coded. The scope of each test is also largely provided by the "Specification". The Darwin Core terms used in the specification are included in the "Information Elements". The "Specification" also includes references to external (to the Darwin Core standard) authorities that are required to implement the test, for example, references to an ISO standard. Such authoritative references are listed under "Source Authority" with a link to the authority and optionally, a link to a specific online resource required for the implementation of the test.
+
+Tests in this standard reference only the values of Darwin Core terms. The one exception to this is the test ISSUE_ANNOTATION_NOTEMPTY where the standard is aspirational in encouraging the implementation of a standard for annotating occurrence records supported by Darwin Core. 
+
+Only a subset of the values of all Darwin Core terms are referenced in the core tests. Each test focuses on a single aspect of data quality, usually a single dimension of a single Darwin Core term or small set of related input Darwin Core terms; the InformationElements. Each test specifies inputs as InformationElements in the form of a list of specific DarwinCore terms.
+
+The concept of 'tests' in the context of this standard actually include four types: VALIDATIONs; ISSUEs; AMENDMENTs and MEASUREs. 
+
+VALIDATIONs test one or more Darwin Core values for validity or in some cases, presence or lack of a value. The formal response of VALIDATIONs can take one of four forms. A Response.Status of "EXTERNAL_PRREQUISITES_NOT_MET" when an external authority service is unavailable, a Response.Status of "INTERNAL_PREREQUISITES_NOT_MET" when the values of the InformationElements are such that the test cannot be meaningfully run, a Response.Status of "RUN_HAS_RESULT" when the prerequisites for running the test have been met, and in this situation, a Response.Result of either "COMPLIANT" if the values of the InformationElements meet the criteria, or "NOT_COMPLIANT" when they do not. An example VALIDATION is "VALIDATION_COUNTRY FOUND".
+
+ISSUES are a form of flag where the standard is drawing attention to a non-empty value of a Darwin Core term. For example, ISSUE_ANNOTATION_NOTEMPTY is informing the tester than there is at least one annotation associated with record and this should be evaluated before using the record. Similarly for the other two ISSUE-type tests: ISSUE_DATAGENERALIZATIONS_NOTEMPTY where some form of transformation has occurred, and ISSUE_ESTABLISHMENTMEANS_NOTEMPTY where the value needs to be assessed for utility.
+
+AMENDMENTs
 
 Where there are options available for a resource that supports the test, the test specification will be designated as "Parameterized" and a default provided with a link. For example, the "GBIF taxonomic backbone" is suggested as a default for most of the tests related to taxonomic names, but the standard recognizes that other Source Authorities may be applicable in other circumstances, for example, The World Register of Marine Organisms or a national taxonomic authority.
 
-The specification "Data Quality Dimension" derives directly from the Data Quality Task Group 1: Fitness for Use Framework, and refers to attributes in one or more Information Elements that can be individually assessed, interpreted, and improved. Includes Completeness (e.g., dwc:basisOfRecord is NOT_EMPTY), Conformance (e.g., dwc:day in range), Consistency (e.g., dwc:eventDate is consistent with date and time values),  Likeliness (e.g., coordinates are not zero), Reliability (e.g., the number of validation type tests that are compliant), and Resolution (e.g., dwc:dataGeneralizations is NOT_EMPTY).
+The specification "Data Quality Dimension" derives directly from the Data Quality Task Group 1: Fitness for Use Framework, and refers to attributes in one or more Information Elements that can be individually assessed, interpreted, and improved. These includes Completeness (e.g., dwc:basisOfRecord is NOT_EMPTY), Conformance (e.g., dwc:day in range), Consistency (e.g., dwc:eventDate is consistent with date and time values),  Likeliness (e.g., coordinates are not zero), Reliability (e.g., the number of validation type tests that are compliant), and Resolution (e.g., dwc:dataGeneralizations is NOT_EMPTY).
 
-A "Warning Type" for each test is a complement to "Data Quality Dimension" and originated when we had originally differentiated the response of a test being either a 'Warning' or an 'Error'. The "Warning Type" makes an assertion from running the test: Ambiguous, Amended (apples only to AMENDMENTS), Incomplete, Inconsistent, Invalid, Issue (applies only to ISSUES), Report and Unlikely. {**This list is reported under "Warning" below - probably unnecessary to repeat here**} 
+A "Warning Type" for each test is a complement to "Data Quality Dimension" and originated when we had originally differentiated the response of a test being either a 'Warning' or an 'Error'. The differentiation of 'Warning' from 'Error' became intractable, so we have retained only 'Warning Type'. The "Warning Type" makes an assertion from running the test: Ambiguous, Amended (apples only to AMENDMENTS), Incomplete, Inconsistent, Invalid, Issue (applies only to ISSUES), Report and Unlikely. {**This list is reported under "Warning" below - probably unnecessary to repeat here**} 
+
+
+
+Each test is defined as a SingleRecord test. No CORE tests have been defined to use data in other records within a data set to evaluate the quality of data in a SingleRecord. The framework allows for MultiRecord tests able to identify outliers within a data set, or other tests that look across a MultiRecord to evaluate data quality, but we have not specified any such tests here.
+
+Tests are paired in that all AMENDMENTs require a corresponding VALIDATION that assesses some aspect of data quality. An AMENDMENT may be able to improve the quality of data with respect to that VALIDATION.
+
+Each test is designed to stand in isolation. This is by design to both support the mixing and matching of these and other tests to meet particular data quality needs, and so as not impose any particular model of test execution on implementation frameworks. Implementations of test execution frameworks may execute tests in on data records in parallel, on data records in sequence, as queries on data sets, on unique values. A recommended sequence would however be 1) Run all VALIDATIONs and ISSUEs, 2) Run all AMENDMENTs, 3) Re-run all VALIDATIONs, 4) Run MEASURES.
 
 **TODO: The material is currently explanatory material for section 5.4, 1.6 needs to be a more general introduction, and the block below can move into section 5.**
 
-Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv  TODO: Generate human readable test descriptor document, labels here will apply in that document.  
 
-**TODO: Specify form for test descriptor document, e.g. transform # to https://github.com/tdwg/bdq/issues/{n}, label as Rationale Management.**
 
-**"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement [Section 10](https://github.com/tdwg/bdq/wiki/TG2-Tests-and-Assertions-Standards-Document#10-supplement-rationale-management-documentation) for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
-
-**"GUID"**:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable unique identifier for the test 
-
-**TODO: rs.tdwg.org namespace.**
-
-**"DateLastUpdated"**:"2022-05-02" The most recent date of update of normative elements of the test specifications or an update to a non-normative section that should trigger a review of the behavior of code by implementors.  
-
-**TODO:VersionDate** The most recent date of update to any element of a test.
-
-**"Label"**:"VALIDATION_COUNTRYCODE_STANDARD" A human readable label identifying the test.  The labels largely follow the pattern TYPE_INFORMATIONELEMENT_WARNINGTYPE
-
-**"IE Category"**: ?unused  Deprecate and remove? 
-
-**"IE Class"**:"Location" The Information Element in the original terms of the framework, the general sort of information this test operates on.  
-
-**"Information Element"**:"dwc:countryCode" A list of the specific Darwin Core terms that serve as an input to this test, the Specific Information Elements for the test.
-
-**"Parameters"**:"" Any parameters that change the behavior of the test for a subset of users with special data quality needs within the domain.
-
-**"Specification"**,"EXTERNAL_PREREQUISITES_NOT_MET if the bdq:SourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if the value of dwc:countryCode is found in bdq:sourceAuthority; otherwise NOT_COMPLIANT bdq:sourceAuthority is ""ISO 3166-1-alpha-2"" [https://restcountries.eu/#api-endpoints-list-of-codes, https://www.iso.org/obp/ui/#search]"  The specification for implementors describing the expected behavior of the test.  
-
-**"Description"**:"Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code?" A non-technical description of what the test does, intended for consumers of data quality reports in concert with the Response.comment.
-
-**"Criterion Label"**:"Conformance: standard" A label for the Criterion.
-
-**"Type"**:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Problem {!**This is Issue now isn't it?**}.
-
-**"Resource Type"**:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures. {**!Aren't we using "single record" "multi record" now rather than SingleRecord ...**}
-
-**"Dimension"**:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
-
-**"Warning Type"**:"Invalid" The nature of a data quality issue associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely". 
-
-**"Source Authority"**: A reference to an external (non-Darwin Core) authority required for the test. bdq:sourceAuthority="Normative String Identifier" {"normative resource"} {informative list of api endponts or other resources}. The "Normative String Identifer" is critical when the bdq:sourceAuthority is a parameter, this would be the string that would be expected to be passed in as the parameter value.  Other non-empty strings would select other source authorities.
-
-**"Example"**: TODO: Bugfix, examples not carried over from Markdown tables.  A ’pass’ and a ‘fail’ example of test data. All examples listed are present in the the validation data suite.
-
-**"Source"**:"TG2": The origin of the concept of the test.
-
-**"References"**:"ISO (n.dat.). ISO 3166 Country Codes (https://www.iso.org/iso-3166-country-codes.html); Wikipedia (2020). ISO 3166-1 alpha-2 (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2); >DataHub (2018). List of all countries with their two digit codes (ISO 3166-1)(https://datahub.io/core/country-list);Chapman, AD and Wieczorek, JR (2020). Georeferencing Best Practices. Copenhagen: GBIF Secretariat (https://doi.org/10.15468/doc-gg7h-s853)"
-
-**"Example Implementations (Mechanisms)"**:"FilteredPush/Kurator: geo_ref_qc"  Known Mechanisms with implementations of the test.
-
-**"Link to Specification Source Code"**:"" A link to code that implements the test.
-
-**"Notes"**:"Locations outside of a jurisdiction covered by a country code should not have a value in the field dwc:countryCode. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters."  Additional, non-normative comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of.
-
-**"IssueState"**:"open"  Deprecate and remove?  The GitHub issue state.
-
-**"IssueLabels**":"TG2 Validation SPACE Test VOCABULARY Conformance ISO/DCMI STANDARD"  Deprecate and remove?  The labels on the github issue.
 
 ### 1.7 Framework for describing data quality (Paul) (Informative)
 Included in this standard is a specification for a framework for describing data quality. Each of the tests in this standard has been designed within this framework and is framed using the terms and concepts from the framework. The framework provides the context for each test, and has shaped decisions made about each test.
@@ -302,17 +269,115 @@ Data Quality Dimensions terms, used as values for the Fitness for Use Framework 
 ## 5. Test Specifications (Paul)
 
 ### 5.1 Introduction (Informative)
-General principles of test design:
 
-Each test focuses on a single aspect of data quality, usually a single dimension of a single term or small set of related terms.
 
-Each test specifies inputs as InformationElements in the form of a list of specific DarwinCore terms.
+Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv  TODO: Generate human readable test descriptor document, labels here will apply in that document.  
 
-Each test is defined as a SingleRecord test. No CORE tests have been defined to use data in other records within a data set to evaluate the quality of data in a SingleRecord. The framework allows for MultiRecord tests able to identify outliers within a data set, or other tests that look across a MultiRecord to evaluate data quality, but we have not specified any such tests here.
+**TODO: Specify form for test descriptor document, e.g. transform # to https://github.com/tdwg/bdq/issues/{n}, label as Rationale Management.**
 
-Tests are usually paired with a VALIDATION that assesses some aspect of data quality having a corresponding AMENDMENT that may be able to improve the quality of data with respect to that VALIDATION.
+**"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement [Section 10](https://github.com/tdwg/bdq/wiki/TG2-Tests-and-Assertions-Standards-Document#10-supplement-rationale-management-documentation) for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
 
-Each test is designed to stand in isolation. This is by design to both support the mixing and matching of these and other tests to meet particular data quality needs, and so as not impose any particular model of test execution on implementation frameworks. Implementations of test execution frameworks may execute tests in on data records parallel, on data records in sequence, as queries on data sets, on unique values.
+**"GUID"**:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable unique identifier for the test 
+
+**TODO: rs.tdwg.org namespace.**
+
+**"DateLastUpdated"**:"2022-05-02" The most recent date of update of normative elements of the test specifications or an update to a non-normative section that should trigger a review of the behavior of code by implementors.  
+
+**TODO:VersionDate** The most recent date of update to any element of a test.
+
+**"Label"**:"VALIDATION_COUNTRYCODE_STANDARD" A human readable label identifying the test.  The labels largely follow the pattern TYPE_INFORMATIONELEMENT_WARNINGTYPE
+
+**"IE Category"**: ?unused  Deprecate and remove? 
+
+**"IE Class"**:"Location" The Information Element in the original terms of the framework, the general sort of information this test operates on.  
+
+**"Information Element"**:"dwc:countryCode" A list of the specific Darwin Core terms that serve as an input to this test, the Specific Information Elements for the test.
+
+**"Parameters"**:"" Any parameters that change the behavior of the test for a subset of users with special data quality needs within the domain.
+
+**"Specification"**,"EXTERNAL_PREREQUISITES_NOT_MET if the bdq:SourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if the value of dwc:countryCode is found in bdq:sourceAuthority; otherwise NOT_COMPLIANT bdq:sourceAuthority is ""ISO 3166-1-alpha-2"" [https://restcountries.eu/#api-endpoints-list-of-codes, https://www.iso.org/obp/ui/#search]"  The specification for implementors describing the expected behavior of the test.  
+
+**"Description"**:"Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code?" A non-technical description of what the test does, intended for consumers of data quality reports in concert with the Response.comment.
+
+**"Criterion Label"**:"Conformance: standard" A label for the Criterion.
+
+**"Type"**:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Problem {!**This is Issue now isn't it?**}.
+
+**"Resource Type"**:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures. {**!Aren't we using "single record" "multi record" now rather than SingleRecord ...**}
+
+**"Dimension"**:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
+
+**"Warning Type"**:"Invalid" The nature of a data quality issue associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely". 
+
+**"Source Authority"**: A reference to an external (non-Darwin Core) authority required for the test. bdq:sourceAuthority="Normative String Identifier" {"normative resource"} {informative list of api endponts or other resources}. The "Normative String Identifer" is critical when the bdq:sourceAuthority is a parameter, this would be the string that would be expected to be passed in as the parameter value.  Other non-empty strings would select other source authorities.
+
+**"Example"**: TODO: Bugfix, examples not carried over from Markdown tables.  A ’pass’ and a ‘fail’ example of test data. All examples listed are present in the the validation data suite.
+
+**"Source"**:"TG2": The origin of the concept of the test.
+
+**"References"**:"ISO (n.dat.). ISO 3166 Country Codes (https://www.iso.org/iso-3166-country-codes.html); Wikipedia (2020). ISO 3166-1 alpha-2 (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2); >DataHub (2018). List of all countries with their two digit codes (ISO 3166-1)(https://datahub.io/core/country-list);Chapman, AD and Wieczorek, JR (2020). Georeferencing Best Practices. Copenhagen: GBIF Secretariat (https://doi.org/10.15468/doc-gg7h-s853)"
+
+**"Example Implementations (Mechanisms)"**:"FilteredPush/Kurator: geo_ref_qc"  Known Mechanisms with implementations of the test.
+
+**"Link to Specification Source Code"**:"" A link to code that implements the test.
+
+**"Notes"**:"Locations outside of a jurisdiction covered by a country code should not have a value in the field dwc:countryCode. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters."  Additional, non-normative comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of.
+
+**"IssueState"**:"open"  Deprecate and remove?  The GitHub issue state.
+
+**"IssueLabels**":"TG2 Validation SPACE Test VOCABULARY Conformance ISO/DCMI STANDARD"  Deprecate and remove?  The labels on the github issue.
+
+**"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement [Section 10](https://github.com/tdwg/bdq/wiki/TG2-Tests-and-Assertions-Standards-Document#10-supplement-rationale-management-documentation) for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
+
+**"GUID"**:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable unique identifier for the test 
+
+**TODO: rs.tdwg.org namespace.**
+
+**"DateLastUpdated"**:"2022-05-02" The most recent date of update of normative elements of the test specifications or an update to a non-normative section that should trigger a review of the behavior of code by implementors.  
+
+**TODO:VersionDate** The most recent date of update to any element of a test.
+
+**"Label"**:"VALIDATION_COUNTRYCODE_STANDARD" A human readable label identifying the test.  The labels largely follow the pattern TYPE_INFORMATIONELEMENT_WARNINGTYPE
+
+**"IE Category"**: ?unused  Deprecate and remove? 
+
+**"IE Class"**:"Location" The Information Element in the original terms of the framework, the general sort of information this test operates on.  
+
+**"Information Element"**:"dwc:countryCode" A list of the specific Darwin Core terms that serve as an input to this test, the Specific Information Elements for the test.
+
+**"Parameters"**:"" Any parameters that change the behavior of the test for a subset of users with special data quality needs within the domain.
+
+**"Specification"**,"EXTERNAL_PREREQUISITES_NOT_MET if the bdq:SourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if the value of dwc:countryCode is found in bdq:sourceAuthority; otherwise NOT_COMPLIANT bdq:sourceAuthority is ""ISO 3166-1-alpha-2"" [https://restcountries.eu/#api-endpoints-list-of-codes, https://www.iso.org/obp/ui/#search]"  The specification for implementors describing the expected behavior of the test.  
+
+**"Description"**:"Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code?" A non-technical description of what the test does, intended for consumers of data quality reports in concert with the Response.comment.
+
+**"Criterion Label"**:"Conformance: standard" A label for the Criterion.
+
+**"Type"**:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Problem {!**This is Issue now isn't it?**}.
+
+**"Resource Type"**:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures. {**!Aren't we using "single record" "multi record" now rather than SingleRecord ...**}
+
+**"Dimension"**:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
+
+**"Warning Type"**:"Invalid" The nature of a data quality issue associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely". 
+
+**"Source Authority"**: A reference to an external (non-Darwin Core) authority required for the test. bdq:sourceAuthority="Normative String Identifier" {"normative resource"} {informative list of api endponts or other resources}. The "Normative String Identifer" is critical when the bdq:sourceAuthority is a parameter, this would be the string that would be expected to be passed in as the parameter value.  Other non-empty strings would select other source authorities.
+
+**"Example"**: TODO: Bugfix, examples not carried over from Markdown tables.  A ’pass’ and a ‘fail’ example of test data. All examples listed are present in the the validation data suite.
+
+**"Source"**:"TG2": The origin of the concept of the test.
+
+**"References"**:"ISO (n.dat.). ISO 3166 Country Codes (https://www.iso.org/iso-3166-country-codes.html); Wikipedia (2020). ISO 3166-1 alpha-2 (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2); >DataHub (2018). List of all countries with their two digit codes (ISO 3166-1)(https://datahub.io/core/country-list);Chapman, AD and Wieczorek, JR (2020). Georeferencing Best Practices. Copenhagen: GBIF Secretariat (https://doi.org/10.15468/doc-gg7h-s853)"
+
+**"Example Implementations (Mechanisms)"**:"FilteredPush/Kurator: geo_ref_qc"  Known Mechanisms with implementations of the test.
+
+**"Link to Specification Source Code"**:"" A link to code that implements the test.
+
+**"Notes"**:"Locations outside of a jurisdiction covered by a country code should not have a value in the field dwc:countryCode. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters."  Additional, non-normative comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of.
+
+**"IssueState"**:"open"  Deprecate and remove?  The GitHub issue state.
+
+**"IssueLabels**":"TG2 Validation SPACE Test VOCABULARY Conformance ISO/DCMI STANDARD"  Deprecate and remove?  The labels on the github issue.
 
 <!--- NOTE:  VALIDATION-AMENDMENT-VALIDATION--->
 
