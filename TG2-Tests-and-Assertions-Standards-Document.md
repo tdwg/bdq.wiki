@@ -57,7 +57,7 @@ TDWG Biodiversity Data Quality Interest Group: Task Group 2 (Data Quality Tests 
 2.2.1 Introduction
 2.2.2 Tests
 2.2.3 Notes on tests
-Events and Calendars
+2.2.3.1 Events and Calendars
 
 3 A Framework for Data Quality
 3.1 Introduction
@@ -136,27 +136,29 @@ The following namespace abbreviations are used in this document:
 
 ### 1.5 About the tests, their use and specifications (Lee)
 
-This standard is a specification of tests for the quality of biodiversity data, not a specification of the quality to which biodiversity data are expected to conform. ‘Fitness for use’ of a biodiversity data record will greatly depend on the use to which it is applied: A record that is unsuitable to be used in one application, may be suitable for another application (Reference).
+This standard is a specification of tests for the quality of biodiversity data, not a specification of the quality to which biodiversity data are expected to conform. ‘Fitness for use’ of a biodiversity data record will greatly depend on the use to which it is applied: A record that is unsuitable to be used in one application may be suitable for another application (Chapman et al 2020).
+
+The tests are intended for use in quality control and quality assurance of biodiversity data.  They serve to assess the fitness for use of biodiversity occurrence data for uses where key components of Darwin Core encoded records are important for an application. 
 
 This standard consists of a framework for describing data quality, a set of vocabularies related to data quality in the biodiversity domain, the description of a set of tests of biodiversity data quality and a suite of test data that can be used to validate test implementations.   A user guide to interpretation of the results of the tests, and a guide to implementation of the tests are included.
 
-This standard describes a suite of CORE tests, where ‘core’ implies that the tests are informative, simple to implement, are mandatory for enhancements/amendments, have ‘power’ in that they will not likely result in 0% or 100% of all records fail or pass, are widely applicable across sub-disciplines within the biodiversity domain, and/or may elevate an issue (e.g., no value for dcterms:license) or even aspirational (e.g., testing for an annotation against a record).  The scope of CORE was developed from the user needs analysis of BDQ Task Group 3, (Rees & Nicholls 2020).  The CORE tests largely cover data quality with regards to what organism has occurred where at what times and some Darwin Core terms that we consider to be critical metadata about those occurrence records.  
+This standard describes a suite of CORE tests, where ‘core’ implies that the tests are informative, simple to implement, are mandatory for enhancements/amendments, have ‘power’ in that they will not likely result in 0% or 100% of all records failing or passing, are widely applicable across sub-disciplines within the biodiversity domain, and/or may elevate an issue (e.g., no value for dcterms:license) or they be 'aspirational' in the sense of encouraging priority developments in the biodiversity informatic domain (e.g., testing for an annotation against a record).  
 
-A number of tests were framed, but considered out of scope for CORE data quality needs.  Implementors are free to implement a subset of the CORE tests or add additional tests when there is a particular data quality needs within their domain. For example, the testing for a value sub-genus against a taxonomic name authority or testing for a valid depth against maximum depth around the location of the record.
+The scope of "CORE" was developed from the user needs analysis of BDQ Task Group 3, (Data Quality Use Cases: Rees & Nicholls 2020).  The CORE tests largely cover data quality with regards to what organism has occurred where at what times and a subset of Darwin Core terms that we consider to be critical metadata about those occurrence records.
 
-The tests are intended for use in quality control and quality assurance of biodiversity data.  They serve to assess the fitness for use of biodiversity occurrence data for uses where key components of Darwin Core encoded records are important for an application.  
+A number of tests were framed, but considered out of scope for CORE data quality needs (NOT_CORE github tag).  Implementors are free to implement a subset of the CORE tests or add additional tests when there is a particular data quality needs within their domain. For example, add the testing for a value of sub-genus against a taxonomic name authority or testing for a valid depth against maximum depth around the location of the record. Over the period of this project, many tests were removed from CORE on the basis that they could not be currently implemented in a manner that would result in predictable results. For example, the test VALIDATION_GEOGRAPHY_CONSISTENT was rejected late in the project because of the complexities in matching terms in the geographic names hierarchy, which is less standardized than the taxonomic names hierarchy. 
 
-The test specifications all assume that data are presented to the tests in structured form, with data elements identifiable as Darwin Core terms  (Wieczorek et al. 2012).  The test specifications are agnostic about whether the data are flat, or have a more complex structure.  The tests are agnostic about the form in which the data are stored or transported. The tests are also agnostic about uses for quality assurance, where output data are limited to those for which all Validations are Compliant, or for quality control, where the results of Validations, Issues, Measures, and Amendments can be used to improve the quality of the data for core purposes. The test specifications are agnostic about where in the life of biodiversity data they are being run.   Implementers may incorporate tests anywhere where they may be of utility, including into tools for data capture in the field, tools for data transcription from paper records, in data processing pipelines for ingest into a database of record, integrated into collections management systems and other systems for managing databases of record, in data aggregation pipelines and tools, by data aggregators, in tools for managing extended specimen network data, and in data processing pipelines for research on aggregated biodiversity data.
+The test specifications all assume that data are presented to the tests in structured form, with data elements identifiable as Darwin Core terms  (Wieczorek et al. 2012).  The test specifications are agnostic about whether the data are flat, or have a more complex structure.  The tests are agnostic about the form in which the data are stored or transported. The tests are also agnostic about uses for quality assurance, where output data are limited to those for which all Validations are Compliant, or for quality control where the results of Validations, Issues, Measures, and Amendments can be used to improve the quality of the data for core purposes. 
 
-The core tests are all defined as single record-level tests, working on a set of data structured into Darwin Core terms. None of the tests rely on more than a single Darwin Core encoded record, but may require reference to external data such as standard vocabularies of terms or names. The test results may be accumulated across multiple records, for example 75% of the records do not have a valid value for dwc:basisOfRecord.
+The test specifications are agnostic about where in the life of biodiversity data they are being run.   Implementers may incorporate tests anywhere where they may be of utility, including into tools for data capture in the field, tools for data transcription from paper records, in data processing pipelines for ingest into a database of record, integrated into collections management systems and other systems for managing databases of record, in data aggregation pipelines and tools, by data aggregators, in tools for managing extended specimen network data, and in data processing pipelines for research on aggregated biodiversity data.
 
-Tests in this standard reference only the values of Darwin Core terms. The one exception to this is the test ISSUE_ANNOTATION_NOTEMPTY where the standard is aspirational in encouraging the implementation of a standard for annotating occurrence records supported by Darwin Core. 
+The core tests are all defined as single record-level tests, working on a set of data structured under Darwin Core terms. The one exception to this is the test ISSUE_ANNOTATION_NOTEMPTY where the standard is aspirational in encouraging the implementation of a standard for annotating occurrence records supported by Darwin Core. None of the tests rely on more than a single Darwin Core encoded record, but may require reference to external data such as standard vocabularies of terms or names. The test results may be accumulated across multiple records, for example running the tests could report that 75% of the records do not have a valid value for dwc:basisOfRecord.
 
-Only a subset of the values of all Darwin Core terms are referenced in the core tests. Each test focuses on a single aspect of data quality, usually a single dimension of a single Darwin Core term or small set of related input Darwin Core terms; the InformationElements. Each test specifies inputs as InformationElements in the form of a list of specific DarwinCore terms.
+Only a subset of the values of all Darwin Core terms are referenced in the core tests. Each test focuses on a single aspect of data quality, usually a single dimension of a single Darwin Core term or small set of related input Darwin Core terms; the InformationElements which form the input data to the tests.
 
 We acknowledge the centrality of the work of the TDWG Annotations Interest Group (https://github.com/tdwg/annotations) as to how the test results are reported against records. Test results structured with these three components can be readily wrapped in the body annotation document that follows the W3C Web Annotation Data Model (Sanderson et al. 2017), along with metadata from the Framework to describe which test is being reported upon, and metadata within the target of the annotation to describe which data resource is being annotated, and the state it was in at the time of annotation.
 
-The concept of 'tests' in the context of this standard actually include four types: VALIDATIONs; ISSUEs; AMENDMENTs and MEASUREs. 
+The concept of 'tests' in the context of this standard include four distinct types: VALIDATIONs; ISSUEs; AMENDMENTs and MEASUREs. 
 
 VALIDATIONs test one or more Darwin Core values for validity or in some cases, presence or lack of a value. The formal response of VALIDATIONs can take one of four forms. A Response.Status of "EXTERNAL_PRREQUISITES_NOT_MET" when an external authority service is unavailable, a Response.Status of "INTERNAL_PREREQUISITES_NOT_MET" when the values of the InformationElements are such that the test cannot be meaningfully run, a Response.Status of "RUN_HAS_RESULT" when the prerequisites for running the test have been met, and in this situation, a Response.Result of either "COMPLIANT" if the values of the InformationElements meet the criteria, or "NOT_COMPLIANT" when they do not. An example VALIDATION is "VALIDATION_COUNTRY FOUND".
 
@@ -187,18 +189,11 @@ The specification "Data Quality Dimension" derives directly from the Data Qualit
 
 A "Warning Type" for each test is a complement to "Data Quality Dimension" and originated when we had originally differentiated the response of a test being either a 'Warning' or an 'Error'. The differentiation of 'Warning' from 'Error' became intractable, so we have retained only 'Warning Type'. The "Warning Type" makes an assertion from running the test: Ambiguous, Amended (apples only to AMENDMENTS), Incomplete, Inconsistent, Invalid, Issue (applies only to ISSUES), Report and Unlikely. {**This list is reported under "Warning" below - probably unnecessary to repeat here**} 
 
-
-
 Each test is defined as a SingleRecord test. No CORE tests have been defined to use data in other records within a data set to evaluate the quality of data in a SingleRecord. The framework allows for MultiRecord tests able to identify outliers within a data set, or other tests that look across a MultiRecord to evaluate data quality, but we have not specified any such tests here.
 
 Tests are paired in that all AMENDMENTs require a corresponding VALIDATION that assesses some aspect of data quality. An AMENDMENT may be able to improve the quality of data with respect to that VALIDATION.
 
 Each test is designed to stand in isolation. This is by design to both support the mixing and matching of these and other tests to meet particular data quality needs, and so as not impose any particular model of test execution on implementation frameworks. Implementations of test execution frameworks may execute tests in on data records in parallel, on data records in sequence, as queries on data sets, on unique values. A recommended sequence would however be 1) Run all VALIDATIONs and ISSUEs, 2) Run all AMENDMENTs, 3) Re-run all VALIDATIONs, 4) Run MEASURES.
-
-**TODO: The material is currently explanatory material for section 5.4, 1.6 needs to be a more general introduction, and the block below can move into section 5.**
-
-
-
 
 ### 1.7 Framework for describing data quality (Paul) (Informative)
 Included in this standard is a specification for a framework for describing data quality. Each of the tests in this standard has been designed within this framework and is framed using the terms and concepts from the framework. The framework provides the context for each test, and has shaped decisions made about each test.
@@ -237,7 +232,7 @@ The intent of the tests...
 
 #### **2.2.3 Notes on Tests (Informative)**
 
-**Event and Calendars**
+#### **2.2.3.1 Event and Calendars**
 
 Different calendars have been used at different times in different places, and the transcription of an
 original date in one calendar into dwc:eventDate, where a Gregorian Calendar is assumed, may or may not have been done with the correct translation of the date, and metadata may or not be present to even identify such records.
