@@ -79,10 +79,11 @@ TDWG Biodiversity Data Quality Interest Group: Task Group 2 (Data Quality Tests 
 
 6 Validating test implementations
 6.1 Introduction
-6.2 Example data for validating tests
-6.3 Where to get the Test Data
-6.4 Implementation
-6.5 Identifying example data
+6.2 Test Data Specifications
+6.3 Example data for validating tests
+6.4 Where to get the Test Data
+6.5 Implementation
+6.6 Identifying example data
 
 7 Implications for the Darwin Core Standard (John)
 
@@ -580,7 +581,9 @@ The tests records are a mixture of real and artificial data with most of the rec
 
 As a component of this standard, a set of 1191 synthetic Darwin Core data records have been created for validating that implementations of the tests perform as expected. These are referred to as the 'Test Data'. There are an average of approximately ten records for each test, and these are designed to exercise the decision pathways in the specification of each test. This is however a minimalist suite of test data. Additional test records can be readily generated or adapted from real data using the following template based on the specifications below. In consideration of the community, it would be appreciated if unique DataIDs (see below) could be generated for each additional test data record and the resulting data added to the GitHub repository.
 
-The following parameters are used for the test data records-
+## 6.2 Test Data Specifications
+
+The following parameters (column header for the data) are used for the test data records-
 
 * GitHub Issue: The link to the relevant test, e.g., "https://github.com/tdwg/bdq/issues/20"
 * Number: The test number used in GitHub (a local identifier for the test), e.g., "20"
@@ -595,7 +598,7 @@ The following parameters are used for the test data records-
 * Response.result: The result of running the test on the test data record. For VALIDATIONS and AMENDMENTS, "NULL" where the Response.status is either "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET". For VALIDATIONS, either "COMPLIANT" or "NOT_COMPLIANT" where Response.status is "RUN_HAS_RESULT".  For AMENDMENTS where Response.status is either "FILLED_IN" or "AMENDED, the Response.result takes the values of Output.data. 
 * Response.comment: A human-readable statement identifying the reason for the test result given Input.data.
 
-### 6.2 Example data for validating tests (Informative)
+### 6.3 Example data for validating tests (Informative)
 SUPP 3
 
 |            GitHub Issue               | Output Type |        Label                | Dimension | DataID | InLine# |                               Input.data                                                                    |  Output.data    |       Response.status           | Response.result |                       Response.comment                   |
@@ -607,24 +610,19 @@ SUPP 3
 | https://github.com/tdwg/bdq/issues/48 | AMENDMENT   | COUNTRYCODE_STANDARDIZED    | SPACE     |   268  |    4    | dwc:countryCode="Aust."                                                                                     |                 | NOT_AMENDED                     |                 | dwc:countryCode contains an ambiguous value              |
 | https://github.com/tdwg/bdq/issues/94 | ISSUE       | ESTABLISHMENTMEANS_NOTEMPTY | OTHER     |   774  |    3    | dwc:establishmentMeans="?"                                                                                  |                 | RUN_HAS_RESULT                  | POTENTIAL_ISSUE | dwc:establishmentMeans is not EMPTY                      | 
 
-**6.3 Where to get the validation data**
+**6.4 Where to get the validation data**
 
 The validation data is in two files, one containing normal data values, the other containing validation cases using non-printing characters.
 
-Validation file containing data values that would be expected to be encountered in the wild:
+Validation file containing data values that would be expected to be encountered in the wild: 
+ https://raw.githubusercontent.com/tdwg/bdq/master/tg2/core/TG2_test_validation_data.csv
 
-https://raw.githubusercontent.com/tdwg/bdq/master/tg2/core/TG2_test_validation_data.csv
+Validation data file containing non-printing characters for testing implementation of EMPTY: 
+ https://raw.githubusercontent.com/tdwg/bdq/master/tg2/core/TG2_test_validation_data_nonprintingchars.csv
 
-Validation data file containing non-printing characters for testing implementation of EMPTY.  
+This file is a csv file with the same set of columns as the above, but with rows that contain input values for selected Darwin Core terms consisting of either the 0x00 null character (e.g. dwc:scientificName="0x00"), or a pair of ASCII control characters (shift out 0x0E and shift in 0x0F, e.g. dwc:day="0x0E0x0F"). This file is intended to validate that implementations of tests are consistently evaluating inputs as EMPTY as expected by the definition of EMPTY.  
 
-https://raw.githubusercontent.com/tdwg/bdq/master/tg2/core/TG2_test_validation_data_nonprintingchars.csv
-
-This file is a csv file with the same set of columns as the above, but with rows that contain input values for selected Darwin Core terms consisting of either the 0x00 null character (e.g. dwc:scientificName="0x00"), or a pair of ASCII control characters (shift out 0x0E and shift in 0x0F, e.g. dwc:day="0x0E0x0F")  
-This file is intended to validate that implementations of tests are consistently evaluating inputs as EMPTY as expected by the definition of EMPTY.  
-
-Both files have a header line identifying the following columns:
-
-Metadata about the validation row: _"LineNumber","dataID","LineForTest","GitHubIssueNo","GUID","Label","IssuesWithThisRow"_ where dataID identifies the validation data row, GUID and Label identify the test to be run against this row in machine and human readable form, GitHubIssueNumber is the github.com/tdwg/bdq/issues/{issue number} at which the rationale management for the development of the test specification can be found, and LineNumber, LineForTest, and IssuesWithThisRow can be used for sorting the validation data.
+Both files have a header line identifying the specifications as defined in Section 6.2.
 
 The expectation for the response that an implementation should produce when executed against the row: "Response.status","Response.result","Response.comment", where an implementation is expected to produce the exact Response.status, the exact Response.result (ignoring order of any key-value pairs for an amendment response), and Response.comment is an example of what a comment, in English, might look like.  
 
@@ -632,12 +630,12 @@ Parameter values are specified in a bdq:sourceAuthority column.
 
 Darwin Core input columns are specified as "dc:type","dcterms:license","dwc:acceptedNameUsageID",...
 
-### 6.4 Implementation (Normative)
+### 6.5 Implementation (Normative)
 In order to be considered as compliant with this standard, an implementation MUST fulfill the requirements of this section.
 
 Implementations SHOULD provide support for each parameter value specified in the example data. For each test in an implementation, that test MUST produce the same results as are specified in a row of the validation data for that test, except when a bdq:sourceAuthority parameter specifies a web service other than the default sourceAuthority specified for that test.
 
-### 6.5 Identifying example data (Normative) (Paul)
+### 6.6 Identifying example data (Normative) (Paul)
 
 ## 7. Implications for the Darwin Core Standard (John)
 Early recognition that estimating 'fitness for use'/'quality was made difficult because of the lack of vocabularies...TG4.
