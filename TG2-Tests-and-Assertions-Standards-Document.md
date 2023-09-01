@@ -148,7 +148,7 @@ This standard describes a suite of CORE tests, where ‘core’ implies that the
 
 The scope of "CORE" was developed from the user needs analysis of BDQ Task Group 3, (Data Quality Use Cases: Rees & Nicholls 2020).  The CORE tests largely cover data quality with regards to what organism has occurred where at what times and a subset of Darwin Core terms that we consider to be critical metadata about those occurrence records.
 
-A number of tests were framed, but considered out of scope for CORE data quality needs (NOT_CORE github tag).  Implementors are free to implement a subset of the CORE tests or add additional tests when there is a particular data quality needs within their domain. For example, add the testing for a value of sub-genus against a taxonomic name authority or testing for a valid depth against maximum depth around the location of the record. Over the period of this project, many tests were removed from CORE on the basis that they could not be currently implemented in a manner that would result in predictable results. For example, the test VALIDATION_GEOGRAPHY_CONSISTENT was rejected late in the project because of the complexities in matching terms in the geographic names hierarchy, which is less standardized than the taxonomic names hierarchy. 
+A number of tests were framed, but considered out of scope for CORE data quality needs (NOT_CORE GitHub tag).  Implementors are free to implement a subset of the CORE tests or add additional tests when there is a particular data quality needs within their domain. For example, add the testing for a value of sub-genus against a taxonomic name authority or testing for a valid depth against maximum depth around the location of the record. Over the period of this project, many tests were removed from CORE on the basis that they could not be currently implemented in a manner that would result in predictable results. For example, the test VALIDATION_GEOGRAPHY_CONSISTENT was rejected late in the project because of the complexities in matching terms in the geographic names hierarchy, which is less standardized than the taxonomic names hierarchy. 
 
 The test specifications all assume that data are presented to the tests in structured form, with data elements identifiable as Darwin Core terms  (Wieczorek et al. 2012).  The test specifications are agnostic about whether the data are flat, or have a more complex structure.  The tests are agnostic about the form in which the data are stored or transported. The tests are also agnostic about uses for quality assurance, where output data are limited to those for which all Validations are Compliant, or for quality control where the results of Validations, Issues, Measures, and Amendments can be used to improve the quality of the data for core purposes. 
 
@@ -172,12 +172,11 @@ AMENDMENTs, if successful, will result a change or addition to at least one Darw
 
 MEASUREs returns a numeric value that generally summarises the results of running the VALIDATIONs and AMENDMENTs and in one case provides an indication of the length of the period of the value of dwc:eventDate. A MEASURE applies to a single record, but like all other tests, could be accumulated across multiple records. MEASUREs within the standard are MEASURE_VALIDATIONTESTS_COMPLIANT, MEASURE_VALIDATIONTESTS_NOTCOMPLIANT, MEASURE_VALIDATIONTESTS_PREREQUISITESNOTMET, MEASURE_AMENDMENTS_PROPOSED and MEASURE_EVENTDATE_DURATIONINSECONDS.
 
-
 Responses from each of the tests are expected to be structured data, not simple pass fail flags, including an assertion which can form part of a data quality report or be wrapped in an annotation, with three components:
 
 1. Value is the returned result for the test, i.e. numeric for measures, a controlled vocabulary (consisting of exactly COMPLIANT or NOT_COMPLIANT) for
 validations, and a data structure (e.g., a list of key value pairs) for proposed changes in amendments.
-2. Status provides a controlled vocabulary, metadata concerning the success, failure, or problems with the test. The Status also serves as a link to information about warning type values and where in the future, probablistic assertions about the likeliness of the value could be made.
+2. Status provides a controlled vocabulary, metadata concerning the success, failure, or problems with the test. The Status also serves as a link to information about warning type values and where in the future, probabilistic assertions about the likeliness of the value could be made.
 3. Remark supplies human-readable text describing reasons for the test result output.
 
 ### 1.6 Test Specifications (Informative) 
@@ -222,14 +221,45 @@ The framework has an abstract concept of Information Elements. To frame tests on
 ### 2.1 Introduction (Arthur) (Informative)
 An internationally agreed standard suite of core tests and resulting assertions can be used by all data providers, data collectors and data users to improve the quality of the data. This will allow for more appropriate and more accurate use of biodiversity data. Other than data availability, ‘Data Quality’ is probably the most significant issue for users of biodiversity data and this is especially so for the research community. The tests will not correct all issues that exist with the data, but reports from the tests will identify issues that need to be addressed by users of the data. This may require the user to make decisions on the data - i.e., data that may need to be excluded, data that may need examining for possible improvement, and data that can be used as is. It is always the purview of the user to decide what data is of suitable quality for their use.
 
-### 2.2 Biodiversity Data Quality Tests (Lee) (Informative
+### 2.2 Biodiversity Data Quality Tests (Informative)
 What are the important attributes of data quality for biodiversity data?  How are we proposing to assess data quality in the domain?  What is the scope of the tests?   What is out of scope for the tests.  How did we develop the test specifications? 
 
 #### **2.2.1 Introduction (Informative)**
+The scope of the standard is the fundamental information about core tests applied to occurrence type Darwin Core records. These tests evaluate one of Data Quality Dimension of the Fitness for Use Framework (Chapman et al., 2020): Measurable attributes in an Information Element which can be individually assessed, interpreted, and potentially improved. These dimensions are-
 
-Tests are listed in section 5 Test Specifications
+* Completeness: The extent to which data are present and sufficiently comprehensive for use.
+* Conformance: Conforms to a format, syntax, data type, range, or standard of the Information Element.
+* Consistency: Agreement among related Information Elements (q.v.) that are present in the data. Note that missing Information Elements do not make a test Inconsistent.
+* Likeliness: The likelihood of Darwin Core Term(s) having true or expected values.
+* Reliability: Measure of how the data values agree with an identified source of truth. The degree to which data correctly describes the truth (object, event or any abstract or real 'thing').
+* Resolution: Refers to the data having sufficiently detailed information. Measure of the granularity of the data, or the smallest measurable increment.
 
-We identified four fundamental aspects of biodiversity-related data that we needed to cover with the tests: Name (taxonomic information); space (geographic location); time (temporal terms) and other (all other terms such as dwc:basisOfRecord). A record without a taxonomic name, a location or a date has limited value. Three tests in this standard specifically target records with no name, space and time values.
+To provide additional information on the 'data quality', we complement Data Quality Dimension with a Warning Type: An addition to the Fitness for Use Framework (Chapman et al., 2020). Warning Type provides information about the potential result of running tests on biodiversity data. The values of Warning Type are
+
+* Ambiguous: Used to report where the Data Quality Dimension: Conformance is not satisfied due to Information Elements not being unambiguously resolvable by a bdq:sourceAuthority.
+* Amended: Used to indicate that a response for an AMENDMENT contains a proposed change to a record in the Response.result.
+* Incomplete: Where an Information Element does not contain sufficient information to satisfy the scope of the test.
+* Inconsistent: Where the Data Quality Dimension: Consistency is not satisfied due to inconsistent values between the different Information Elements of a single record.
+* Invalid: Where the Data Quality Dimension: Conformance is not satisfied due to Information Elements containing non-standard values.
+* Issue: The class of tests of type ISSUE can result in either a Response of either "POTENTIAL_ISSUE" when the value of the Information Element is NOT_EMPTY or NOT_ISSUE when it is not.
+* Report: A numeric result from running the tests of Class type MEASURE.
+* Unlikely: The Data Quality Dimension: Likeliness is not satisfied due to the Information Elements containing a value that is not likely to occur (for example where the geographic coordinates are "0", "0").
+
+The relationship between Data Quality Dimension and Warning Type can be seen in the following table-
+
+| Data Quality Dimension/Warning Type | Ambiguous | Amended | Incomplete | Inconsistent | Invalid | Issue | Report | Unlikely | Total |
+|-------------------------------------|-----------|---------|------------|--------------|---------|-------|--------|----------|-------|
+| Completeness                        |           |   11    |    19      |              |         |   1   |    2   |          |  33   |
+| Conformance                         |     2     |   13    |            |       3      |    35   |       |        |          |  53   |
+| Consistency                         |           |    1    |            |       5      |         |       |        |          |   6   |
+| Likeliness                          |           |         |            |              |         |       |        |     2    |   2   |
+| Reliability                         |           |         |            |              |         |   1   |    2   |          |   3   |
+| Resolution                          |           |         |            |              |         |   1   |    1   |          |   2   |
+| Total                               |     2     |   25    |    19      |       8      |    35   |   3   |    5   |     2    |  99   |
+
+Caption: Data Quality Dimension vs Warning Type with the number of tests as cell values.
+
+We identified four fundamental aspects of biodiversity-related data that we needed to cover with the tests: Name (taxonomic information); space (geographic location); time (temporal terms) and other (all other terms such as dwc:basisOfRecord). A record without a taxonomic name, a location or a date has limited value. Three tests in this standard specifically target records with no name, space or time values.
 
 #### **2.2.2 Tests (Informative)**
 
