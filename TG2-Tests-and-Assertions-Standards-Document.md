@@ -80,8 +80,9 @@ TDWG Biodiversity Data Quality Interest Group: Task Group 2 (Data Quality Tests 
 6 Validating test implementations
 6.1 Introduction
 6.2 Example data for validating tests
-6.3 Implementation
-6.4 Identifying example data
+6.3 Where to get the Test Data
+6.4 Implementation
+6.5 Identifying example data
 
 7 Implications for the Darwin Core Standard (John)
 
@@ -575,22 +576,24 @@ Tests MAY specify that information elements are ActedUpon or Consulted. We do no
 
 ### 6.1 Introduction
 
-Supplemental to this standard is a set of 1190 synthetic Darwin Core data records for validating that implementations of the tests perform as expected.  There are an average of approximately ten records for each test, and these are designed to examine each of the decision pathways in the specification of each test.
+The tests records are a mixture of real and artificial data with most of the records being artificial.
+
+As a component of this standard, a set of 1191 synthetic Darwin Core data records have been created for validating that implementations of the tests perform as expected. These are referred to as the 'Test Data'. There are an average of approximately ten records for each test, and these are designed to exercise the decision pathways in the specification of each test. This is however a minimalist suite of test data. Additional test records can be readily generated or adapted from real data using the following template based on the specifications below. In consideration of the community, it would be appreciated if unique DataIDs (see below) could be generated for each additional test data record and the resulting data added to the GitHub repository.
 
 The following parameters are used for the test data records-
 
 * GitHub Issue: The link to the relevant test, e.g., "https://github.com/tdwg/bdq/issues/20"
 * Number: The test number used in GitHub (a local identifier for the test), e.g., "20"
-* Output Type: As per test specification - Either a VALIDATION, AMENDMENT or ISSUE. Except for EVENTDATE_PRECISIONINSECONDS, MEASURES are not included as they apply to the result of running all VALIDATIONS and AMENDMENTS. E.g., "VALIDATION"
+* Output Type: As per test specification - Either a VALIDATION, AMENDMENT or ISSUE. Except for EVENTDATE_PRECISIONINSECONDS, MEASURES are not included as they apply to the result of running all VALIDATIONS and AMENDMENTS. E.g., "VALIDATIONTESTS_NOTCOMPLIANT"
 * Label: The human-readable name of the test, e.g., "VALIDATION	COUNTRY_FOUND"
 * Dimension: As per test specification - either "NAME", "SPACE", "TIME" or "OTHER"
-* dataID: A within test data unique identifier of the data record, e.g., "123"
+* dataID: A within Test Data unique identifier of the data record, e.g., "123"
 * InTestLine #: A within test identifier of the data record, e.g., "1"
-* Input.data: A list of the Darwin Core terms and associated values of the test data record, e.g., "dwc:minimumDepthInMeters="-1", dwc:maximumDepthInMeters="-1""
-* Output.data: A list of Darwin Core terms and associated values if an AMENDMENT to Input.data has been successful, e.g., "dwc:dateIdentified="2021-10-28"" from Input.data "dwc:dateIdentified="2021-28-10"" 
+* Input.data: A list of ALL the Darwin Core terms as identified in the Information Elements of the relevant test and their associated values, e.g., "dwc:minimumDepthInMeters="-1", dwc:maximumDepthInMeters="-1""
+* Output.data: An optional list of Darwin Core terms and associated values if an AMENDMENT to Input.data has been successful, e.g., "dwc:dateIdentified="2021-10-28"" from Input.data "dwc:dateIdentified="2021-28-10"" 
 * Response.status: The status on applying the test to the test data record. For VALIDATIONS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT". For AMENDMENTS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET", "FILLED_IN", "AMENDED" or "NOT_AMENDED". For ISSUES, the term "RUN_HAS_RESULT". For ISSUE, one of the terms "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT"
 * Response.result: The result of running the test on the test data record. For VALIDATIONS and AMENDMENTS, "NULL" where the Response.status is either "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET". For VALIDATIONS, either "COMPLIANT" or "NOT_COMPLIANT" where Response.status is "RUN_HAS_RESULT".  For AMENDMENTS where Response.status is either "FILLED_IN" or "AMENDED, the Response.result takes the values of Output.data. 
-* Response.comment: A human-readable statement identifying the key issue/s if any about Input.data.
+* Response.comment: A human-readable statement identifying the reason for the test result given Input.data.
 
 ### 6.2 Example data for validating tests (Informative)
 SUPP 3
@@ -604,7 +607,7 @@ SUPP 3
 | https://github.com/tdwg/bdq/issues/48 | AMENDMENT   | COUNTRYCODE_STANDARDIZED    | SPACE     |   268  |    4    | dwc:countryCode="Aust."                                                                                     |                 | NOT_AMENDED                     |                 | dwc:countryCode contains an ambiguous value              |
 | https://github.com/tdwg/bdq/issues/94 | ISSUE       | ESTABLISHMENTMEANS_NOTEMPTY | OTHER     |   774  |    3    | dwc:establishmentMeans="?"                                                                                  |                 | RUN_HAS_RESULT                  | POTENTIAL_ISSUE | dwc:establishmentMeans is not EMPTY                      | 
 
-**6.2.1 Where to get the validation data**
+**6.3 Where to get the validation data**
 
 The validation data is in two files, one containing normal data values, the other containing validation cases using non-printing characters.
 
@@ -629,14 +632,12 @@ Parameter values are specified in a bdq:sourceAuthority column.
 
 Darwin Core input columns are specified as "dc:type","dcterms:license","dwc:acceptedNameUsageID",...
 
-
-
-### 6.3 Implementation (Normative)
+### 6.4 Implementation (Normative)
 In order to be considered as compliant with this standard, an implementation MUST fulfill the requirements of this section.
 
 Implementations SHOULD provide support for each parameter value specified in the example data. For each test in an implementation, that test MUST produce the same results as are specified in a row of the validation data for that test, except when a bdq:sourceAuthority parameter specifies a web service other than the default sourceAuthority specified for that test.
 
-### 6.4 Identifying example data (Normative) (Paul)
+### 6.5 Identifying example data (Normative) (Paul)
 
 ## 7. Implications for the Darwin Core Standard (John)
 Early recognition that estimating 'fitness for use'/'quality was made difficult because of the lack of vocabularies...TG4.
