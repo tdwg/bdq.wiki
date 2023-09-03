@@ -344,13 +344,13 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"Criterion Label"**:"Conformance: standard" A label for the Criterion.
 
-**"Type"**:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Problem {!**This is Issue now isn't it?**}.
+**"Type"**:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Issue.
 
 **"Resource Type"**:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures. {**!Aren't we using "single record" "multi record" now rather than SingleRecord ...**}
 
 **"Dimension"**:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
 
-**"Warning Type"**:"Invalid" The nature of a data quality issue associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", "Notification", "Report" and "Unlikely". 
+**"Warning Type"**:"Invalid" The nature of a data quality issue associated with the result of the test. Possible values are "Ambiguous", "Amended", "Incomplete", "Inconsistent", "Invalid", **{"Issue",? AC}**"Notification", "Report" and "Unlikely". 
 
 **"Source Authority"**: A reference to an external (non-Darwin Core) authority required for the test. bdq:sourceAuthority="Normative String Identifier" {"normative resource"} {informative list of api endponts or other resources}. The "Normative String Identifer" is critical when the bdq:sourceAuthority is a parameter, this would be the string that would be expected to be passed in as the parameter value.  Other non-empty strings would select other source authorities.
 
@@ -362,7 +362,7 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"Example Implementations (Mechanisms)"**:"FilteredPush/Kurator: geo_ref_qc"  Known Mechanisms with implementations of the test.
 
-**"Link to Specification Source Code"**:"" A link to code that implements the test.
+**"Link to Specification Source Code"**:"**TO DO: ADD EXAMPLE**" A link to code that implements the test.
 
 **"Notes"**:"Locations outside of a jurisdiction covered by a country code should not have a value in the field dwc:countryCode. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters."  Additional, non-normative comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of.
 
@@ -371,6 +371,8 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 **"IssueLabels**":"TG2 Validation SPACE Test VOCABULARY Conformance ISO/DCMI STANDARD"  Deprecate and remove?  The labels on the github issue.
 
 **"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement [Section 10](https://github.com/tdwg/bdq/wiki/TG2-Tests-and-Assertions-Standards-Document#10-supplement-rationale-management-documentation) for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
+
+{**TODO: This is a repeat of above (AC)**}
 
 **"GUID"**:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable unique identifier for the test 
 
