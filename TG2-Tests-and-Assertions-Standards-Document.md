@@ -336,9 +336,7 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"Information Element"**:"dwc:countryCode" A list of the specific Darwin Core terms that serve as an input to this test, the Specific Information Elements for the test.
 
-**"Parameters"**:"" Any parameters that change the behavior of the test for a subset of users with special data quality needs within the domain.
-
-**TO DO: Add example**
+**"Parameters"**:" **TO DO: Add example** " Any parameters that change the behavior of the test for a subset of users with special data quality needs within the domain.
 
 **"Specification"**,"EXTERNAL_PREREQUISITES_NOT_MET if the bdq:SourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if the value of dwc:countryCode is found in bdq:sourceAuthority; otherwise NOT_COMPLIANT bdq:sourceAuthority is ""ISO 3166-1-alpha-2"" [https://restcountries.eu/#api-endpoints-list-of-codes, https://www.iso.org/obp/ui/#search]"  The specification for implementors describing the expected behavior of the test.  
 
