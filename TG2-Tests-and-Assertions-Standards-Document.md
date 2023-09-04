@@ -670,7 +670,7 @@ Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbre
 ## 9. Acronyms
 * ALA  Atlas of Living Australia
 * BDQ  TDWG Biodiversity Data Quality Interest Group
-* BISON Biodiversity Information Serving Ourt Nation
+* BISON Biodiversity Information Serving Our Nation
 * CRIA Centro de Referência em Informação Ambiental
 * EPSG European Petroleum Survey Group
 * GBIF Global Bidodiversity Information Facility
