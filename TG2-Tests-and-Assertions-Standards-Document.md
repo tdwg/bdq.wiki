@@ -523,7 +523,7 @@ Pseudocode for an implementation follows the sequence of RESPONSE,critera; of th
       Result result = new Result()
       try { 
           if (isEmpty(countryCode) { 
-              result.setStatus(EXTERNAL_PREREQUISITES_NOT_MET) **{Paul - should this be INTERNAL_PREREQUISTS_NOT_MET? (AC)}**
+              result.setStatus(INTERNAL_PREREQUISTS_NOT_MET) 
               result.setComment("provided countryCode is empty."
           } else {
               result.setStatus(RUN_HAS_RESULT) 
