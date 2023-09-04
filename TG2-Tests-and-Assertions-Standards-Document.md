@@ -573,8 +573,7 @@ How a test responds when given a parameter value that is not supported by the im
 **If timezone is not included as a component of date and time, the date and time information is expected to be consistent throughout the event terms**
 
 **Placeholder for TIME issue**
-The event_date_qc implementation of AMENDMENT_EVENT_FROM_EVENTDATE contains this commented out block of code, pertinent to time zone issues.   It would popluated eventTime from eventDate, converting a local time in eventDate to UTC, where other blocks in the Amendment should but may not have taken account of a local time zone in populating day/month/yaar/startDayOfYear/endDayOfYear (day/month/yaar/startDayOfYear/endDayOfYear/eventTime should all be
-consistent, but there aren't unit tests in place to confirm this).
+The event_date_qc implementation of AMENDMENT_EVENT_FROM_EVENTDATE contains this commented out block of code, pertinent to time zone issues.   It would popluated eventTime from eventDate, converting a local time in eventDate to UTC, where other blocks in the Amendment should but may not have taken account of a local time zone in populating dwc:day/dwc:month/dwc:year/dwc:startDayOfYear/dwc:endDayOfYear (dwc:day/dwc:month/dwc:year/dwc:startDayOfYear/dwc:endDayOfYear/dec:eventTime should all be consistent, but there aren't unit tests in place to confirm this).
 
 // Time could also be populated, but it isn't in scope for this issue.
 // Here is a minimal implementation,
