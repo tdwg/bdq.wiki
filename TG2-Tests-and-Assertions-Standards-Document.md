@@ -625,7 +625,7 @@ The following parameters (column header for the data) are used for the test data
 * InTestLine #: A within test identifier of the data record, e.g., "1"
 * Input.data: A list of ALL the Darwin Core terms as identified in the Information Elements of the relevant test and their associated values, e.g., "dwc:minimumDepthInMeters="-1", dwc:maximumDepthInMeters="-1""
 * Output.data: An optional list of Darwin Core terms and associated values if an AMENDMENT to Input.data has been successful, e.g., "dwc:dateIdentified="2021-10-28"" from Input.data "dwc:dateIdentified="2021-28-10"" 
-* Response.status: The status on applying the test to the test data record. For VALIDATIONS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT". For AMENDMENTS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET", "FILLED_IN", "AMENDED" or "NOT_AMENDED". For ISSUES, the term "RUN_HAS_RESULT". For ISSUE, one of the terms "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT"
+* Response.status: The status on applying the test to the test data record. For VALIDATIONS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT". For AMENDMENTS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET", "FILLED_IN", "AMENDED" or "NOT_AMENDED". For ISSUE, one of the terms "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT"
 * Response.result: The result of running the test on the test data record. For VALIDATIONS and AMENDMENTS, "NULL" where the Response.status is either "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET". For VALIDATIONS, either "COMPLIANT" or "NOT_COMPLIANT" where Response.status is "RUN_HAS_RESULT".  For AMENDMENTS where Response.status is either "FILLED_IN" or "AMENDED, the Response.result takes the values of Output.data. 
 * Response.comment: A human-readable statement identifying the reason for the test result given Input.data.
 
@@ -677,11 +677,11 @@ Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbre
 ## 9. Acronyms
 * ALA  Atlas of Living Australia
 * BDQ  TDWG Biodiversity Data Quality Interest Group
-* BISON
-* CRIA
+* BISON Biodiversity Information Serving Ourt Nation
+* CRIA Centro de Referência em Informação Ambiental
 * EPSG European Petroleum Survey Group
 * GBIF Global Bidodiversity Information Facility
-* iDigBio
+* iDigBio Intefrated Digitized BioCollections
 * IRI Internationalized Resource Identifier
 * ISO International Standards Organization
 * TDWG  Biodiversity Information Standards
