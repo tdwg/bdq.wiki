@@ -29,6 +29,8 @@ While 'test' is used for each of the fitness for use evaluations, there are four
 
 A suite of over 1100 Darwin Core records was developed and then applied to the implemented tests. The results helped to refine the specifications, detect edge cases and cover a range of realistic scenarios. The test data used the relevant subset of specification terms and added terms relevant for evaluating the responses to the tests.
 
+**{All tests are written in the positive, consistent with the "Fitness for Use Framework" (e.g. VALIDATION_TAXONRANK_NOTEMPTY) rather than in the negative (e.g. VALIDATION_TAXONRANK_EMPTY). (AC)}**
+
 **Contributors**
 
 Lee Belbin, Arthur D. Chapman, Paul Morris, John R. Wieczorek, Paula Zermoglio and Alex Thompson.
