@@ -106,7 +106,6 @@ This document contains ...
 
 The evaluation of fitness for use was made more complex because of a lack of controlled vocabularies for many Darwin Core terms. Hence TG4. Where available, internationally recognized vocabularies are used, for example the GBIF Taxonomiuc Backbone, Dublin Core ...., etc.
 
-
 ### 1.1 Audience
 This standard is designed for all curators, aggregators, data publishers, and other practitioners that wish to improve the quality of the biodiversity data within their institutions or that they make available to users. It is also for any individuals or organizations who require data to be of a sufficient quality for their individual needs. 
 
@@ -603,11 +602,9 @@ Tests MAY specify that information elements are ActedUpon or Consulted. We do no
 
 ### 6.1 Introduction
 
-The tests records are a mixture of real and artificial data with most of the records being artificial.
+The tests records are a mixture of real and artificial data with most of the records being synthetic. A set of 1191 Darwin Core data records have been created for validating that implementations of the tests perform as expected against the specifications. These are referred to as the 'Test Data'. There are an average of ~ten records for each test, and these are designed to exercise the decision pathways in the specification of each test. This is however a minimalist suite of test data. Additional test records can be readily generated or adapted from real data using the following template based on the specifications below. In consideration of the community, it would be appreciated if unique DataIDs (see below) could be generated for each additional test data record and the resulting data added to the GitHub repository.
 
-As a component of this standard, a set of 1191 synthetic Darwin Core data records have been created for validating that implementations of the tests perform as expected. These are referred to as the 'Test Data'. There are an average of approximately ten records for each test, and these are designed to exercise the decision pathways in the specification of each test. This is however a minimalist suite of test data. Additional test records can be readily generated or adapted from real data using the following template based on the specifications below. In consideration of the community, it would be appreciated if unique DataIDs (see below) could be generated for each additional test data record and the resulting data added to the GitHub repository.
-
-## 6.2 Test Data Specifications
+### 6.2 Test Data Specifications
 
 The following parameters (column header for the data) are used for the test data records-
 
@@ -636,7 +633,7 @@ SUPP 3
 | https://github.com/tdwg/bdq/issues/48 | AMENDMENT   | COUNTRYCODE_STANDARDIZED    | SPACE     |   268  |    4    | dwc:countryCode="Aust."                                                                                     |                 | NOT_AMENDED                     |                 | dwc:countryCode contains an ambiguous value              |
 | https://github.com/tdwg/bdq/issues/94 | ISSUE       | ESTABLISHMENTMEANS_NOTEMPTY | OTHER     |   774  |    3    | dwc:establishmentMeans="?"                                                                                  |                 | RUN_HAS_RESULT                  | POTENTIAL_ISSUE | dwc:establishmentMeans is not EMPTY                      | 
 
-**6.4 Where to get the validation data**
+### 6.4 Where to get the validation data**
 
 The validation data is in two files, one containing normal data values, the other containing validation cases using non-printing characters.
 
