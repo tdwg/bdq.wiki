@@ -315,7 +315,6 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **TODO:VersionDate** The most recent date of update to any element of a test.
 
-
 **"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement [Section 10](https://github.com/tdwg/bdq/wiki/TG2-Tests-and-Assertions-Standards-Document#10-supplement-rationale-management-documentation) for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
 
 **"GUID"** [Normative]:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable unique identifier for the test 
@@ -326,43 +325,35 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"Type"** [Normative]:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Issue.
 
+**"IE Class"** [Informative]:"Location" The Information Element in the original terms of the framework, the general sort of information this test operates on.  
 
-**"DateLastUpdated"**:"2022-05-02" The most recent date of update of normative elements of the test specifications or an update to a non-normative section that should trigger a review of the behavior of code by implementors.  
+**"Information Elements"** [Normative]:"dwc:countryCode" A list of the specific Darwin Core terms that serve as an input to this test, the Specific Information Elements for the test.
 
+**"Specification"** [Normative],"EXTERNAL_PREREQUISITES_NOT_MET if the bdq:SourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if the value of dwc:countryCode is found in bdq:sourceAuthority; otherwise NOT_COMPLIANT bdq:sourceAuthority is ""ISO 3166-1-alpha-2"" [https://restcountries.eu/#api-endpoints-list-of-codes, https://www.iso.org/obp/ui/#search]"  The specification for implementors describing the expected behavior of the test.  
 
+**"DateLastUpdated"** [Normative]:"2022-05-02" The most recent date of update of normative elements of the test specifications or an update to a non-normative section that should trigger a review of the behavior of code by implementors.  
 
-**"Information Element"**:"dwc:countryCode" A list of the specific Darwin Core terms that serve as an input to this test, the Specific Information Elements for the test.
+**"Parameters"** [Normative]:"bdq:taxonIsMarine" Any parameters that change the behavior of the test for a subset of users with special data quality needs within the domain.
 
-**"Parameters"**:" **TO DO: Add example** " Any parameters that change the behavior of the test for a subset of users with special data quality needs within the domain.
+**"Dimension"** [Normative]:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
 
-**"Specification"**,"EXTERNAL_PREREQUISITES_NOT_MET if the bdq:SourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if the value of dwc:countryCode is found in bdq:sourceAuthority; otherwise NOT_COMPLIANT bdq:sourceAuthority is ""ISO 3166-1-alpha-2"" [https://restcountries.eu/#api-endpoints-list-of-codes, https://www.iso.org/obp/ui/#search]"  The specification for implementors describing the expected behavior of the test.  
+**"Criterion Label"** [Informative]:"Conformance: standard" A label for the Criterion.
 
+**"Resource Type"** [Normative]:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures. {**!Aren't we using "single record" "multi record" now rather than SingleRecord ...**}
 
-**"Criterion Label"**:"Conformance: standard" A label for the Criterion.
+**"Source Authority"** [Informative]: A reference to an external (non-Darwin Core) authority required for the test. bdq:sourceAuthority="Normative String Identifier" {"normative resource"} {informative list of api endponts or other resources}. The "Normative String Identifer" is critical when the bdq:sourceAuthority is a parameter, this would be the string that would be expected to be passed in as the parameter value.  Other non-empty strings would select other source authorities.
 
-**"Resource Type"**:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures. {**!Aren't we using "single record" "multi record" now rather than SingleRecord ...**}
+**"Example"** [Informative]: TODO: Bugfix, examples not carried over from Markdown tables.  A ’pass’ and a ‘fail’ example of test data. All examples listed are present in the the validation data suite.
 
-**"Dimension"**:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
+**"Source"**:"TG2" [Informative]: The origin of the concept of the test.
 
-**"Source Authority"**: A reference to an external (non-Darwin Core) authority required for the test. bdq:sourceAuthority="Normative String Identifier" {"normative resource"} {informative list of api endponts or other resources}. The "Normative String Identifer" is critical when the bdq:sourceAuthority is a parameter, this would be the string that would be expected to be passed in as the parameter value.  Other non-empty strings would select other source authorities.
+**"References"** [Informative]:"ISO (n.dat.). ISO 3166 Country Codes (https://www.iso.org/iso-3166-country-codes.html); Wikipedia (2020). ISO 3166-1 alpha-2 (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2); >DataHub (2018). List of all countries with their two digit codes (ISO 3166-1)(https://datahub.io/core/country-list);Chapman, AD and Wieczorek, JR (2020). Georeferencing Best Practices. Copenhagen: GBIF Secretariat (https://doi.org/10.15468/doc-gg7h-s853)"
 
-**"Example"**: TODO: Bugfix, examples not carried over from Markdown tables.  A ’pass’ and a ‘fail’ example of test data. All examples listed are present in the the validation data suite.
+**"Example Implementations (Mechanisms)"** [Informative]:"FilteredPush/Kurator: geo_ref_qc"  Known Mechanisms with implementations of the test.
 
-**"Source"**:"TG2": The origin of the concept of the test.
+**"Link to Specification Source Code"** [Informative]:"https://github.com/FilteredPush/event_date_qc/blob/1abbd3f02eb6c28129764defab78f72156972864/src/main/java/org/filteredpush/qc/date/DwCEventDQ.java#L489" A link to code that implements the test.
 
-**"References"**:"ISO (n.dat.). ISO 3166 Country Codes (https://www.iso.org/iso-3166-country-codes.html); Wikipedia (2020). ISO 3166-1 alpha-2 (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2); >DataHub (2018). List of all countries with their two digit codes (ISO 3166-1)(https://datahub.io/core/country-list);Chapman, AD and Wieczorek, JR (2020). Georeferencing Best Practices. Copenhagen: GBIF Secretariat (https://doi.org/10.15468/doc-gg7h-s853)"
-
-**"Example Implementations (Mechanisms)"**:"FilteredPush/Kurator: geo_ref_qc"  Known Mechanisms with implementations of the test.
-
-**"Link to Specification Source Code"**:"**TO DO: ADD EXAMPLE**" A link to code that implements the test.
-
-**"Notes"**:"Locations outside of a jurisdiction covered by a country code should not have a value in the field dwc:countryCode. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters."  Additional, non-normative comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of.
-
-**"IssueState"**:"open"  Deprecate and remove?  The GitHub issue state.
-
-**"IssueLabels**":"TG2 Validation SPACE Test VOCABULARY Conformance ISO/DCMI STANDARD"  Deprecate and remove?  The labels on the github issue.
-
-**"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement [Section 10](https://github.com/tdwg/bdq/wiki/TG2-Tests-and-Assertions-Standards-Document#10-supplement-rationale-management-documentation) for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
+**"Notes"** [Informative]:"Locations outside of a jurisdiction covered by a country code should not have a value in the field dwc:countryCode. This test will fail if there is leading or trailing whitespace or there are leading or trailing non-printing characters."  Additional, non-normative comments that the Task Group believed necessary for an accurate understanding of the test or issues that implementers needed to be aware of.
 
 <!--- NOTE:  VALIDATION-AMENDMENT-VALIDATION--->
 
