@@ -185,7 +185,19 @@ Where there are options available for a resource that supports the test, the tes
 
 The specification "Data Quality Dimension" derives directly from the Data Quality Task Group 1: Fitness for Use Framework, and refers to attributes in one or more Information Elements that can be individually assessed, interpreted, and improved. These includes Completeness (e.g., dwc:basisOfRecord is NOT_EMPTY), Conformance (e.g., dwc:day in range), Consistency (e.g., dwc:eventDate is consistent with date and time values),  Likeliness (e.g., coordinates are not zero), Reliability (e.g., the number of validation type tests that are compliant), and Resolution (e.g., dwc:dataGeneralizations is NOT_EMPTY).
 
-A "Warning Type" for each test is a complement to "Data Quality Dimension" and originated when we had originally differentiated the response of a test being either a 'Warning' or an 'Error'. The differentiation of 'Warning' from 'Error' became intractable, so we have retained only 'Warning Type'. The "Warning Type" makes an assertion from running the test: Ambiguous, Amended (apples only to AMENDMENTS), Incomplete, Inconsistent, Invalid, Issue (applies only to ISSUES), Report (applies only to MEASURES) and Unlikely.  
+A "Warning Type" for each test was originally envisioned to provide insight into the nature of the issues, but a review the relationship with "Data Quality Dimension" across the tests suggested such a high degree of correlation that "Warning Type" is effectively redundant. See table xx below.
+
+| Data Quality Dimension/Warning Type | Ambiguous | Amended | Incomplete | Inconsistent | Invalid | Issue | Report | Unlikely | Total |
+|-------------------------------------|-----------|---------|------------|--------------|---------|-------|--------|----------|-------|
+| Completeness                        |           |   11    |    19      |              |         |   1   |    2   |          |  33   |
+| Conformance                         |     2     |   13    |            |       3      |    35   |       |        |          |  53   |
+| Consistency                         |           |    1    |            |       5      |         |       |        |          |   6   |
+| Likeliness                          |           |         |            |              |         |       |        |     2    |   2   |
+| Reliability                         |           |         |            |              |         |   1   |    2   |          |   3   |
+| Resolution                          |           |         |            |              |         |   1   |    1   |          |   2   |
+| Total                               |     2     |   25    |    19      |       8      |    35   |   3   |    5   |     2    |  99   |
+
+Caption: Data Quality Dimension vs Warning Type with the number of tests as cell values. 
 
 Each test is defined as a SingleRecord test. No CORE tests have been defined to use data in other records within a data set to evaluate the quality of data in a SingleRecord. The framework allows for MultiRecord tests able to identify outliers within a data set, or other tests that look across a MultiRecord to evaluate data quality, but we have not specified any such tests here.
 
@@ -227,31 +239,6 @@ The scope of the standard is the fundamental information about core tests applie
 * Likeliness: The likelihood of Darwin Core Term(s) having true or expected values.
 * Reliability: Measure of how the data values agree with an identified source of truth. The degree to which data correctly describes the truth (object, event or any abstract or real 'thing').
 * Resolution: Refers to the data having sufficiently detailed information. Measure of the granularity of the data, or the smallest measurable increment.
-
-To provide additional information on the 'data quality', we complement Data Quality Dimension with a Warning Type: An addition to the Fitness for Use Framework (Chapman et al., 2020). Warning Type provides information about the potential result of running tests on biodiversity data. The values of Warning Type are
-
-* Ambiguous: Used to report where the Data Quality Dimension: Conformance is not satisfied due to Information Elements not being unambiguously resolvable by a bdq:sourceAuthority.
-* Amended: Used to indicate that a response for an AMENDMENT contains a proposed change to a record in the Response.result.
-* Incomplete: Where an Information Element does not contain sufficient information to satisfy the scope of the test.
-* Inconsistent: Where the Data Quality Dimension: Consistency is not satisfied due to inconsistent values between the different Information Elements of a single record.
-* Invalid: Where the Data Quality Dimension: Conformance is not satisfied due to Information Elements containing non-standard values.
-* Issue: The class of tests of type ISSUE can result in either a Response of either "POTENTIAL_ISSUE" when the value of the Information Element is NOT_EMPTY or NOT_ISSUE when it is not.
-* Report: A numeric result from running the tests of Class type MEASURE.
-* Unlikely: The Data Quality Dimension: Likeliness is not satisfied due to the Information Elements containing a value that is not likely to occur (for example where the geographic coordinates are "0", "0").
-
-The relationship between Data Quality Dimension and Warning Type can be seen in the following table-
-
-| Data Quality Dimension/Warning Type | Ambiguous | Amended | Incomplete | Inconsistent | Invalid | Issue | Report | Unlikely | Total |
-|-------------------------------------|-----------|---------|------------|--------------|---------|-------|--------|----------|-------|
-| Completeness                        |           |   11    |    19      |              |         |   1   |    2   |          |  33   |
-| Conformance                         |     2     |   13    |            |       3      |    35   |       |        |          |  53   |
-| Consistency                         |           |    1    |            |       5      |         |       |        |          |   6   |
-| Likeliness                          |           |         |            |              |         |       |        |     2    |   2   |
-| Reliability                         |           |         |            |              |         |   1   |    2   |          |   3   |
-| Resolution                          |           |         |            |              |         |   1   |    1   |          |   2   |
-| Total                               |     2     |   25    |    19      |       8      |    35   |   3   |    5   |     2    |  99   |
-
-Caption: Data Quality Dimension vs Warning Type with the number of tests as cell values.
 
 We identified four fundamental aspects of biodiversity-related data that we needed to cover with the tests: Name (taxonomic information); space (geographic location); time (temporal terms) and other (all other terms such as dwc:basisOfRecord). A record without a taxonomic name, a location or a date has limited value. Three tests in this standard specifically target records with no name, space or time values.
 
@@ -323,11 +310,13 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"Description"** [Informative]:"Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code?" A non-technical description of what the test does, intended for consumers of data quality reports in concert with the Response.comment.
 
-**"Type"** [Normative]:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Issue.
+**"TestType"** [Normative]:"Validation" The Type of assertion that this test produces, Measure, Validation, Amendment, Issue.
 
-**"IE Class"** [Informative]:"Location" The Information Element in the original terms of the framework, the general sort of information this test operates on.  
+**"Darwin Core Class"** [Informative]:"Location" The Information Element in the original terms of the framework, the general sort of information this test operates on.  
 
-**"Information Elements"** [Normative]:"dwc:countryCode" A list of the specific Darwin Core terms that serve as an input to this test, the Specific Information Elements for the test.
+**"Information Elements ActedUpon"** [Normative]:"dwc:countryCode" A list of the specific Darwin Core terms that are the focus of the test.
+
+**"Information Elements Consulted"** [Normative]:"dwc:scientificName" A list of Darwin Core terms that are consulted in the evaluation of the Information Elements ActedUpon.
 
 **"Specification"** [Normative],"EXTERNAL_PREREQUISITES_NOT_MET if the bdq:SourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if the value of dwc:countryCode is found in bdq:sourceAuthority; otherwise NOT_COMPLIANT bdq:sourceAuthority is ""ISO 3166-1-alpha-2"" [https://restcountries.eu/#api-endpoints-list-of-codes, https://www.iso.org/obp/ui/#search]"  The specification for implementors describing the expected behavior of the test.  
 
