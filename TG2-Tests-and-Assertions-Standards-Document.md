@@ -586,6 +586,54 @@ Implementations SHOULD provide support for each parameter value specified in the
 
 ### 6.6 Identifying example data (Normative) (Paul)
 
+Data sets consisting of partly or wholly synthetic data, including data sets into which errors have been deliberately introduced may be used to test, validate, and demonstrate the operation of implementations of data quality tests.  It is important that such synthetic and modified data not become conflated with actual biodiversity data in analysies.  The following processes SHOULD be followed to identify original, modified, and synthetic example biodiversity data.
+
+#### 6.6.1 Data Fragments and Occurrence Data Sets
+
+Inputs to unit tests and testing frameworks for individual test implementations, such as the test validation data in section 6.3 are likely to be organized as fragments of Occurrence data not easily mistaken for actual occurrence data.  A record forming a fragment of an Occurrence record for validating the behavior of the implementation of a particular test SHOULD only contain the set of terms that form the Information Element for a particular test, along with test parameters, expected outputs, and related metadata, and SHOULD_NOT contain values in other Darwin Core terms not relevant to the test under consideration, except data fragments MAY be marked as synthetic by adding the term values described in 6.6.3 and 6.6.4  Testing frameworks MAY take as input more complete Darwin Core records, and when these are partly or wholly synthetic, they MUST be identified as synthetic, and MUST be treated as synthetic by consumers of Occurrence data.
+
+#### 6.6.2 Real data used as examples.
+
+Use the values in the original source, without modification except:  If no dwc:datasetID is provided, a value for dwc:datasetID MAY be added, this SHOULD be the doi of the source data set in which the example record was found.   
+
+#### 6.6.3  Real data with synthetic modifications used as examples:
+
+A. The data set MUST set values for record level terms to unambiguously mark the record as modified.
+
+The data set SHOULD use the following values, and consumers of biodiversity data MUST treat these values as not representing actual occurrence data. 
+
+dwc:institutionCode = "example.org"
+dwc:institutionID = “http://example.org/"
+dwc:collectionCode =  "Modified Example"
+dwc:collectionID = "urn:uuid:1887c794-7291-4005-8eee-1afbe9d7814e"
+
+B. Each modified record MUST provide a new GUID for the modified record distinct from the original GUID.
+ 			
+dwc:occurrenceID = urn:uuid: + a random type 4 UUID.
+
+C. Each Occurrence record SHOULD include resource relationship terms in the modified example pointing at the original source:
+
+dwc:relatedResourceID = the ID (e.g. occurrenceID) for the original source record.
+
+dwc:relationshipOfResource = “source for modified example record”
+
+dwc:relationshipRemarks:  Structured data specifying the original values for institutionID, institutionCode, collectionCode, collectionID, and occurrenceID, the doi for the data set the original example record was found in, a list of the modifications made to the original record, and potentially, a list of standard tests and expected test results that this example illustrates. 
+
+#### 6.6.4 Wholly Synthetic Data MAY be used.  This is not recommended for entire Occurrence records or entire Occurrence data sets.
+
+A. The data set MUST set values for record level terms to unambiguously mark the record as synthetic.
+
+The data set SHOULD use the following values, and consumers of biodiversity data MUST treat these values as not representing actual occurrence data. 
+
+dwc:institutionCode = "example.org"
+dwc:institutionID = “http://example.org/"
+dwc:collectionCode =  "Synthetic Example"
+dwc:collectionID = "urn:uuid:0b1b9546-64aa-446b-bd9c-cbb0eacf4332"
+
+B.  Each modified record MUST provide a GUID for the synthetic record.
+
+dwc:occurrenceID = urn:uuid: + a random type 4 UUID
+
 ## 7. Implications for the Darwin Core Standard (John)
 Early recognition that estimating 'fitness for use'/'quality was made difficult because of the lack of vocabularies...TG4.
 
