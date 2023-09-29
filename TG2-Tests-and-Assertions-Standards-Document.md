@@ -1,6 +1,3 @@
-
-
-
 # Title
 Data Quality Tests and Assertions
 
@@ -637,7 +634,11 @@ B.  Each modified record MUST provide a GUID for the synthetic record.
 dwc:occurrenceID = urn:uuid: + a random type 4 UUID
 
 ## 7. Implications for the Darwin Core Standard (John)
+
 Early recognition that estimating 'fitness for use'/'quality was made difficult because of the lack of vocabularies...TG4.
+
+Definitions, uses in the wild, and best practices for Taxon class ..ID terms.
+
 
 ## 8. Acknowledgements
 Antonio Mauro Saraiva, Allan Koch Veiga, Tim Robertson, Yi-Min Gan, Ian Engelbrecht, GBIF, IDigBio, ALA, CRIA, TDWG...
