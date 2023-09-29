@@ -15,7 +15,7 @@ Data Quality Tests and Assertions
 
 **{Some issues" Upper vs Lower Case for Validations, Amendmemts etc. and use of Single Record/MultiRecord versus "single record/multi record" etc. The latter is, I think, what we agree on for the vocabulary (AC)}**
 
-**Abstract (Lee)**
+**Abstract (Informative) (Lee)**
 There was a recognition at TDWG 2010 that a standard suite of ‘data quality’ tests applied to Darwin Core records (Wieczorek et al. 2012) would have extensive benefits to biodiversity-related data collectors and to subsequent users of those records. The work was made complex due to the lack of controlled vocabularies for a range of Darwin Core terms. This issue led to the establishment of the Data Quality Task Group 4: Best practices for development of vocabularies of values ("Vocabularies").
 
 The work commenced in 2014 and originally the scope of the work included software tools for evaluating 'data quality'. This component was removed because the group believed that the tools would rapidly evolve whereas a set of basic tests should remain relevant indefinitely. The group reviewed over 200 known ‘data quality’ tests used by GBIF, the ALA, iDigBio, CRIA, BISON and others. These tests were classified either as ‘core’ if they fulfilled all basic criteria developed by the group, or ‘supplemental’ if they fulfilled most criteria and may be useful in some contexts. Criteria for inclusion included coverage of key Darwin Core terms (e.g. name, space and time), ease of implementation and utility of the test responses to evaluating fitness for use. Additional tests were added to the subset of core tests to fill gaps and the resulting 99 tests form a stable base.  
@@ -136,7 +136,7 @@ The following namespace abbreviations are used in this document:
 | oa           | https://www.w3.org/TR/annotation-vocab/          |
 | owl          | http://www.w3.org/2002/07/owl#                   |
 
-### 1.5 About the tests, their use and specifications (Lee)
+### 1.5 About the tests, their use and specifications (Informative) (Lee)
 
 This standard is a specification of tests for the quality of biodiversity data, not a specification of the quality to which biodiversity data are expected to conform. ‘Fitness for use’ of a biodiversity data record will greatly depend on the use to which it is applied: A record that is unsuitable to be used in one application may be suitable for another application (Belbin et al 2013).
 
@@ -181,15 +181,16 @@ For each SingleRecord Validation, there is a MultiRecord Measure that returns CO
 
 
 
-### 1.6 Test Specifications (Informative) 
+### 1.6 Test Descriptors (Informative) 
 
-**TODO: What do we call this as "Specification is being used generally and specifically?**
+<!--- **TODO: What do we call this as "Specification is being used generally and specifically?** --->
+<!--- We can use Descriptor for Specification plus related metadata (the rows in the Markdown tables), Specification for the framework concept. --->
 
-The specifications of the tests are those terms that are necessary to comprehensively describe the test. Some terms such as the "Description" are designed to be human-readable and to be understood by consumers of biodiversity data quality reports. Terms such as the "Specification" ensure that implementers have no ambiguity about how the test should be coded. 
+The Test Descriptors are those terms that are necessary to comprehensively describe the test. Some terms, such as the GUID are intended for machine consumption.  Some terms such as the "Description" are designed to be human-readable and to be understood by consumers of biodiversity data quality reports. Terms such as the "Specification" ensure that implementers have no ambiguity about how the test should be coded. 
 
-The scope of each test is also largely provided by the "Specification". The Darwin Core terms used in the specification are included in the "Information Elements". The "Specification" also includes references to external (to the Darwin Core standard) authorities that are required to implement the test, for example, references to an ISO standard. Such authoritative references are listed under "Source Authority" with a link to the authority and optionally, a link to a specific online resource required for the implementation of the test.
+The scope of each test is also largely provided by the bdqffdq:Specification. The Darwin Core terms used in the Specification are included in the "Information Elements". The "Specification" also includes references to external (to the Darwin Core standard) authorities that are required to implement the test, for example, references to an ISO standard. Such authoritative references are listed under "Source Authority" with a link to the authority and optionally, a link to a specific online resource required for the implementation of the test.
 
-Where there are options available for a resource that supports the test, the test specification will be designated as "Parameterized" and a default provided with a link. For example, the "GBIF taxonomic backbone" is suggested as a default for most of the tests related to taxonomic names, but the standard recognizes that other Source Authorities may be applicable in other circumstances, for example, The World Register of Marine Organisms or a national taxonomic authority.
+When we identified that, within Core data quality needs, different portions of the community have different authorities that they are required to adopt for particlar terms, we define Parameters for tests, where the Parameter values allow a particular test to behave differently when given different parameter values.  This allows us to define general tests that provide support for non functional requirements that vary within the community.  For example, for spatial biodiversity data to have quality for use within some countries, there exist country specific requirement for which geodetic datum is to be used.  A test for fittnes for use of biodiversity data for core needs that only allowed the use of EPSG:4326 as the sole COMPLIANT value for dwc:geodeticDatum would not meet the non functional requirements for use in some countries, and thus would not meet the Core purposes for this test suite.  Thus, in cases where portions of the community do have clear distinct needs for quality within Core, we provided for the parameterization of tests.   Where there are options available for a resource that supports the test, the test will be designated as "Parameterized" and a default provided, along with a link to an authority if relevant. For example, the "GBIF taxonomic backbone" is suggested as a default for most of the tests related to taxonomic names, but the standard recognizes that other Source Authorities may be required in other circumstances, for example, The World Register of Marine Organisms or a national taxonomic authority.  
 
 The specification "Data Quality Dimension" derives directly from the Data Quality Task Group 1: Fitness for Use Framework, and refers to attributes in one or more Information Elements that can be individually assessed, interpreted, and improved. These includes Completeness (e.g., dwc:basisOfRecord is NOT_EMPTY), Conformance (e.g., dwc:day in range), Consistency (e.g., dwc:eventDate is consistent with date and time values),  Likeliness (e.g., coordinates are not zero), Reliability (e.g., the number of validation type tests that are compliant), and Resolution (e.g., dwc:dataGeneralizations is NOT_EMPTY).
 
