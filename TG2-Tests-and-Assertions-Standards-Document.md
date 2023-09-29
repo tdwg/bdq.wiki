@@ -520,6 +520,8 @@ if (DateUtils.isEmpty(eventTime)) {
 
 A response MAY include a Response.qualifier.  This is intended as a place to include structured assertions concerning uncertainty in a response.
 
+<!--- Bit about ActedUpon/Consulted Needs to move, we have added these to the test descriptors and the framework --->
+
 Implementations MAY identify InformationElements as ActedUpon or Consulted. Presentations of data quality results may use ActedUpon and Consulted identification of Information Elements to identify to users which specific values assertions are being made about, and what values are being used to support those assertions. ActedUpon information elements are those for which a Validation is asserting compliance/non-compliance, or an Amendment is proposing a change. Consulted information elements are those which inform such decisions, but are not themselves the subject of the decision. For example, in AMENDMENT_EVENTDATE_FROM_VERBATIM, the InformationElement dwc:eventDate is ActedUpon, while the InformationElement dwc:verbatimEventDate is Consulted. We do not  identify Information Elements as ActedUpon or Consulted here, but implementers may wish to do so to more clearly represent to consumers of data quality reports (particularly data quality reports in the form of spreadsheets), which terms are particular tests are making assertions about.
 
 Tests MAY specify that information elements are ActedUpon or Consulted. We do not do so here, but ActedUpon and Consulted properties of an Information Element are an extension point that may be included when specifying the Information Elements pertinent to a test
@@ -535,7 +537,7 @@ Tests MAY specify that information elements are ActedUpon or Consulted. We do no
 
 **TODO: Test data…and something needed about PROCEDURE for updating test data if relevant NORMATIVE terms change! <!---See email 11/6/2023 from Lee back to all on Paul’s issue with DataID 320--->.**
 
-Implementors of tests SHOULD validate the behavior of the internals of their test implementations with unit tests, and SHOULD validate that each test implementation is capable of taking relevant input from a set of standard test validation data, and returning the expected response.
+Implementors of tests SHOULD validate the behavior of the internals of their test implementations with unit tests, and MUST validate that each test implementation is capable of taking relevant input from a set of standard test validation data, and returning the expected response.
 
 ### 6.1 Introduction
 
@@ -563,9 +565,13 @@ The following column header for the data are used for the validation data files.
 * Response.result: The result of running the test on the test data record. For VALIDATIONS and AMENDMENTS, "NULL" where the Response.status is either "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET". For VALIDATIONS, either "COMPLIANT" or "NOT_COMPLIANT" where Response.status is "RUN_HAS_RESULT".  For AMENDMENTS where Response.status is either "FILLED_IN" or "AMENDED, the Response.result is a json structure containing a key:value list of Darwin Core terms and values for changes proposed by the AMENDMENT.
 * Response.comment: An example human-readable statement identifying the reason for the test result given the input data, implementations are not expected to produce this exact value, it is given as an example.
 * IssuesWithThisRow: Temporary working column for recording problems while developing validation data, to be removed.
-* dwc: multiple columns...  All of the Darwin Core terms in scope for Core, with only those identified in the Information Elements of the relevant test and pertenent to the test case at hand containing values.
+* bdq:annotation placeholder for an annotation when testing for their presence.
+* bdq:sourceAuthority input parameter for some parameterized tests.
+* dwc: (77 columns)  All of the Darwin Core terms that are in scope for Core.  In each row, only those identified in the Information Elements of the relevant test and pertenent to the test case at hand contain values.
 
 ### 6.3 Examples of the data for validating tests (Informative)
+
+The validation files contain one column for each of 77 Darwin Core terms that are referenced as an Information Element somewhere in Core, but only terms relevant to the particular validation case for the row are poplulated, therefore the validation files are sparse.  They contain fragments of Flat Darwin Core records. 
 
 The header line for each of the validation files:  
 
@@ -609,9 +615,20 @@ Parameter values are specified in a bdq:sourceAuthority column.
 Darwin Core input columns are specified as "dc:type","dcterms:license","dwc:acceptedNameUsageID",...
 
 ### 6.5 Implementation (Normative)
-In order to be considered as compliant with this standard, an implementation MUST fulfill the requirements of this section.
 
-Implementations SHOULD provide support for each parameter value specified in the example data. For each test in an implementation, that test MUST produce the same results as are specified in a row of the validation data for that test, except when a bdq:sourceAuthority parameter specifies a web service other than the default sourceAuthority specified for that test.
+Implementations SHOULD provide support for each parameter value specified in the example data. 
+
+REQUIRED: For each test in an implementation, that test MUST produce the same results as are specified in a row of the validation data for that test, except when a bdq:sourceAuthority parameter specifies a web service other than the default sourceAuthority specified for that test.
+
+REQUIRED: Implementations MUST produce structured Response values with a Response.status, Response.value, and Response.comment.  
+
+In order to be considered as compliant with this standard, an implementation of the Core tests MUST fulfill all of the REQUIRED elements of this section.
+
+Human readable Data Quality Reports for Quality Control MAY take any appropriate form, they MAY aggregate Response values and comments, they MAY present results organized by test, or by data record, or by frequency of problem, or any other form suitable for presentation.  Data Quality Reports for Quality Control SHOULD allow users to access individual Response.status Response.value Response.comment results.  
+
+Response.comment values SHOULD be internationalized as appropriate for the the consumers of data quality reports.  
+
+Response.status and Response.value constants SHOULD be given internationalized labels as appropriate for the the consumers of data quality reports.  
 
 ### 6.6 Identifying example data (Normative) (Paul)
 
