@@ -547,9 +547,11 @@ The test validation records are all fragmentary flat Darwin Core Occurrence reco
 
 This is a minimalist suite of test data. Additional test records can be readily generated or adapted from real data using the following template based on the specifications below. In consideration of the community, the DataID values MUST uniquely identify a validation case for each additional test data record and the resulting data added to the GitHub repository.
 
-### 6.2 Test Data Specifications
+### 6.2 Structure of the Validation Data 
 
-The following column header for the data are used for the test data records-
+The validation data are intended as input into a testing system that can implementations of validation tests independently, presenting them with a validation case for input, and assessing whether the test Response conforms to the expected values in the validation data.  It could be processed as input for unit tests.   It could be used as the basis for presenting synthetic records to a larger test execution system, but is designed to be used at a level where individual tests are being assessed.  This may fit into integration tests of a larger system.  The structure of the validation data attempts to be at a level of abstraction somewhat above the method signature specificity needed in unit tests, but still at a level that is examining individual test inplementations, below the level of testing inputs and outputs of a larger data processing system that could take complete Darwin Core records as input and return rich data quality reports as output (to avoid forcing particular formats on data quality reports as a whole).  
+
+The following column header for the data are used for the validation data files.
 
 * Line Number: An integer for maintaining the sort order of the file.
 * dataID: A unique identifier (within the validation data) of the validation data record, e.g., "123"
@@ -560,9 +562,10 @@ The following column header for the data are used for the test data records-
 * Response.status: The status on applying the test to the test data record. For VALIDATIONS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT". For AMENDMENTS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET", "FILLED_IN", "AMENDED" or "NOT_AMENDED". For ISSUE, one of the terms "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT"
 * Response.result: The result of running the test on the test data record. For VALIDATIONS and AMENDMENTS, "NULL" where the Response.status is either "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET". For VALIDATIONS, either "COMPLIANT" or "NOT_COMPLIANT" where Response.status is "RUN_HAS_RESULT".  For AMENDMENTS where Response.status is either "FILLED_IN" or "AMENDED, the Response.result is a json structure containing a key:value list of Darwin Core terms and values for changes proposed by the AMENDMENT.
 * Response.comment: An example human-readable statement identifying the reason for the test result given the input data, implementations are not expected to produce this exact value, it is given as an example.
+* IssuesWithThisRow: Temporary working column for recording problems while developing validation data, to be removed.
 * dwc: multiple columns...  All of the Darwin Core terms in scope for Core, with only those identified in the Information Elements of the relevant test and pertenent to the test case at hand containing values.
 
-### 6.3 Example data for validating tests (Informative)
+### 6.3 Examples of the data for validating tests (Informative)
 
 The header line for each of the validation files:  
 
@@ -583,7 +586,7 @@ A validation test case for a valiation where the input data result in a Response
 
 "8","8","8","20","0493bcfb-652e-4d17-815b-b0cce0742fbe","VALIDATION_COUNTRYCODE_STANDARD","RUN_HAS_RESULT","COMPLIANT","dwc countryCode is a valid ISO (ISO 3166-1-alpha-2 country codes) value","","","","","","","","","","","","US","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","",""
 
-### 6.4 Where to get the validation data**
+### 6.4 Where to get the validation data (Informative)
 
 The validation data is in two files, one containing normal data values, the other containing validation cases using non-printing characters.
 
