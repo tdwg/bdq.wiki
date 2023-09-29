@@ -535,38 +535,53 @@ Tests MAY specify that information elements are ActedUpon or Consulted. We do no
 
 **TODO: Test data…and something needed about PROCEDURE for updating test data if relevant NORMATIVE terms change! <!---See email 11/6/2023 from Lee back to all on Paul’s issue with DataID 320--->.**
 
+Implementors of tests SHOULD validate the behavior of the internals of their test implementations with unit tests, and SHOULD validate that each test implementation is capable of taking relevant input from a set of standard test validation data, and returning the expected response.
+
 ### 6.1 Introduction
 
-The tests records are a mixture of real and artificial data with most of the records being synthetic. A set of 1191 Darwin Core data records have been created for validating that implementations of the tests perform as expected against the specifications. These are referred to as the 'Test Data'. There are an average of ~ten records for each test, and these are designed to exercise the decision pathways in the specification of each test. This is however a minimalist suite of test data. Additional test records can be readily generated or adapted from real data using the following template based on the specifications below. In consideration of the community, it would be appreciated if unique DataIDs (see below) could be generated for each additional test data record and the resulting data added to the GitHub repository.
+Accompanyng the Core test descriptors is a set of test validation data.  This test validation data is intended for implementors to use to evaluate whether or not their test implementations produced the expected Response values for a set of cases for each test.  Each test specification could be graphed as a flow chart with several paths, the test validation data are intended to cover each node and each path within each test specification with at least a single case.  These are not exhaustive unit tests covering large numbers of edge cases, but rather a minimal set of tests for expected behavior.  
+
+The test validation data are organized as two flat CSV files.  Each row in each file is intended for a single validation of a single test.  The file has columms identifying the validation case, the test that the row is intended to validate, the expected Response.status, Response.value, an example Response.comment, parameter values, if any, and a set of Darwin Core terms (most of which are empty for a given test).   
+
+The test validation records are all fragmentary flat Darwin Core Occurrence records.  Each row contains values for only those Darwin Core terms that are relevant input to the particular validation.   The validation records are all fragmentary, consisting of a mixture of real and artificial data with most of the records being synthetic.  The validation data are a set of 1191 records, with about 10 validation cases for each test.  The set of rows for a particular test are designed to validate that an implementation of that particular test performs as expected against the specifications.   This data set is referred to as the 'Test Validation Data'.   The set of about 10 validation records for each test are designed to exercise all of the decision pathways in the specification of the test.  
+
+This is a minimalist suite of test data. Additional test records can be readily generated or adapted from real data using the following template based on the specifications below. In consideration of the community, the DataID values MUST uniquely identify a validation case for each additional test data record and the resulting data added to the GitHub repository.
 
 ### 6.2 Test Data Specifications
 
-The following parameters (column header for the data) are used for the test data records-
+The following column header for the data are used for the test data records-
 
-* GitHub Issue: The link to the relevant test, e.g., "https://github.com/tdwg/bdq/issues/20"
-* Number: The test number used in GitHub (a local identifier for the test), e.g., "20"
-* Output Type: As per test specification - Either a VALIDATION, AMENDMENT or ISSUE. Except for EVENTDATE_PRECISIONINSECONDS, MEASURES are not included as they apply to the result of running all VALIDATIONS and AMENDMENTS. E.g., "VALIDATIONTESTS_NOTCOMPLIANT"
+* Line Number: An integer for maintaining the sort order of the file.
+* dataID: A unique identifier (within the validation data) of the validation data record, e.g., "123"
+* LineForTest: An integer for maintaining the sort order of the validation case with in the set of validation cases for a particular test,
+* GitHubIssueNo: The GitHub issue where rationale management of the test under validation is maintained, can be use to form a link to the discussion history for the development of the relevant test, e.g., 20 can be found at https://github.com/tdwg/bdq/issues/20
+* GUID: the machine readable identifier for the test under validation, e.g. 69b2efdc-6269-45a4-aecb-4cb99c2ae134
 * Label: The human-readable name of the test, e.g., "VALIDATION	COUNTRY_FOUND"
-* Dimension: As per test specification - either "NAME", "SPACE", "TIME" or "OTHER"
-* dataID: A within Test Data unique identifier of the data record, e.g., "123"
-* InTestLine #: A within test identifier of the data record, e.g., "1"
-* Input.data: A list of ALL the Darwin Core terms as identified in the Information Elements of the relevant test and their associated values, e.g., "dwc:minimumDepthInMeters="-1", dwc:maximumDepthInMeters="-1""
-* Output.data: An optional list of Darwin Core terms and associated values if an AMENDMENT to Input.data has been successful, e.g., "dwc:dateIdentified="2021-10-28"" from Input.data "dwc:dateIdentified="2021-28-10"" 
 * Response.status: The status on applying the test to the test data record. For VALIDATIONS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT". For AMENDMENTS, one of the terms "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET", "FILLED_IN", "AMENDED" or "NOT_AMENDED". For ISSUE, one of the terms "INTERNAL_PREREQUISITES_NOT_MET" or "RUN_HAS_RESULT"
-* Response.result: The result of running the test on the test data record. For VALIDATIONS and AMENDMENTS, "NULL" where the Response.status is either "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET". For VALIDATIONS, either "COMPLIANT" or "NOT_COMPLIANT" where Response.status is "RUN_HAS_RESULT".  For AMENDMENTS where Response.status is either "FILLED_IN" or "AMENDED, the Response.result takes the values of Output.data. 
-* Response.comment: A human-readable statement identifying the reason for the test result given Input.data.
+* Response.result: The result of running the test on the test data record. For VALIDATIONS and AMENDMENTS, "NULL" where the Response.status is either "EXTERNAL_PREREQUISITES_NOT_MET", "INTERNAL_PREREQUISITES_NOT_MET". For VALIDATIONS, either "COMPLIANT" or "NOT_COMPLIANT" where Response.status is "RUN_HAS_RESULT".  For AMENDMENTS where Response.status is either "FILLED_IN" or "AMENDED, the Response.result is a json structure containing a key:value list of Darwin Core terms and values for changes proposed by the AMENDMENT.
+* Response.comment: An example human-readable statement identifying the reason for the test result given the input data, implementations are not expected to produce this exact value, it is given as an example.
+* dwc: multiple columns...  All of the Darwin Core terms in scope for Core, with only those identified in the Information Elements of the relevant test and pertenent to the test case at hand containing values.
 
 ### 6.3 Example data for validating tests (Informative)
-SUPP 3
 
-|            GitHub Issue               | Output Type |        Label                | Dimension | DataID | InLine# |                               Input.data                                                                    |  Output.data    |       Response.status           | Response.result |                       Response.comment                   |
-|---------------------------------------|-------------|-----------------------------|-----------|--------|---------|-------------------------------------------------------------------------------------------------------------|-----------------|---------------------------------|-----------------|----------------------------------------------------------|
-| https://github.com/tdwg/bdq/issues/20 | VALIDATION  | COUNTRYCODE_STANDARD        | SPACE     |     1  |    1    | dwc:countryCode=""                                                                                          |                 | INTERNAL_PREREQUISITES_NOT_MET  |                 | dwc:countryCode is EMPTY                                 |
-| https://github.com/tdwg/bdq/issues/22 | VALIDATION  | PHYLUM_FOUND                | NAME      |    29  |    6    | dwc:phylum="Tracheophyta"                                                                                   |                 | RUN_HAS_RESULT                  | COMPLIANT       | dwc:phylum has equivalent in the bdq:sourceAuthority     |
-| https://github.com/tdwg/bdq/issues/38 | VALIDATION  | LICENCE_STANDARD            | OTHER     |   176  |    9    | dcterms:license="Anylicence", bdq:sourceAuthority="https://invalid/invalidservice"                          |                 | EXTERNAL_PREREQUISITES_NOT_MET  |                 | bdq:sourceAuthority was not available or was unreachable |
-| https://github.com/tdwg/bdq/issues/41 | AMENDMENT   | DCTYPE_STANDARDIZED         | OTHER     |   226  |    6    | dc:type="evnt"                                                                                              | dc:type="Event" | AMENDED                         | dc:type="Event" | dc:type contains an interpretable value                  |
-| https://github.com/tdwg/bdq/issues/48 | AMENDMENT   | COUNTRYCODE_STANDARDIZED    | SPACE     |   268  |    4    | dwc:countryCode="Aust."                                                                                     |                 | NOT_AMENDED                     |                 | dwc:countryCode contains an ambiguous value              |
-| https://github.com/tdwg/bdq/issues/94 | ISSUE       | ESTABLISHMENTMEANS_NOTEMPTY | OTHER     |   774  |    3    | dwc:establishmentMeans="?"                                                                                  |                 | RUN_HAS_RESULT                  | POTENTIAL_ISSUE | dwc:establishmentMeans is not EMPTY                      | 
+The header line for each of the validation files:  
+
+"LineNumber","dataID","LineForTest","GitHubIssueNo","GUID","Label","Response.status","Response.result","Response.comment","IssuesWithThisRow","bdq:annotation","bdq:sourceAuthority","dc:type","dcterms:license","dwc:acceptedNameUsageID","dwc:basisOfRecord","dwc:class","dwc:continent","dwc:coordinateUncertaintyInMeters","dwc:country","dwc:countryCode","dwc:county","dwc:dataGeneralizations","dwc:dateIdentified","dwc:day","dwc:decimalLatitude","dwc:decimalLongitude","dwc:endDayOfYear","dwc:establishmentMeans","dwc:eventDate","dwc:family","dwc:genus","dwc:geodeticDatum","dwc:higherClassification","dwc:higherGeography","dwc:higherGeographyID","dwc:infraspecificEpithet","dwc:island","dwc:islandGroup","dwc:kingdom","dwc:locality","dwc:locationID","dwc:maximumDepthInMeters","dwc:maximumElevationInMeters","dwc:minimumDepthInMeters","dwc:minimumElevationInMeters","dwc:month","dwc:municipality","dwc:occurrenceID","dwc:occurrenceStatus","dwc:order","dwc:originalNameUsageID","dwc:parentNameUsageID","dwc:phylum","dwc:scientificName","dwc:scientificNameAuthorship","dwc:scientificNameID","dwc:specificEpithet","dwc:startDayOfYear","dwc:stateProvince","dwc:subgenus","dwc:taxon","dwc:taxonConceptID","dwc:taxonID","dwc:taxonRank","dwc:verbatimCoordinateSystem","dwc:verbatimCoordinates","dwc:verbatimDepth","dwc:verbatimElevation","dwc:verbatimEventDate","dwc:verbatimLatitude","dwc:verbatimLocality","dwc:verbatimLongitude","dwc:verbatimSRS","dwc:vernacularName","dwc:waterBody","dwc:year","dwc:subfamily","dwc:superfamily","dwc:tribe","dwc:subtribe","dwc:genericName","dwc:infragenericEpithet","dwc:cultivarEpithet","dwc:individualCount","dwc:organismQuantity","dwc:footprintWKT","dwc:coordinatePrecision"
+
+The data are sparse, as most dwc: term columns do not contain a value for each individual case.
+
+A validation test case evaluating empty, where no dwc: term colums contain a value (dataID=1):  
+
+"2","1","1","20","0493bcfb-652e-4d17-815b-b0cce0742fbe","VALIDATION_COUNTRYCODE_STANDARD","INTERNAL_PREREQUISITES_NOT_MET","","dwc:countryCode is EMPTY","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","",""
+
+A validation test case for a valiation where the input data result in a Response.value of NOT_COMPLIANT (dataID=7)
+
+
+"7","7","7","20","0493bcfb-652e-4d17-815b-b0cce0742fbe","VALIDATION_COUNTRYCODE_STANDARD","RUN_HAS_RESULT","NOT_COMPLIANT","dwc:countryCode is NOT a valid ISO (ISO 3166-1-alpha-2 country codes) value ","","","","","","","","","","","","Austria","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","",""
+
+A validation test case for a valiation where the input data result in a Response.value of COMPLIANT (dataID=8)
+
+"8","8","8","20","0493bcfb-652e-4d17-815b-b0cce0742fbe","VALIDATION_COUNTRYCODE_STANDARD","RUN_HAS_RESULT","COMPLIANT","dwc countryCode is a valid ISO (ISO 3166-1-alpha-2 country codes) value","","","","","","","","","","","","US","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","",""
 
 ### 6.4 Where to get the validation data**
 
@@ -579,6 +594,8 @@ Validation data file containing non-printing characters for testing implementati
  https://raw.githubusercontent.com/tdwg/bdq/master/tg2/core/TG2_test_validation_data_nonprintingchars.csv
 
 This file is a csv file with the same set of columns as the above, but with rows that contain input values for selected Darwin Core terms consisting of either the 0x00 null character (e.g. dwc:scientificName="0x00"), or a pair of ASCII control characters (shift out 0x0E and shift in 0x0F, e.g. dwc:day="0x0E0x0F"). This file is intended to validate that implementations of tests are consistently evaluating inputs as EMPTY as expected by the definition of EMPTY.  
+
+The non-printing characters file should only be edited with a tool that will maintain the non-printing characters.  
 
 Both files have a header line identifying the specifications as defined in Section 6.2.
 
