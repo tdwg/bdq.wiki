@@ -26,10 +26,6 @@ While 'test' is used for each of the fitness for use evaluations, there are four
 
 A suite of over 1100 Darwin Core records was developed and then applied to the implemented tests. The results helped to refine the specifications, detect edge cases and cover a range of realistic scenarios. The test data used the relevant subset of specification terms and added terms relevant for evaluating the responses to the tests.
 
-<!---Comment: Do we need to write something about Positive/Negative tests i.e. that all tests are framed in the positive--->
-<!---Here's a block that does that, it doesn't go here --->
-Validation tests are phrased as positive statements, consistent with the "Fitness for Use Framework".  A Validation tests to see if input data have quality for some purpose. For example, VALIDATION_TAXONRANK_NOTEMPTY, is phrased as "Not Empty", and will return Response.status RUN_HAS_RESULT and Response.result COMPLIANT if a record under test contains a value in dwc:taxonRank, rather being phrased in the negative (i.e. VALIDATION_TAXONRANK_EMPTY) and flagging a problem.  Data are found to be fit for some use if all Validations comprising that Use have a Response.result of COMPLIANT, and all (non-numeric) Measures comprising that Use have a Response.result of COMPLETE.  The framework allows for tests that are the inverse of Validations, Issues.  Issues are assertions that are stated in a negative sense and which identify problems in data.  We have used these for a small number of cases where we wished to flag a value that might indicate a record is not fit for some purpose, but the evaluation of this case would take human review. Issues under the framework can logically take three Response.result values NOT_ISSUE, POSSIBLE_ISSUE, and ISSUE.  ISSUE is symetrical to NOT_COMPLIANT, NOT_ISSUE is approximately symmetrical to COMPLIANT, and POSSIBLE_ISSUE does not have an equivalent Validation Response.result.  We define a small number of Core Issues that can raise a Response.result of POSSIBLE_ISSUE to flag potential problems that require human evaluation. For example, ISSUE_DATAGENERALIZATIONS_NOTEMPTY will return a Response.result of POSSIBLE_ISSUE if dwc:dataGeneralizations contains a value, as the actual value in dwc:dataGeneralizations and the assertions it makes about what changes have been made to generalize other Darwin Core terms will require human review in the context of a particular use of the data to determine whether the data are fit for purpose or not.   The vast majority of the Core tests are Validations, phrased in the positive sense, intended as a core suite, to identify biodivers data that are fit for the Core purposes, as identified in the user scenario analysies performed by BDQ Task Group 3.   
-
 **Contributors**
 
 Lee Belbin, Arthur D. Chapman, Paul Morris, John R. Wieczorek, Paula Zermoglio and Alex Thompson.
@@ -179,6 +175,9 @@ A MEASURE may return either a Response.result that is a numeric value, or one of
 
 For each SingleRecord Validation, there is a MultiRecord Measure that returns COMPLETE when all records in the MultiRecord have a Response.result of COMPLIANT, and NOT_COMPLETE when they are not.  Under QualityAssurance, these measures serve as the key criterion for identifying data which have quality for Core purposes.  Under QualityAssurance, a MultiRecord is filtered to remove records that do not fit the MultiRecord Measures for completenes, such that a filtered MultiRecord has Response.result values of COMPLETE for all MultiRecord Measures.    
 
+<!---Comment: Something follows about Positive/Negative tests i.e. that all tests are framed in the positive--->
+
+Validation tests are phrased as positive statements, consistent with the "Fitness for Use Framework".  A Validation tests to see if input data have quality for some purpose. For example, VALIDATION_TAXONRANK_NOTEMPTY, is phrased as "Not Empty", and will return Response.status RUN_HAS_RESULT and Response.result COMPLIANT if a record under test contains a value in dwc:taxonRank, rather being phrased in the negative (i.e. VALIDATION_TAXONRANK_EMPTY) and flagging a problem.  Data are found to be fit for some use if all Validations comprising that Use have a Response.result of COMPLIANT, and all (non-numeric) Measures comprising that Use have a Response.result of COMPLETE.  The framework allows for tests that are the inverse of Validations, Issues.  Issues are assertions that are stated in a negative sense and which identify problems in data.  We have used these for a small number of cases where we wished to flag a value that might indicate a record is not fit for some purpose, but the evaluation of this case would take human review. Issues under the framework can logically take three Response.result values NOT_ISSUE, POSSIBLE_ISSUE, and ISSUE.  ISSUE is symetrical to NOT_COMPLIANT, NOT_ISSUE is approximately symmetrical to COMPLIANT, and POSSIBLE_ISSUE does not have an equivalent Validation Response.result.  We define a small number of Core Issues that can raise a Response.result of POSSIBLE_ISSUE to flag potential problems that require human evaluation. For example, ISSUE_DATAGENERALIZATIONS_NOTEMPTY will return a Response.result of POSSIBLE_ISSUE if dwc:dataGeneralizations contains a value, as the actual value in dwc:dataGeneralizations and the assertions it makes about what changes have been made to generalize other Darwin Core terms will require human review in the context of a particular use of the data to determine whether the data are fit for purpose or not.   The vast majority of the Core tests are Validations, phrased in the positive sense, intended as a core suite, to identify biodivers data that are fit for the Core purposes, as identified in the user scenario analysies performed by BDQ Task Group 3.   
 
 
 ### 1.6 Test Descriptors (Informative) 
@@ -290,7 +289,6 @@ The included vocabulary (see Supplement 2) is of terms used for the Data Quality
 
 Data Quality Dimensions terms, used as values for the Fitness for Use Framework **Data Quality Dimension** are used in the test descriptions and are defined in a [separate document](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) TODO: Build RDF and human readable documents from that file, include human readable here.
 
-
 ### 4.2 Vocabularies
 1. Framework Glossary - <!---Owl Paul?--->
 2. Vocabulary of the terms used within the Tests and Assertions (Currently at #152) SUPP 2
@@ -315,7 +313,7 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"GUID"** [Normative]:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable unique identifier for the test 
 
-**"Label"** [Normative]:"VALIDATION_COUNTRYCODE_STANDARD" A human readable label identifying the test.  The labels largely follow the pattern TYPE_INFORMATIONELEMENT_WARNINGTYPE
+**"Label"** [Normative]:"VALIDATION_COUNTRYCODE_STANDARD" A human readable label identifying the test.  The labels largely follow the pattern TYPE_INFORMATIONELEMENT_STATUS.
 
 **"Description"** [Informative]:"Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code?" A non-technical description of what the test does, intended for consumers of data quality reports in concert with the Response.comment.
 
