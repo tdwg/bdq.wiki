@@ -112,6 +112,8 @@ Above all, this document will help data end users to understand the implications
 
 Section 1 is informative.  Section 2 is informative.  Portions of sections 3-6 are informative, and portions are normative.  These are marked as such.
 
+<!--- Needs fixing:  we have RFC 2119 keywords present in informative sections --->
+
 ### 1.3 RFC 2119 keywords
 
 The key words “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL NOT”, “SHOULD”, “SHOULD NOT”, “RECOMMENDED”, “MAY”, and “OPTIONAL” in this document are to be interpreted as described in RFC 2119.
@@ -211,26 +213,72 @@ Caption: Data Quality Dimension vs Warning Type with the number of tests as cell
 
 Each test is defined as a SingleRecord test. No CORE tests have been defined to use data in other records within a data set to evaluate the quality of data in a SingleRecord. The framework allows for MultiRecord tests able to identify outliers within a data set, or other tests that look across a MultiRecord to evaluate data quality, but we have not specified any such tests here.
 
-Tests are paired in that all AMENDMENTs require a corresponding VALIDATION that assesses some aspect of data quality. An AMENDMENT may be able to improve the quality of data with respect to that VALIDATION.
+Tests are paired in that all AMENDMENTs require a corresponding VALIDATION that assesses some aspect of data quality. An AMENDMENT may be able to improve the quality of data with respect to that VALIDATION. 
 
-Each test is designed to stand in isolation. This is by design to both support the mixing and matching of these and other tests to meet particular data quality needs, and so as not impose any particular model of test execution on implementation frameworks. Implementations of test execution frameworks may execute tests in on data records in parallel, on data records in sequence, as queries on data sets, on unique values. A recommended sequence would however be 1) Run all VALIDATIONs and ISSUEs, 2) Run all AMENDMENTs, 3) Re-run all VALIDATIONs, 4) Run MEASURES.
+Each test is designed to stand in isolation. This is by design to both support the mixing and matching of these and other tests to meet particular data quality needs, and so as not impose any particular model of test execution on implementation frameworks. Implementations of test execution frameworks may execute tests in on data records in parallel, on data records in sequence, as queries on data sets, on unique values. A recommended sequence would however be 1) Run all VALIDATIONs, MEASUREs and ISSUEs, 2) Run all AMENDMENTs, 3) Re-run all VALIDATIONs, ISSUEs, and MEASURES.  This sequence of pre-amendment, amendment, and post-amendment phases allows evaluation of how much the data quality might be improved if all changes proposed by AMENDMENTs are accepted.  
 
 ### 1.7 Framework for describing data quality (Paul) (Informative)
 Included in this standard is a specification for a framework for describing data quality. Each of the tests in this standard has been designed within this framework and is framed using the terms and concepts from the framework. The framework provides the context for each test, and has shaped decisions made about each test.
 
+The framework data quality with respect to some specified use.  It provides a means to describe a use of data, and what is needed for some data set to have quality for that use, that is for some data set to be fit for a specified purpose.  The framework explicitly links data quality to use, and allows formal description of means to assure that data are fit for some specified purpose.  
+
 * Data Quality Control, Data Quality Assurance.
+
+The framework draws a distinction between Quality Control and Quality Assurance.  Quality Control processes seek to assess the quality of data for some purpose, then identify changes to the data or to processes around the data for improving the quality of the data.  Quality Assurance processes seek to filter some set of data to a subset that is fit for some purpose, that is to assure that data used for some purpose are fit for that purpose.
+
+Test specifications under the framework are agnostic to Quality Control and Quality Assurance purposes.  The same set of tests may be used for either Quality Control or Quality Assurance. 
 
 * Data Quality Needs, Data Quality Mechanisms, Data Quality Reports.
 
+The framework organizes data quality concepts into three areas: Needs, Mechanisms, and Reports.  Data Quality Needs identify a use to which data may be put, and frame a set of requirements that data needs to meet to be fit for that use, and means by which data not fit for that use may be improved.  The tests described in this standard are formal descriptions of data quallity needs for CORE purposes.  Data Quality Mechanisms in the framework are formal descriptions of software and other mechanisms that implement tests described in the Needs area.  Data Quality Reports are the results produced by Mechanisms on some set of data.  The tests described in this standard include specifications of assertions to be made in Data Quality Reports.
+
+
 * Horizontal: Needs, Reports, Vertical: Test informal, describes both need and reporting.
 
-Amendments propose changes.
-Measures measure quality.
-Validations assess compliance with a need.
+The framework defines four descriptors of data quality needs: Amendments, Measures, Validations, and Issues.  
 
-The framework generalizes data sets into SingleRecords and MultiRecords, being agnostic about whether a SingleRecord is a flat row (e.g. as in flat Darwin Core), or spread across several tables by primary key-foreign key relationships (as in Star Schema records), or has some more complex structure, while a MultiRecord is a set of SingleRecords, e.g. a CSV file of flat Darwin Core or a Darwin Core Archive with a core and related tables.
+Amendments propose changes to data or processes that, if accepted, may improve the fittness of data for a specific use.
+
+Measures measure some specific aspect of data quality.
+
+Validations assess compliance with a need.  Validations are all phrased as positive statements, data have quality if they are compliant with the requirements of the validation test.
+
+Issues are the converse of Validations.  Issues are all phrased as negative statements, data lack quality if an issue identifies a problem in the data.  We use issues only for the purpose of flagging potential problems in data that would require further human review to identify if the data have quality for some purpose.  
+
+The framework generalizes data sets into SingleRecords and MultiRecords, being agnostic about whether a SingleRecord is a flat row (e.g. as in flat Darwin Core), or spread across several tables by primary key-foreign key relationships (as in Star Schema records), or has some more complex structure, while a MultiRecord is a set of SingleRecords, e.g. a CSV file of flat Darwin Core or a Darwin Core Archive with a core and related tables.   Each of the Validations and Amendements described here for CORE purposes operates on a SingleRecord.  
 
 The framework has an abstract concept of Information Elements. To frame tests on Darwin Core terms in a usable way, we list specific Darwin Core terms as the information elements in each test.
+
+Formally, in the Data Quality Needs level, the framework starts with a Use Case, a framing of some use to which data may be put.  Use cases are related to the formal description of data quality needs through policies and contexts.  Contexts (Contextualized Criterion, Contextualized Dimension, ContextualizedEnhancement, ContextualizedIssue) relate the specification of a need, such as a Validation, to the information elements that need to be examined, and to the resource type that is operated on.  Each of the tests described in this standard has a formal specification that includes each of these elements.   A Use Case includes a set of policies, policies relate the use case to contexts, contexts link information elements to needs and to resource types, a need specify what properties data must have to have quality.   
+
+Example: Formal description of 0493bcfb-652e-4d17-815b-b0cce0742fbe VALIDATION_COUNTRYCODE_STANDARD
+
+	<rdf:Description rdf:about="urn:uuid:0493bcfb-652e-4d17-815b-b0cce0742fbe">
+    	<rdf:type rdf:resource="http://rs.tdwg.org/bdq/ffdq/Specification"/>
+    	<rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VALIDATION_COUNTRYCODE_STANDARD</rdfs:label>
+    	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EXTERNAL_PREREQUISITES_NOT_MET if bdq:sourceAuthority is not available; INTERNAL_PREREQUISITES_NOT_MET if the dwc:countryCode was EMPTY; COMPLIANT if dwc:countryCode can be unambiguously interpreted as a valid ISO 3166-1-alpha-2 country code; otherwise NOT_COMPLIANT bdq:sourceAuthority default = "ISO 3166 Country Codes" {[https://www.iso.org/iso-3166-country-codes.html]} {ISO 3166-1-alpha-2 Country Code search [https://www.iso.org/obp/ui/#search]}</rdfs:comment>
+	</rdf:Description>
+
+	<rdf:Description rdf:about="urn:uuid:54fdf7a8-c1b1-4c21-b0a2-1f5aa86d3461">
+    	<rdf:type rdf:resource="http://rs.tdwg.org/bdq/ffdq/ValidationMethod"/>
+    	<criterionInContext xmlns="http://rs.tdwg.org/bdq/ffdq/" rdf:resource="urn:uuid:ad10c2e7-ab24-432f-8b09-c2c73674cce9"/>
+	    <hasSpecification xmlns="http://rs.tdwg.org/bdq/ffdq/" rdf:resource="urn:uuid:0493bcfb-652e-4d17-815b-b0cce0742fbe"/>
+	</rdf:Description>
+
+	<rdf:Description rdf:about="urn:uuid:ad10c2e7-ab24-432f-8b09-c2c73674cce9">
+    	<rdf:type rdf:resource="http://rs.tdwg.org/bdq/ffdq/ContextualizedCriterion"/>
+    	<hasActedUponInformationElement xmlns="http://rs.tdwg.org/bdq/ffdq/" rdf:resource="urn:uuid:c8c64b57-6bed-49f0-b273-d6bc95b12916"/>
+    	<hasCriterion xmlns="http://rs.tdwg.org/bdq/ffdq/" rdf:resource="urn:uuid:1f717a19-54b5-4240-a2c8-fff86d237c2e"/>
+    	<hasResourceType xmlns="http://rs.tdwg.org/bdq/ffdq/" rdf:resource="rt:SingleRecord"/>
+    	<rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code?</rdfs:comment>
+    	<rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code? Validation for SingleRecord</rdfs:label>
+	</rdf:Description>
+
+
+The framework expects that Quality Assurance is provided for through specification of a set of Measures defined to operate on a MultiRecord, and which specify a Response.value of COMPLETE or NOT_COMPLETE.  For Quality Assurance the MultiRecord is filtered to remove records until all of these MultiRecord Measures are COMPLETE.   A MultiRecord Measure may specify that it is COMPLETE if all instances of a SingleRecord Validation are COMPLIANT.  
+
+For Quality Control, MultiRecord Measures may be defined to return a count of Response.value of COMPLIANT for validations, and thus can provide a measure of how fit a data set is for some purpose, and what sort of work would be required to make it fit for that purpose.   
+
 
 ## 2. Guidance for Consumers of Data Quality Reports (Informative)
 
