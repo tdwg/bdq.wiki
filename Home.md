@@ -7,7 +7,7 @@
 -    [Biodiversity Data Quality Interest Group](https://www.tdwg.org/community/bdq/)
 -    [Task Group 1 - Framework on Data Quality](https://www.tdwg.org/community/bdq/tg-1/)
 -    [Task Group 2 - Data Quality Tests and Assertions](https://www.tdwg.org/community/bdq/tg-2/)
--    [Task Group 3 - CLOSED Data Quality Use Cases](https://www.tdwg.org/community/bdq/tg-3/)
+-    [Task Group 3 - **CLOSED** Data Quality Use Cases](https://www.tdwg.org/community/bdq/tg-3/)
 -    [Task Group 4 - Best Practice for Development of Vocabularies of Value](https://www.tdwg.org/community/bdq/tg-4/)
 #### Annual Reports of Interest Group and Task Groups
 -    [Annual Report for 2015](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2015)
