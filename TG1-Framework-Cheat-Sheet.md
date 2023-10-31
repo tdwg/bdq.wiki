@@ -1,4 +1,4 @@
-# Fittness For Use Framework Summary of Mathematical Formalization
+# Fitness For Use Framework Summary of Mathematical Formalization
 
 This is a Summary of pp.89-108 in: Veiga, A.K. 2016. A conceptual framework on biodiversity data quality. Tese (Doutorado) [Doctoral Thesis] Escola Politécnica da Universidade de São Paulo.  Departamento de Engenharia de Computação e Sistemas Digitais.156p.  With changes (as discussed in the TDWG data quality interest group: dcmitype:Dataset replaced with Multi-record.  Improvement Method changed to Enhancement Method, Improvement Policy changed to Enhancement Policy,Data Quality Improvement changed to Data QualityAmendment.
 
