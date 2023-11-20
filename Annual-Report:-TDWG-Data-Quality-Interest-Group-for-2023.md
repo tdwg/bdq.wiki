@@ -10,7 +10,6 @@ The Interest Group currently has 2 Task Groups - 2 were requested to be wound up
 ## Activities:
 
    A lot of work has been carried out during the year - especially wrt Task Group 2 (see under report for that Task Group below). Requests for the winding up of Task Groups 1 and 3 have been made to the executive as the work of those two groups has been completed and outcomes folded into Task Group 2 in the lead up to a new Biodiversity Data Quality Standard (tentatively named BDQ Core).
-
  
 ## Accomplishments:
 
@@ -18,7 +17,6 @@ The Interest Group currently has 2 Task Groups - 2 were requested to be wound up
 * The winding up of Task Group 1: Framework on Data Quality (see https://github.com/tdwg/bdq/wiki/Winding-up-of-Task-Group-1-%E2%80%93-Framework-on-Data-Quality)
 * The winding up of Task Group 3: Data Quality Use Cases (see https://github.com/tdwg/bdq/wiki/Final-Report-of-Task-Group-3:-Data-Quality-Use-Cases)
 * No real progress on Task Group 4.
-
 
 ## Impediments to progress:
 
@@ -32,7 +30,6 @@ The Interest Group currently has 2 Task Groups - 2 were requested to be wound up
 
 * We hope to complete the implementation of the outstanding tests, the test data and the standards document. 
 * Submission of the work as a TDWG standard.
-
 
 ## TG1: Framework on Data Quality Task Group
 
