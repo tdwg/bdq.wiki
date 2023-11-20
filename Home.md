@@ -34,7 +34,7 @@
 -    [TG1 - Biodiversity Data Quality Framework](https://tdwg.github.io/bdq/tg1/site/)
 -    [Kurator-Fitness for Use for Data Quality (FFDQ) and FFDQ-API](http://wiki.datakurator.org/wiki/Kurator-FFDQ_and_FFDQ-API)
 -    [TG1 - Cheat Sheet Summary of Mathematical Framework](https://github.com/tdwg/bdq/wiki/TG1-Framework-Cheat-Sheet)
--    [Windup of Task Group 1 - Framework on Data Quality](https://github.com/tdwg/bdq/wiki/Winding-up-of-Task-Group-1-%E2%80%93-Framework-on-Data-Quality)
+-    [TG1 - Windup of Task Group 1 - Framework on Data Quality](https://github.com/tdwg/bdq/wiki/Winding-up-of-Task-Group-1-%E2%80%93-Framework-on-Data-Quality)
 
 ***
 
