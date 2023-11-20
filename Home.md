@@ -5,7 +5,7 @@
 
 #### Charters
 -    [Biodiversity Data Quality Interest Group](https://www.tdwg.org/community/bdq/)
--    [Task Group 1 - Framework on Data Quality](https://www.tdwg.org/community/bdq/tg-1/)
+-    [Task Group 1 - **CLOSED** Framework on Data Quality](https://www.tdwg.org/community/bdq/tg-1/)
 -    [Task Group 2 - Data Quality Tests and Assertions](https://www.tdwg.org/community/bdq/tg-2/)
 -    [Task Group 3 - **CLOSED** Data Quality Use Cases](https://www.tdwg.org/community/bdq/tg-3/)
 -    [Task Group 4 - Best Practice for Development of Vocabularies of Value](https://www.tdwg.org/community/bdq/tg-4/)
