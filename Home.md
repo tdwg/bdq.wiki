@@ -49,6 +49,7 @@
 
 -    [TG3 - Biodiversity Data Quality User Stories Form](https://docs.google.com/forms/d/e/1FAIpQLSedRprxR1-qZ9TSOe3tB_81aOfaINE2uBc3kQATKJlgrfwDRg/viewform)
 -    [TG3 - Data Quality Use Case Library](https://biss.pensoft.net/article/download/suppl/5255738/)
+-    [TG3 - Final Report of Task Group 3: Data Quality Use Cases](https://github.com/tdwg/bdq/wiki/Final-Report-of-Task-Group-3:-Data-Quality-Use-Cases)
 
 
 ***
