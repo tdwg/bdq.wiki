@@ -537,6 +537,8 @@ How a test responds when given a parameter value that is not supported by the im
 
 **TODO: Mention of the need for local caching of web-site based source authorities.**
 
+**TODO: Note that implementors do not need to implement web service calls to source authorities that are highly stable (e.g. DCMI type vocabulary #41).
+
 **TODO: The value supplied for the parameter for the test is not an attribute of the data, it is an attribute of the Mechanism (of the system assessing the data quality). If we had included assertions about the validity values of parameters, they should only return external prerequisites not met, as they are assertions about externalities to the data and will change if the same data are run on the same test with a different configuration.**
 
 **If time zone is not included as a component of date and time, the date and time information is expected to be consistent throughout the event terms**
@@ -555,6 +557,8 @@ if (DateUtils.isEmpty(eventTime)) {
             result.addComment("Added eventTime ["+ newTime +"] from eventDate ["+eventDate+"].");
         }
 }
+
+
 
 ### 5.3 Extension points (Normative)
 
