@@ -579,8 +579,6 @@ Tests MAY specify that information elements are ActedUpon or Consulted. We do no
 
 ## 6. Validating test implementations (Lee)
 
-**TODO: Test data…and something needed about PROCEDURE for updating test data if relevant NORMATIVE terms change! <!---See email 11/6/2023 from Lee back to all on Paul’s issue with DataID 320--->.**
-
 Implementors of tests SHOULD validate the behaviour of the internals of their test implementations with unit tests, and MUST validate that each test implementation is capable of taking relevant input from a set of standard test validation data, and returning the expected response.
 
 ### 6.1 Introduction
@@ -628,7 +626,6 @@ A validation test case evaluating empty, where no dwc: term columns contain a va
 "2","1","1","20","0493bcfb-652e-4d17-815b-b0cce0742fbe","VALIDATION_COUNTRYCODE_STANDARD","INTERNAL_PREREQUISITES_NOT_MET","","dwc:countryCode is EMPTY","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","",""
 
 A validation test case for a validation where the input data result in a Response.value of NOT_COMPLIANT (dataID=7)
-
 
 "7","7","7","20","0493bcfb-652e-4d17-815b-b0cce0742fbe","VALIDATION_COUNTRYCODE_STANDARD","RUN_HAS_RESULT","NOT_COMPLIANT","dwc:countryCode is NOT a valid ISO (ISO 3166-1-alpha-2 country codes) value ","","","","","","","","","","","","Austria","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","",""
 
@@ -723,6 +720,16 @@ dwc:collectionID = "urn:uuid:0b1b9546-64aa-446b-bd9c-cbb0eacf4332"
 B.  Each modified record MUST provide a GUID for the synthetic record.
 
 dwc:occurrenceID = urn:uuid: + a random type 4 UUID
+
+### 6.7 Updating test data due to changes in specifications or terms
+
+If any part of the logic of a test changes, parallel changes must be made to the test data for that test. For example, a change in a tests Expected Response will very likely to result in the need to amend at least one record within the associated test data. For example the Expected Response of the test AMENDMENT_EVENT_FROM_EVENTDATE to limit amendments to a single year resulted in an amendment to the Response.status of the data record DataID #320 from "FILLED_IN" to "NOT_AMENDED".
+
+A change to the test data may also precipitate the need to change one or both of the Examples within the test specification. As all examples of tests are based on the associated tests records in the test data, any such need for changes should be explicit.
+
+Similarly, changes to the test specification 'Information Elements ActedUpon' and 'Information Elements Consulted' will may require changes to Input.data, Output.data, Response.result and Response.comment.
+
+Therefore any changes to test specifications must trigger the need to check the associated test data and examples.
 
 ## 7. Implications for the Darwin Core Standard (John)
 
