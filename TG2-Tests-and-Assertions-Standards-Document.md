@@ -76,8 +76,8 @@ TDWG Biodiversity Data Quality Interest Group: Task Group 2 (Data Quality Tests 
 
 6 Validating test implementations
 6.1 Introduction
-6.2 Test Data Specifications
-6.3 Considerations Concerning Input Data Values for AMENDMENTS
+6.2 Considerations Concerning Input Data Values for AMENDMENTS
+6.3 Test Data Specifications
 6.4 Example data for validating tests
 6.5 Where to get the Test Data
 6.6 Implementation
