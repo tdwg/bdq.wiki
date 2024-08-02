@@ -77,10 +77,11 @@ TDWG Biodiversity Data Quality Interest Group: Task Group 2 (Data Quality Tests 
 6 Validating test implementations
 6.1 Introduction
 6.2 Test Data Specifications
-6.3 Example data for validating tests
-6.4 Where to get the Test Data
-6.5 Implementation
-6.6 Identifying example data
+6.3 Considerations Concerning Input Data Values for AMENDMENTS
+6.4 Example data for validating tests
+6.5 Where to get the Test Data
+6.6 Implementation
+6.7 Identifying example data
 
 7 Implications for the Darwin Core Standard (John)
 
@@ -579,7 +580,7 @@ Tests MAY specify that information elements are ActedUpon or Consulted. We do no
 
 ## 6. Validating test implementations (Lee)
 
-Implementors of tests SHOULD validate the behaviour of the internals of their test implementations with unit tests, and MUST validate that each test implementation is capable of taking relevant input from a set of standard test validation data, and returning the expected response.
+Implementors of tests SHOULD validate the behaviour of the internals of their test implementations with unit tests, and MUST validate that each test implementation is capable of taking relevant input from a set of standard test validation data, and returning the expected responses.
 
 ### 6.1 Introduction
 
@@ -591,7 +592,19 @@ The test validation records are all fragmentary flat Darwin Core Occurrence reco
 
 This is a minimalist suite of test data. Additional test records can be readily generated or adapted from real data using the following template based on the specifications below. In consideration of the community, the DataID values MUST uniquely identify a validation case for each additional test data record and the resulting data added to the GitHub repository.
 
-### 6.2 Structure of the Validation Data 
+### 6.2 Considerations Concerning Input Data Values for AMENDMENTS
+
+One of the early conclusions to this project was the need for controlled vocabularies and an early spin-off of Data Qality Task Group 4 on Vocabularies (https://github.com/tdwg/bdq/tree/master/tg4). Testing the 'quality' or 'fitness for use' of Darwin Core encoded data is made more difficult due to the lack of a comprehensive suite of controlled vocabularies.
+
+Testing Darwin Core values against a known Source Authority using a VALIDATION type test is straight forward: A test is either COMPLIANT or NOT COMPLIANT. This standard includes tests of type AMENDMENT and the mapping of input Darwin Core values to known Vocabulary values is poorly developed. If a VALIDATION returns COMPLIANT, no AMENDMENT is necessary. For example, if the input value to a test is say dwc:sex="Female", then no AMENDMENT is required. If however, the input value is dwc:sex:f., can this be interpreted as "Female"? Probably. What about dwc:sex="M"? This could be "Male" or "Mixed" according to https://api.gbif.org/v1/vocabularies/Sex/concepts. 
+
+A key phrase within this standard that particularly relates to many of the Expected Responses of tests is " dwc:term can be unambiguously interpreted as ...". In the case above for dwc:sex="M", the determination is that it is ambiguous. In this case, no AMENDMENT can be made.
+
+We see an urgent need for a comprehensive, internationally agreed list of Darwin Core (https://dwc.tdwg.org/) term values that are mapped to standard values. GBIF has implemented some unique values, for example https://api.gbif.org/v1/vocabularies/Sex/concepts/Female/hiddenLabels, but such lists are not comprehensive. While there has been a survey of Darwin Core 'distinct' values for GBIF, ALA, iDigBio and VertNet, these are both dated, and where possible, have not been mapped to standard values, if they exist.
+
+In this standard, we have taken an expedient approach in relation to making AMENDMENTs. We have used code in our tests to try and parse out likely, unambiguous matches. This is far from an ideal solution, but it does provide the potential of our AMENDMENTs to 'value add' to Darwin Core data records.
+
+### 6.3 Structure of the Validation Data 
 
 The validation data are intended as input into a testing system that can implementations of validation tests independently, presenting them with a validation case for input, and assessing whether the test Response conforms to the expected values in the validation data.  It could be processed as input for unit tests.   It could be used as the basis for presenting synthetic records to a larger test execution system, but is designed to be used at a level where individual tests are being assessed.  This may fit into integration tests of a larger system.  The structure of the validation data attempts to be at a level of abstraction somewhat above the method signature specificity needed in unit tests, but still at a level that is examining individual test implementations, below the level of testing inputs and outputs of a larger data processing system that could take complete Darwin Core records as input and return rich data quality reports as output (to avoid forcing particular formats on data quality reports as a whole).  
 
@@ -611,7 +624,7 @@ The following column header for the data are used for the validation data files.
 * bdq:sourceAuthority input parameter for some parameterized tests.
 * dwc: (77 columns)  All of the Darwin Core terms that are in scope for Core.  In each row, only those identified in the Information Elements of the relevant test and pertinent to the test case at hand contain values.
 
-### 6.3 Examples of the data for validating tests (Informative)
+### 6.4 Examples of the data for validating tests (Informative)
 
 The validation files contain one column for each of 77 Darwin Core terms that are referenced as an Information Element somewhere in Core, but only terms relevant to the particular validation case for the row are populated, therefore the validation files are sparse.  They contain fragments of Flat Darwin Core records. 
 
@@ -633,7 +646,7 @@ A validation test case for a validation where the input data result in a Respons
 
 "8","8","8","20","0493bcfb-652e-4d17-815b-b0cce0742fbe","VALIDATION_COUNTRYCODE_STANDARD","RUN_HAS_RESULT","COMPLIANT","dwc countryCode is a valid ISO (ISO 3166-1-alpha-2 country codes) value","","","","","","","","","","","","US","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","",""
 
-### 6.4 Where to get the validation data (Informative)
+### 6.5 Where to get the validation data (Informative)
 
 The validation data is in two files, one containing normal data values, the other containing validation cases using non-printing characters.
 
@@ -655,7 +668,7 @@ Parameter values are specified in a bdq:sourceAuthority column.
 
 Darwin Core input columns are specified as "dc:type","dcterms:license","dwc:acceptedNameUsageID",...
 
-### 6.5 Implementation (Normative)
+### 6.6 Implementation (Normative)
 
 Implementations SHOULD provide support for each parameter value specified in the example data. 
 
@@ -671,19 +684,19 @@ Response.comment values SHOULD be internationalized as appropriate for the the c
 
 Response.status and Response.value constants SHOULD be given internationalized labels as appropriate for the the consumers of data quality reports.  
 
-### 6.6 Identifying example data (Normative) (Paul)
+### 6.7 Identifying example data (Normative) (Paul)
 
 Data sets consisting of partly or wholly synthetic data, including data sets into which errors have been deliberately introduced may be used to test, validate, and demonstrate the operation of implementations of data quality tests.  It is important that such synthetic and modified data not become conflated with actual biodiversity data in analyses.  The following processes SHOULD be followed to identify original, modified, and synthetic example biodiversity data.
 
-#### 6.6.1 Data Fragments and Occurrence Data Sets
+#### 6.7.1 Data Fragments and Occurrence Data Sets
 
 Inputs to unit tests and testing frameworks for individual test implementations, such as the test validation data in section 6.3 are likely to be organized as fragments of Occurrence data not easily mistaken for actual occurrence data.  A record forming a fragment of an Occurrence record for validating the behaviour of the implementation of a particular test SHOULD only contain the set of terms that form the Information Element for a particular test, along with test parameters, expected outputs, and related metadata, and SHOULD_NOT contain values in other Darwin Core terms not relevant to the test under consideration, except data fragments MAY be marked as synthetic by adding the term values described in 6.6.3 and 6.6.4  Testing frameworks MAY take as input more complete Darwin Core records, and when these are partly or wholly synthetic, they MUST be identified as synthetic, and MUST be treated as synthetic by consumers of Occurrence data.
 
-#### 6.6.2 Real data used as examples.
+#### 6.7.2 Real data used as examples.
 
 Use the values in the original source, without modification except:  If no dwc:datasetID is provided, a value for dwc:datasetID MAY be added, this SHOULD be the doi of the source data set in which the example record was found.   
 
-#### 6.6.3  Real data with synthetic modifications used as examples:
+#### 6.7.3  Real data with synthetic modifications used as examples:
 
 A. The data set MUST set values for record level terms to unambiguously mark the record as modified.
 
@@ -706,7 +719,7 @@ dwc:relationshipOfResource = “source for modified example record”
 
 dwc:relationshipRemarks:  Structured data specifying the original values for institutionID, institutionCode, collectionCode, collectionID, and occurrenceID, the doi for the data set the original example record was found in, a list of the modifications made to the original record, and potentially, a list of standard tests and expected test results that this example illustrates. 
 
-#### 6.6.4 Wholly Synthetic Data MAY be used.  This is not recommended for entire Occurrence records or entire Occurrence data sets.
+#### 6.7.4 Wholly Synthetic Data MAY be used.  This is not recommended for entire Occurrence records or entire Occurrence data sets.
 
 A. The data set MUST set values for record level terms to unambiguously mark the record as synthetic.
 
@@ -721,7 +734,7 @@ B.  Each modified record MUST provide a GUID for the synthetic record.
 
 dwc:occurrenceID = urn:uuid: + a random type 4 UUID
 
-### 6.7 Updating test data due to changes in specifications or terms
+### 6.8 Updating test data due to changes in specifications or terms
 
 If any part of the logic of a test changes, parallel changes must be made to the test data for that test. For example, a change in a tests Expected Response will very likely to result in the need to amend at least one record within the associated test data. For example the Expected Response of the test AMENDMENT_EVENT_FROM_EVENTDATE to limit amendments to a single year resulted in an amendment to the Response.status of the data record DataID #320 from "FILLED_IN" to "NOT_AMENDED".
 
