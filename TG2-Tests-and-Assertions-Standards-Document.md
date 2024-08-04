@@ -196,7 +196,7 @@ When we identified that, within Core data quality needs, different portions of t
 
 The specification "Data Quality Dimension" derives directly from the Data Quality Task Group 1: Fitness for Use Framework, and refers to attributes in one or more Information Elements that can be individually assessed, interpreted, and improved. These includes Completeness (e.g., dwc:basisOfRecord is NOT_EMPTY), Conformance (e.g., dwc:day in range), Consistency (e.g., dwc:eventDate is consistent with date and time values),  Likeliness (e.g., coordinates are not zero), Reliability (e.g., the number of validation type tests that are compliant), and Resolution (e.g., dwc:dataGeneralizations is NOT_EMPTY).
 
-A "Warning Type" for each test was originally envisioned to provide insight into the nature of the issues, but a review the relationship with "Data Quality Dimension" across the tests suggested such a high degree of correlation that "Warning Type" is effectively redundant. See table xx below.
+A "Warning Type" for each test was originally envisioned to provide insight into the nature of the issues, but a review the relationship with "Data Quality Dimension" across the tests suggested such a high degree of correlation that "Warning Type" is effectively redundant. See table xx below. **NEEDS UPDATING**
 
 | Data Quality Dimension/Warning Type | Ambiguous | Amended | Incomplete | Inconsistent | Invalid | Issue | Report | Unlikely | Total |
 |-------------------------------------|-----------|---------|------------|--------------|---------|-------|--------|----------|-------|
