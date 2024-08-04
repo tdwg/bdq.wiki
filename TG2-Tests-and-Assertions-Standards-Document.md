@@ -28,7 +28,7 @@ A suite of over 1100 Darwin Core records was developed and then applied to the i
 
 **Contributors**
 
-Lee Belbin, Arthur D. Chapman, Paul Morris, John R. Wieczorek, Paula Zermoglio and Alex Thompson.
+Lee Belbin, Arthur D. Chapman, Paul Morris, John R. Wieczorek, Paula Zermoglio, Alex Thompson and Yi Ming Gan.
 
 **Creator**
 
