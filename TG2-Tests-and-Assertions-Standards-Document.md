@@ -1,5 +1,5 @@
 # Title
-Data Quality Tests and Assertions
+Data Quality Tests and Assertions (BDQ-Core)
 
 **Date version issued**  (Draft)
 
