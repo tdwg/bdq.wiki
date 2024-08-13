@@ -376,7 +376,7 @@ The number is present in the Markdown document as **Rationale Management** linki
 
 **"Dimension"** [Normative]:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
 
-**"Criterion Label"** [Informative]:"Conformance: standard" A label for the Criterion (.
+**"Criterion Label"** [Informative]:"Conformance: standard" A label for the Criterion (TODO: Criterion/CriteronInContext applies to Validations, need to clarify for Dimension/DimensionInContext, Enhancement/EnhancementInContext, Issue/IssueInContext).    
 
 **"Resource Type"** [Normative]:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests include Validations, Measures, and Amendments that operate on SingleRecords and a set of MultiRecord Measures that assess the results of the SingleRecord Validations. 
 
