@@ -572,11 +572,22 @@ Implementations MAY identify InformationElements as ActedUpon or Consulted. Pres
 Tests MAY specify that information elements are ActedUpon or Consulted. We do not do so here, but ActedUpon and Consulted properties of an Information Element are an extension point that may be included when specifying the Information Elements pertinent to a test
 
 ### 5.4 Core Test Specifications (Normative)
+
 [Generate from https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv]
 
-### 5.5 MultiRecord Measure Specifications (Normative)
+Included Document: 
 
-[Include generated text]
+[CORE SingleRecord Tests](https://github.com/tdwg/bdq/blob/master/tg2/core/generation/docs/core_tests.md)
+
+
+### 5.5 Core MultiRecord Measure Specifications (Normative)
+
+[Generate from https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_multirecord_measure_tests.csv]
+
+Included Document: 
+
+[CORE MultiRecord Measure Tests](https://github.com/tdwg/bdq/blob/master/tg2/core/generation/docs/core_multirecord_measure_tests.md)
+
 
 ## 6. Validating test implementations (Lee)
 
