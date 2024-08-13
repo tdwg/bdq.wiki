@@ -346,13 +346,13 @@ Data Quality Dimensions terms, used as values for the Fitness for Use Framework 
 
 Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv  TODO: Generate human readable test descriptor document, labels here will apply in that document.  
 
-**TODO: Specify form for test descriptor document, e.g. transform # to https://github.com/tdwg/bdq/issues/{n}, label as Rationale Management.**
-
 **TODO: rs.tdwg.org namespace.**
 
 **TODO:VersionDate** The most recent date of update to any element of a test.
 
 **"#"**:"20" The github.com/tdwg/bdq/issues/{number} where documentation of the rationale management conversations for the development of the tests can be found.  See supplement [Section 10](https://github.com/tdwg/bdq/wiki/TG2-Tests-and-Assertions-Standards-Document#10-supplement-rationale-management-documentation) for descriptions of the terminology used in the issues (which do not fully conform to the Framework). 
+
+The number is present in the Markdown document as **Rationale Management** linking to https://github.com/tdwg/bdq/issues/{n}.
 
 **"GUID"** [Normative]:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable unique identifier for the test 
 
@@ -376,13 +376,13 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 **"Dimension"** [Normative]:"Conformance" The [data quality dimension](https://github.com/tdwg/bdq/blob/master/tg2/vocabularies/data_quality_dimensions.csv) for this test.
 
-**"Criterion Label"** [Informative]:"Conformance: standard" A label for the Criterion.
+**"Criterion Label"** [Informative]:"Conformance: standard" A label for the Criterion (.
 
-**"Resource Type"** [Normative]:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests are all SingleRecord tests.  There are additional MultiRecord Measures. {**!Aren't we using "single record" "multi record" now rather than SingleRecord ...**}
+**"Resource Type"** [Normative]:"SingleRecord"  The type of resource on which this test acts, SingleRecord or MultiRecord, the CORE tests include Validations, Measures, and Amendments that operate on SingleRecords and a set of MultiRecord Measures that assess the results of the SingleRecord Validations. 
 
 **"Source Authority"** [Informative]: A reference to an external (non-Darwin Core) authority required for the test. bdq:sourceAuthority="Normative String Identifier" {"normative resource"} {informative list of api endponts or other resources}. The "Normative String Identifer" is critical when the bdq:sourceAuthority is a parameter, this would be the string that would be expected to be passed in as the parameter value.  Other non-empty strings would select other source authorities. The structure of the information in Source Authority ideally has two components. The first component refers to the standard itself, which may include a vocabulary of accepted values. The second component will, wherever possible (if available), refer to an API that will assist implementers of the tests. In some cases, the API component will refer to a 'third party' site where it is hoped will remain in sync with the standard, for example, a GBIF vocabulary API site would ideally be synced with a Darwin Core site.
 
-**"Example"** [Informative]: TODO: Bugfix, examples not carried over from Markdown tables.  A ’pass’ and a ‘fail’ example of test data. All examples listed are present in the the validation data suite.
+**"Example"** [Informative]: Example of inputs for a test and the expected output from an implementation of the test given those outputs.  A ’pass’ and a ‘fail’ example are provided for each test.  All examples listed are also present in the the validation data suite.
 
 **"Source"**:"TG2" [Informative]: The origin of the concept of the test.
 
