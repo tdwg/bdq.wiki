@@ -790,6 +790,8 @@ Early recognition that estimating 'fitness for use'/'quality was made difficult 
 
 Definitions, uses in the wild, and best practices for Taxon class ..ID terms.
 
+[ Mention of issues arising such as use of dwc:country and dwc:countryCode and "High Seas"]
+
 How to identify the High Seas.
 
 ## 8. Acknowledgements
