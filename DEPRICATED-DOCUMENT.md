@@ -1,5 +1,5 @@
 # Title
-Data Quality Tests and Assertions (BDQ-Core)
+THIS PAGE IS AN HISTORICAL WORKING DOCUMENT - Data Quality Tests and Assertions (BDQ-Core)
 
 **Date version issued**  (Draft)
 
