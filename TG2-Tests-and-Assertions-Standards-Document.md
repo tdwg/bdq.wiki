@@ -16,6 +16,7 @@ Data Quality Tests and Assertions (BDQ-Core)
 **{Some issues" Upper vs Lower Case for Validations, Amendments etc. and use of Single Record/MultiRecord versus "bdqffdq:SingleRecord" and bdqffdq:MultiRecord is  what we agree on for the vocabulary (AC) - edited 2024-08-20 to make consistent throught document}**
 
 **Abstract (Informative) (Lee)**
+<!--- Ming: History --->
 There was a recognition at TDWG 2010 that a standard suite of ‘data quality’ tests applied to Darwin Core records (Wieczorek et al. 2012) would have extensive benefits to biodiversity-related data collectors and to subsequent users of those records. The work was made complex due to the lack of controlled vocabularies for a range of Darwin Core terms. This issue led to the establishment of the Data Quality Task Group 4: Best practices for development of vocabularies of values ("Vocabularies").
 
 The work commenced in 2014 and originally the scope of the work included software tools for evaluating 'data quality'. This component was removed because the group believed that the tools would rapidly evolve whereas a set of basic tests should remain relevant indefinitely. The group reviewed over 200 known ‘data quality’ tests used by GBIF, the ALA, iDigBio, CRIA, BISON and others. These tests were classified either as ‘core’ if they fulfilled all basic criteria developed by the group, or ‘supplementary’ if they fulfilled most criteria and may be useful in some contexts. Criteria for inclusion included coverage of key Darwin Core terms (e.g. name, space and time), ease of implementation and utility of the test responses to evaluating fitness for use. Additional tests were added to the subset of core tests to fill gaps and the resulting 99 tests form a stable base.  
@@ -143,6 +144,7 @@ The tests are intended for use in quality control and quality assurance of biodi
 
 This standard consists of a framework for describing data quality, a set of vocabularies related to data quality in the biodiversity domain, the specifications of a set of CORE tests of biodiversity data quality and a suite of test data that can be used to validate test implementations. A user guide to interpretation of the results of the tests, and a guide to implementation of the tests are included. 
 
+<!--- Ming: What the tests are agnostic of, repeated in 5.2.3 --->
 The test specifications all assume that data are presented to the tests in structured form, with data elements identifiable as Darwin Core terms (Wieczorek et al. 2012). The tests are agnostic about the form in which the data are stored or transported. The tests are also agnostic about uses for quality assurance, where output data are limited to those for which all Validations are Compliant, or for quality control where the results of Validations, Issues, Measures, and Amendments can be used to improve the quality of the data.
 
 The test specifications are also agnostic about where in the life of biodiversity data they are being used. Implementers may incorporate the tests wherever they may help identify and potentially correct issues. They can be used in association with data capture in the field, in tools for data transcription from paper records, in data processing pipelines for ingestion into a database of records, integrated into collections management systems for managing databases, in data aggregation pipelines, by data aggregators, in tools for managing extended specimen network data, and in data processing pipelines for research on aggregated biodiversity data. [However, the framing of the InformationElements as Darwin Core terms with the CORE Use Case focused on the research needs of downstream users means that competing requirements have led to some different decisions than would have been made if the aim was to solely evaluate data in a database of records and preparing it for aggregation.]   
@@ -197,6 +199,7 @@ The Test Descriptors are those terms that are necessary to comprehensively descr
 
 The scope of each test is also largely provided by the bdqffdq:Specification. The Darwin Core terms used in the Specification are included in the "Information Elements". The "Specification" also includes references to external (to the Darwin Core standard) authorities that are required to implement the test, for example, references to an ISO standard. Such authoritative references are listed under "Source Authority" with a link to the authority and optionally, a link to a specific online resource required for the implementation of the test.
 
+<!--- Ming: Parameterising the tests, repeated in 5.1.1 --->
 When we identified that, within Core data quality needs, different portions of the community have different authorities that they are required to adopt for particular terms, we define Parameters for tests, where the Parameter values allow a particular test to behave differently when given different parameter values.  This allows us to define general tests that provide support for non functional requirements that vary within the community.  For example, for spatial biodiversity data to have quality for use within some countries, there exist country specific requirement for which geodetic datum is to be used.  A test for fitness for use of biodiversity data for core needs that only allowed the use of EPSG:4326 as the sole COMPLIANT value for dwc:geodeticDatum would not meet the non functional requirements for use in some countries, and thus would not meet the Core purposes for this test suite.  Thus, in cases where portions of the community do have clear distinct needs for quality within Core, we provided for the parameterization of tests.   Where there are options available for a resource that supports the test, the test will be designated as "Parameterized" and a default provided, along with a link to an authority if relevant. For example, the "GBIF taxonomic backbone" is suggested as a default for most of the tests related to taxonomic names, but the standard recognizes that other Source Authorities may be required in other circumstances, for example, The World Register of Marine Organisms or a national taxonomic authority.  When a test has a single source authority paramter, bdq:sourceAuthority is used for that parameter, but if a test takes more than one source authority parameter, these are given distinct names, for example, bdq:taxonIsMarine and bdq:geospatialLand are two source authority parameters for the test VALIDATION_COORDINATES_TERRESTRIALMARINE. 
 
 #### Data Quality Dimension 
@@ -244,6 +247,8 @@ The framework draws a distinction between Quality Control and Quality Assurance.
 
 The framework organizes data quality concepts into three areas: Needs, Mechanisms, and Reports.  Data Quality Needs identify a use to which data may be put, and frame a set of requirements that data needs to meet to be fit for that use, and means by which data not fit for that use may be improved.  The tests described in this standard are formal descriptions of data quality needs for CORE purposes.  Data Quality Mechanisms in the framework are formal descriptions of software and other mechanisms that implement tests described in the Needs area.  Data Quality Reports are the results produced by Mechanisms on some set of data.  The tests described in this standard include specifications of assertions to be made in Data Quality Reports.
 
+<!--- Ming: Test types: Validation, Amendment, Measure, Issue, repeated in 1.5 --->
+
 * Horizontal: Needs, Reports, Vertical: Test informal, describes both need and reporting.
 
 The framework defines four descriptors of data quality needs: Amendments, Measures, Validations, and Issues.  
@@ -283,6 +288,7 @@ Example: Formal description of 0493bcfb-652e-4d17-815b-b0cce0742fbe VALIDATION_C
     	<rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Is the value of dwc:countryCode a valid ISO 3166-1-alpha-2 country code? Validation for SingleRecord</rdfs:label>
 	</rdf:Description>
 
+<!--- Ming: Use of MultiRecord measures to measure improvement in QA and QC, repeated in 5.2.3 --->
 The framework expects that Quality Assurance is provided for through specification of a set of Measures defined to operate on a MultiRecord, and which specify a Response.result of COMPLETE or NOT_COMPLETE.  A MultiRecord Measure may specify that it is COMPLETE if all instances of a SingleRecord Validation are COMPLIANT.  
 
 For Quality Control, MultiRecord Measures may be defined to return a count of Response.value of COMPLIANT for validations, and thus can provide a measure of how fit a data set is for some purpose, and what sort of work would be required to make it fit for that purpose.   
@@ -348,6 +354,8 @@ Column headers in https://github.com/tdwg/bdq/blob/master/tg2/core/TG2_tests.csv
 
 The number is present in the Markdown document as **Rationale Management** linking to https://github.com/tdwg/bdq/issues/{n}.
 
+<!--- Ming: vocabularies --->
+
 **"GUID"** [Normative]:"0493bcfb-652e-4d17-815b-b0cce0742fb" A machine readable unique identifier for the test 
 
 **"Label"** [Normative]:"VALIDATION_COUNTRYCODE_STANDARD" A human readable label identifying the test.  The labels largely follow the pattern TYPE_INFORMATIONELEMENT_STATUS.
@@ -394,11 +402,15 @@ Each concept area within CORE has one or a small set of terms that have the abil
 
 <!--- NOTE: heirarchy of importance of terms e.g. decimalLat/long+datum+uncertanty then country code, then country, --->
 
+<!--- Ming: What the tests are agnostic of, repeated in 1.5 --->
+
 The tests are designed to be run at any point in the life cycle of biodiversity data. They may be run at the point of initial collection or observation of organisms. They may be run to support data transcription. They may be run in loading data into databases of records from field or transcription sources. They may be run in preparing data from databases of record for aggregation. They may be run during data aggregation. 
 
 Amendments propose changes to the data (either in the form of AMENDED, proposing a change to the data, or FILLED_IN proposing a value for an empty term).
 
 The specification of the tests within the Framework allows the same set of tests to apply to both Data Quality Control (correcting errors) and Data Quality Assurance (filtering out problematic records to limit data to that with quality for meeting a particular need). The design of the Validations and Measures are intended to be agnostic as to whether their use is for Data Quality Control (finding problematic data), or Data Quality Assurance (filtering out NOT_COMPLIANT records).
+
+<!--- Ming: Parameterising the tests, repeated in 1.6 --->
 
 **5.1.1 Parameters (Informative)**
 
@@ -408,10 +420,13 @@ The existence of national requirements for spatial data to be represented with a
 
 Parameters are not intended to relax the definition of data having quality for CORE needs. The specifications deliberately do not include parameters that would relax tests on secondary terms for downstream research users or tighten them for upstream data capture. Some tests which would serve the needs of users engaged in data capture or preparing data for aggregation, but not of downstream aggregators or research users were considered, but deemed non-CORE and are not specified here. We have similarly resisted the temptation to parameterize tests to meet the needs of different portions of the data life cycle.
 
+
 **5.1.2 Workflows and Sequencing Tests (Informative)**
 
+<!--- Ming: What the tests are agnostic of, repeated in 1.6, 5.2.3 --->
 The test descriptions are agnostic to the framework within which the tests are run. The tests are largely agnostic to the extent to which they are run in parallel and the sequence in which particular tests are run. An exception is certain of the amendments, where the order of execution can be important.
 
+<!--- Ming: Execution sequence of the tests , repeated in 1.6, but more detail than 1.6 --->
 A good practice for executing the tests is to execute all of the validations and measures in a pre-amendment phase, then to execute all of the amendments in an amendment phase, then to execute all of the validations again on the data with the proposed changes from the amendments applied to the data in a post-amendment phase. Such a sequence of phases allows assertions to be made about the quality of the data as they were initially presented, and how much the quality of the data would be improved if the amendments were accepted. Within pre-amendment and post-amendment phases, the validations and measures are agnostic about the order in which they are run, the extent to which they are run in parallel, or the extent to which they are run on single records or on unique values within a data set. One possible workflow for tests is to aggregate the unique values of applicable Information Elements within a bdqffdq:MultiRecord for each Validation or Measure, then to execute the Validation or Measure on just the unique values, then de-aggregate the results back to each bdqffdq:SingleRecord. This is analogous to implementing tests as SQL queries.
 
 Given a hypothetical Event table with fields including a primary key event_id and an integer field day, implementation of VALIDATION_DAY_STANDARD in SQL that operates on data in the aggregate might look like:
@@ -443,7 +458,7 @@ FROM event
 
 **5.1.3. Amendments where order is important (Normative)**
 
-<!---Ming: how can user know the order of execution? What are primary term and secondary term?--->
+<!--- Ming: How can user know the order of execution for AMENDMENTS? What are primary term and secondary term? --->
 
 When Amendments are executed in a workflow where downstream Amendments operate on data with the changes proposed by upstream Amendments applied, the following sequences SHOULD be followed. Similarly when Amendments are executed in parallel these sequences SHOULD be applied.
 
@@ -497,10 +512,13 @@ Results from each test MUST be produced in the form Response.status, Response.re
 
 Where implementors add additional tests as part of a test suite compliant with this standard, they MUST describe those tests using the bdqffdq framework, those tests MUST use the same Response structures, and those tests MUST be related to UseCases (either those defined in the standard or additional use cases).  
 
+<!--- Ming: Execution sequence of the tests, repeated in 1.6, 5.1.2 --->
+
 Implementations MAY run Validations, Measures, and Issues in a pre-Amendment phase, then run Amendments, then re-run the Validations, Measures, and Issues on the data with the proposed changes from the Amendments applied in a post-Amendment phase.   The use of pre-amendment, amendment, and post-amendment phases allows for measurement of how much acceptance of the changes proposed by the amendments would improve the quality of the data for core purposes.  
 
 The standard is agnostic as to how data are presented and piped within some framework to and from test implementations.  An implementation framework MAY present SingleRecords to tests and report results, or an implementation MAY find unique values for InformationElements, execute test implementations on those unique values, and then map the results back onto SingleRecord reports, or an implementation MAY operate on data in other ways.
 
+<!--- Ming: Use of MultiRecord measures to measure improvement in QA and QC, Repeated in 1.7 --->
 
 For each core SingleRecord Validation, an implementation intended for Quality Control SHOULD include a corresponding MultiRecord Measure that counts the number of Response.result values that are COMPLIANT.  An implementation MAY provide similar MultiRecord Measures that report aggregated counts of other Response.status and Response.value values.  
 
