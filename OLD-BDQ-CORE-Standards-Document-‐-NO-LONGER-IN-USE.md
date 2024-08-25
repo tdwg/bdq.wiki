@@ -1,6 +1,8 @@
 # Title
 THIS PAGE IS AN HISTORICAL WORKING DOCUMENT - Data Quality Tests and Assertions (BDQ-Core)
 
+See [Landing page for the draft BDQ Core standard](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md) into which this text is being incorporated.
+
 **Date version issued**  (Draft)
 
 **Date created** (Draft)
