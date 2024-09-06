@@ -2,6 +2,8 @@
 
 This is a Summary of pp.89-108 in: Veiga, A.K. 2016. A conceptual framework on biodiversity data quality. Tese (Doutorado) [Doctoral Thesis] Escola Politécnica da Universidade de São Paulo.  Departamento de Engenharia de Computação e Sistemas Digitais.156p.  With changes (as discussed in the TDWG data quality interest group: dcmitype:Dataset replaced with Multi-record.  Improvement Method changed to Enhancement Method, Improvement Policy changed to Enhancement Policy,Data Quality Improvement changed to Data QualityAmendment.
 
+For an updated version with concept names aligned to the bdqffdq vocabulary, see [the bdqffdq summary](https://github.com/tdwg/bdq/blob/master/tg2/_review/docs/bdqffdq/index.md#5-fitness-for-use-framework-summary-of-mathematical-formalization-normative) in the draft BDQ Core standard.
+
 ## Fundamental Concepts
 * U = Use Case
 * D = Dimension   (e.g. precision)
