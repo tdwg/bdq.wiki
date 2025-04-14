@@ -9,6 +9,10 @@
 -    [Task Group 2 - Data Quality Tests and Assertions](https://www.tdwg.org/community/bdq/tg-2/)
 -    [Task Group 3 - **CLOSED** Data Quality Use Cases](https://www.tdwg.org/community/bdq/tg-3/)
 -    [Task Group 4 - Best Practice for Development of Vocabularies of Value](https://www.tdwg.org/community/bdq/tg-4/)
+
+#### Draft BDQ Core Standard Documentation
+-    [Biodiversity Data Quality Core - Landing Page](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
+
 #### Annual Reports of Interest Group and Task Groups
 -    [Annual Report for 2015](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2015)
 -    [Annual Report for 2016](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-GBIF-Data-Quality-Interest-Group-for-2016)
@@ -18,9 +22,6 @@
 -    [Annual Report for 2020](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2020)
 -    [Annual Report for 2021](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2021) 
 -    [Annual Report for 2023](https://github.com/tdwg/bdq/wiki/Annual-Report:-TDWG-Data-Quality-Interest-Group-for-2023)
-
-#### Draft BDQ Core Standard Documentation
--    [Biodiversity Data Quality Core - Landing Page](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
 
 #### Between TDWG Meeting Reports
 
