@@ -99,7 +99,7 @@ Welcome to the TDWG-GBIF Data Quality Interest Group Wiki. Previous discussion h
 
 The **Data Quality Interest Group** was proposed in 2013 and formally adopted by the TDWG Executive in 2014. A Symposium and Workshop was held at TDWG2014 in Jönköping, Sweden. The Interest Group was combined with the GBIF discussion group on Data Quality to form the TDWG-GBIF Data Quality Interest Group. Approximately 100 members expressed an interest in working with the Interest Group since its early stages.
 
-The **Interest Group** is chaired by **Arthur Chapman** and prior to 2022 co-chaired with **Antonio Mauro Saraiva**. **Dmitry Schigel** was GBIF liaison in the early years.
+The **Interest Group** is chaired by **Arthur Chapman** and prior to 2022 was co-chaired with **Antonio Mauro Saraiva**. **Dmitry Schigel** was GBIF liaison in the early years.
 
 Three Task Groups were established after the TDWG2014. A fourth Task Group was established in 2018– viz.
    
