@@ -15,7 +15,8 @@
 
 #### Annual Reports of Interest Group and Task Groups
 -    [Annual Report for 2015](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2015)
--    [Annual Report for 2016](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-GBIF-Data-Quality-Interest-Group-for-2016)
+-    [Annual Report for 2016 - brief](https://github.com/user-attachments/files/19767426/2016.Annual.Report.Presentation.at.Meeting.DQIG_C.docx)
+-    [Annual Report for 2016 - Future Directions](https://github.com/user-attachments/files/19767452/DQIG.-.Future.Directions.-.Costa.Rica.2016.pdf)
 -    [Annual Report for 2017](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2017)
 -    [Annual Report for 2018](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2018)
 -    [Annual Report for 2019](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2019)
