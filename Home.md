@@ -54,6 +54,7 @@
 -    [TG2 - Summary of Workshop held in Gainesville, Florida (Jan 2018)](https://github.com/tdwg/bdq/wiki/TDWG-DQIG---TG2-Workshop-on-Core-Tests-and-Assertions)
 -    [TG2 - A Proposal for identifying synthetic data](https://github.com/tdwg/bdq/wiki/TG2---Proposal-for-identifying-synthetic-data)
 -    [TG2 - Data Quality Task Group 2: Tests and Assertions - Abstract _Biodiversity Information Science and Standards_ 3: e35626](https://biss.pensoft.net/article/35626/)
+-    [TG2 - Lessons and Directions (Belbin) TDWG2023, Hobart](https://github.com/user-attachments/files/19769899/Data.Quality.Task.Group.2.-.Lessons.and.Directions.-.Lee.Belbin.Hobart.2023.pdf)
 
 ***
 
