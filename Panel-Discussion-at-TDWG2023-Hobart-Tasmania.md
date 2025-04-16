@@ -1,6 +1,6 @@
 ## TDWG 2023 Panel Discussion: Data Quality Task Group 2: Tests and Assertions
 
-### October 25, 2023
+ **October 25, 2023**
 
 ### Panel: Lee Belbin (Convenor), Arthur Chapman and Paul Morris
 
