@@ -36,7 +36,7 @@
 -    [Summary of DQIG meetings during TDWG2017, Ottawa, Canada (Oct 2017)](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-during-TDWG2017,-Ottawa-(Oct-2017))
 -    [Summary of DQIG Meetings held during TDWG2018, Dunedin, New Zealand](https://github.com/tdwg/bdq/wiki/Summary-of-DQIG-meetings-held-during-TDWG2018,-Dunedin,-New-Zealand-(Aug-2018))
 -    [Summary of DQIG Meetings held during Biodiversity Next (TDWG2019), Leiden, The Netherlands](https://github.com/tdwg/bdq/wiki/Summary-of-meetings-held-during-Biodiversity-Nex-in-Leiden,-October-2019))
--    [Panel Discussion at (TDWG2023) Hobart, Tasmania ](https://github.com/tdwg/bdq/wiki/Panel-Discussion-at-TDWG2023-Hobart-Tasmania)
+-    [Panel Discussion at (TDWG2023) Hobart, Tasmania, Australia](https://github.com/tdwg/bdq/wiki/Panel-Discussion-at-TDWG2023-Hobart-Tasmania)
 -    [Summary of DQIG TG2 meeting in Seattle, Washington, USA (August 2024)](https://github.com/tdwg/bdq/wiki/Summary-of-TG2-Workshop-held-in-Seattle,-Washington-(August-2024).) 
 
 #### Other Reports and Documents
