@@ -1,5 +1,3 @@
-A five day working meeting was held in Seattle, Washington 19-23 August 2024, to work on finalising the documents for the proposed BDQ Core Standard.
-
 ## Aim
 
 A five-day working meeting was held in Seattle, Washington 19-23 August 2024, to finalize the structure of the proposed BDQ Core Standard, and to complete as much of the first draft as possible.
