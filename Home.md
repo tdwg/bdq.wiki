@@ -10,8 +10,8 @@
 -    [Task Group 3 - **CLOSED** Data Quality Use Cases](https://www.tdwg.org/community/bdq/tg-3/)
 -    [Task Group 4 - Best Practice for Development of Vocabularies of Value](https://www.tdwg.org/community/bdq/tg-4/)
 
-#### Draft BDQ Core Standard Documentation
--    [Biodiversity Data Quality Core - Landing Page](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
+#### Draft BDQ Standard Documentation
+-    [Biodiversity Data Quality (BDQ) - Landing Page](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
 
 #### Annual Reports of Interest Group and Task Groups
 -    [Annual Report for 2015](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2015)
