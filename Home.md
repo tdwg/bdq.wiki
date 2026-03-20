@@ -55,6 +55,7 @@
 -    [TG2 - A Proposal for identifying synthetic data](https://github.com/tdwg/bdq/wiki/TG2---Proposal-for-identifying-synthetic-data)
 -    [TG2 - Data Quality Task Group 2: Tests and Assertions - Abstract _Biodiversity Information Science and Standards_ 3: e35626](https://biss.pensoft.net/article/35626/)
 -    [TG2 - Lessons and Directions (Belbin) TDWG2023, Hobart](https://github.com/user-attachments/files/19769899/Data.Quality.Task.Group.2.-.Lessons.and.Directions.-.Lee.Belbin.Hobart.2023.pdf)
+-    TG2 - An AI generated high-level ‘podcast’-style summary of the BDQ standard.  Described in Belbin, L., Chapman, A, Morris, P.J, Wieczorek, J, 2025. The BDQ Standard. Presentation at Living Data 2025. [https://www.livingdata2025.com/program.html?abstract=7016138](https://www.livingdata2025.com/program.html?abstract=7016138).  The generated [podcast audio](https://github.com/tdwg/bdq/blob/refs/heads/master/tg2/products/BDQ_Overview_2025-07-26_8m.mp3) is available for download.
 
 ***
 
