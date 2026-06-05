@@ -11,7 +11,9 @@
 -    [Task Group 4 - Best Practice for Development of Vocabularies of Value](https://www.tdwg.org/community/bdq/tg-4/)
 
 #### Draft BDQ Standard Documentation
--    [Biodiversity Data Quality (BDQ) - Landing Page](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
+
+-    [Biodiversity Data Quality (BDQ) - Landing Page](https://bdq.tdwg.org/draft)
+-    [On GitHub](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
 
 #### Annual Reports of Interest Group and Task Groups
 -    [Annual Report for 2015](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2015)
