@@ -12,7 +12,9 @@
 
 #### Draft BDQ Standard Documentation
 
--    [Biodiversity Data Quality (BDQ) - Landing Page](https://bdq.tdwg.org/draft)
+**Status:** The Draft Biodiversity Data Quality (BDQ) has been Peer Reviewed and all issues raised have been addressed - see below. All the documents have been transferred from GitHub to html. The next step will be a Public Review.
+
+-    [Biodiversity Data Quality (BDQ) - Draft Landing Page](https://bdq.tdwg.org/draft)
 -    [On GitHub](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
 
 #### Annual Reports of Interest Group and Task Groups
