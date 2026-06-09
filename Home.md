@@ -18,7 +18,7 @@
       - [On GitHub](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
 
 
--    [Biodiversity Data Quality (BDQ) Review Report_2025-12-31](https://github.com/user-attachments/files/28730311/Biodiversity.Data.Quality.BDQ.Review.Report_2025-12-31.pdf)
+-    [Biodiversity Data Quality (BDQ) Review Report](https://github.com/user-attachments/files/28730311/Biodiversity.Data.Quality.BDQ.Review.Report_2025-12-31.pdf)
       - [Biodiversity Data Quality (BDQ) Review Report - with Line Numbers](https://github.com/user-attachments/files/28730367/Biodiversity.Data.Quality.BDQ.Review.Report.LineNumbers.pdf)
       - [Response_to_Review](https://github.com/user-attachments/files/28730575/Response_to_Review.2026-06-09.pdf)
 
