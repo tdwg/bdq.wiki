@@ -16,8 +16,7 @@
 
 All the GitHub versions of the BDQ documents have been transferred from GitHub to html. The next step will be a **Public Review**.
 
--    [**Biodiversity Data Quality (BDQ) - Draft Landing Page**](https://bdq.tdwg.org/draft)
-      - [On GitHub](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
+-    [**Biodiversity Data Quality (BDQ) - Draft Landing Page**](https://bdq.tdwg.org/draft) and on [On GitHub](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
 
       - [Biodiversity Data Quality (BDQ) Review Report - with Line Numbers](https://github.com/user-attachments/files/28730367/Biodiversity.Data.Quality.BDQ.Review.Report.LineNumbers.pdf)
       - [Response_to_Review](https://github.com/user-attachments/files/28730575/Response_to_Review.2026-06-09.pdf)
