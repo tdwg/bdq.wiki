@@ -17,6 +17,8 @@
 -    [Biodiversity Data Quality (BDQ) - Draft Landing Page](https://bdq.tdwg.org/draft)
 -    [On GitHub](https://github.com/tdwg/bdq/blob/master/tg2/_review/index.md)
 
+-    [Biodiversity Data Quality (BDQ) Review Report_2025-12-31.pdf](https://github.com/user-attachments/files/28730311/Biodiversity.Data.Quality.BDQ.Review.Report_2025-12-31.pdf)
+
 #### Annual Reports of Interest Group and Task Groups
 -    [Annual Report for 2015](https://github.com/tdwg/bdq/wiki/Annual-Report-TDWG-Data-Quality-Interest-Group-for-2015)
 -    [Annual Report for 2016 - brief](https://github.com/user-attachments/files/19767426/2016.Annual.Report.Presentation.at.Meeting.DQIG_C.docx)
